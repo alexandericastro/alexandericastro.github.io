@@ -1,0 +1,17 @@
+# Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro)
+
+> Mixed-Methods UX Researcher & Behavioral Data Analyst based in Ecuador.
+
+## Core Identity
+- Brand Name: Alexander Imbaquingo
+- Academic Name: Jaime Alexander Imbaquingo Castro
+- Email: alex.imba95@gmail.com
+- LinkedIn: https://www.linkedin.com/in/alexanderimbaquingo/
+- GitHub: https://github.com/aleximbac
+- Google Scholar: https://scholar.google.com/citations?user=mNEt-mgAAAAJ&hl=es
+
+## Featured Work
+- FLACSO Thesis: "Microélites y contención emocional entre pares: análisis de redes en una comunidad juvenil en Discord" (216,206 valid human messages, 2,808 active users, 104 weeks).
+- Oppia Foundation: Co-Lead, UX Research.
+- Children International & MIES: Self-Service Field Web App & Offline-First ETL (600+ families, 30% -> 65% compliance).
+- Qhatu POS: 43-slide B2B UX Audit & Informal Retail Credit Workflow.
