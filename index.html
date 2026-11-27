@@ -426,6 +426,53 @@
       .btn-primary { width: 100%; }
       .btn-link { flex: 1 1 auto; }
     }
+  
+    /* --- ADVANCED REAL CRAFTSMANSHIP UI (2026) --- */
+    .case-card {
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease !important;
+      position: relative;
+    }
+    .case-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px -15px rgba(17, 17, 16, 0.12), 0 0 0 1px rgba(17, 17, 16, 0.06) !important;
+    }
+    .btn-live-pwa {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--amber);
+      color: #FFFFFF !important;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 6px rgba(180, 83, 9, 0.25);
+      margin-left: 8px;
+    }
+    .btn-live-pwa:hover {
+      background: #92400E;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(180, 83, 9, 0.35);
+      color: #FFFFFF !important;
+    }
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      animation: livePulse 1.8s infinite;
+    }
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.4); }
+    }
+    .nav-bar, header {
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
   </style>
 </head>
 <body>
@@ -607,6 +654,10 @@
               <h3 id="c3-title">Self-Service Field Web App &amp; Offline-First Reporting for 600+ Families</h3>
               <p id="c3-sum">Replaced manual spreadsheet bottlenecks across 17 community groups with self-service routing, Loop/Sheets tracking, and automated EXIF/PDF reports.</p>
               <button type="button" class="open-case-btn" data-open="civic-tech"><span id="c3-cta">Explore full case study</span><span>→</span></button>
+              <a href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" class="btn-live-pwa" title="Open interactive Progressive Web App demo">
+                <span class="live-dot"></span>
+                <span>Live PWA Demo ↗</span>
+              </a>
             </div>
           </article>
 
@@ -852,7 +903,8 @@
             decision: 'Built a lightweight self-service routing web app, centralized Microsoft Loop & Google Sheets tracking, and an offline-first EXIF/PDF reporting workflow.',
             rejected: 'Rejected waiting for multi-month enterprise IT procurement that failed to address offline rural field constraints.',
             panels: [
-              { h: 'Field Self-Service (Children International)', p: 'Designed a digital self-service tool so families could locate and join their sector group autonomously, paired with a single auditable Microsoft Loop and Google Sheets tracker across 17 sectors.' },
+              { h: '🚀 Live Interactive PWA (TerritoryOps)', p: 'Test the autonomous routing, volunteer photo-verified attendance with client-side cropping, and indicator monitoring dashboard in your browser: <a href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" style="color:var(--amber);font-weight:700;text-decoration:underline;">Launch TerritoryOps PWA Demo ↗</a> · <a href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer" style="color:var(--ink);font-weight:700;text-decoration:underline;">View GitHub Repository ↗</a>' },
+              { h: 'Field Self-Service & Architecture', p: 'Designed a digital self-service tool so families could locate and join their sector group autonomously, paired with a single auditable Microsoft Loop and Google Sheets tracker across 17 sectors.' },
               { h: 'Offline-First Compliance (MIES)', p: 'Designed an offline-first ETL workflow extracting GPS and timestamp EXIF metadata from field photographs into structured Excel/PDF compliance reports for rural promoters.' }
             ]
           },
