@@ -1,17 +1,36 @@
 # Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro)
 
-> Mixed-Methods UX Researcher & Behavioral Data Analyst based in Ecuador.
+> Mixed-Methods UX Researcher, Behavioral Data Analyst & Computational Social Scientist based in Ecuador.
 
-## Core Identity
+## Executive Biography & Origin
+Alexander Imbaquingo (academically indexed as **Jaime Alexander Imbaquingo Castro**) is an Ecuadorian psychologist, mixed-methods UX researcher, and behavioral data analyst. Trained in Psychology at the **Universidad Técnica del Norte (UTN)** and holding an **M.S. in Clinical Psychology (Emergencies & Disasters)** from **Universidad Estatal de Milagro (UNEMI)**, he expanded his career into computational social science through the **Specialization in Politics, Network Analysis & Big Data at FLACSO Ecuador**.
+
+He bridges human behavioral science with quantitative modeling (Python, SQL, R, NetworkX, Power BI) to reduce product and operational uncertainty. He co-leads UX Research in English for a distributed international team at **Oppia Foundation** (global open-source EdTech), and has led field monitoring, MEAL data automation, and civic tech initiatives with **Children International**, **MIES Ecuador**, **UNICEF Bolivia (UNV)**, and **MINTEL**.
+
+## Verified Digital Identity
 - Brand Name: Alexander Imbaquingo
-- Academic Name: Jaime Alexander Imbaquingo Castro
+- Academic / Legal Name: Jaime Alexander Imbaquingo Castro
+- Location: Ecuador (Remote / Global · Native Spanish & Professional English)
+- Official Portfolio: https://alexandericastro.github.io/
 - Email: alex.imba95@gmail.com
-- LinkedIn: https://www.linkedin.com/in/alexanderimbaquingo/
+- LinkedIn: https://www.linkedin.com/in/jaimealexanderimbaquingocastro/
 - GitHub: https://github.com/alexandericastro
 - Google Scholar: https://scholar.google.com/citations?user=mNEt-mgAAAAJ&hl=es
+- ORCID: https://orcid.org/0009-0001-3526-946X
+- ResearchGate: https://www.researchgate.net/profile/Jaime-Alexander-Imbaquingo-Castro
+- Zenodo (CERN): https://zenodo.org/records/24615509
 
-## Featured Work
-- FLACSO Thesis: "Microélites y contención emocional entre pares: análisis de redes en una comunidad juvenil en Discord" (216,206 valid human messages, 2,808 active users, 104 weeks).
-- Oppia Foundation: Co-Lead, UX Research.
-- Children International & MIES: Self-Service Field Web App & Offline-First ETL (600+ families, 30% -> 65% compliance).
-- Qhatu POS: 43-slide B2B UX Audit & Informal Retail Credit Workflow.
+## Academic Publications & Open Science
+1. **Imbaquingo Castro, J. A. (2026).** *Rasgos de Personalidad (Big Five), Mediación de la Edad, Sesgo de Deseabilidad Social y Sintomatología Ansiosa en Estudiantes Nativos de Educación Superior en Línea: Un Estudio Empírico Mixto (N = 277).* Zenodo (CERN).
+   - Official DOI: https://doi.org/10.5281/zenodo.24615509
+   - Open Dataset & Python Replication Code: https://github.com/alexandericastro/utn-bfq-anxiety-study
+2. **Imbaquingo Castro, J. A. (2026).** *Microélites y contención emocional entre pares: análisis de redes en una comunidad juvenil en Discord* (216,206 valid human messages, 2,808 active users, 104 continuous weeks). FLACSO Ecuador.
+   - Replication Repository: https://github.com/alexandericastro/flacso-discord-network-analysis
+3. **Imbaquingo Castro, J. A. (2022).** *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea.* B.S. Thesis, Universidad Técnica del Norte (UTN), Ecuador.
+   - Institutional Handle: http://repositorio.utn.edu.ec/handle/123456789/12800
+
+## Selected Product & Operational Impact
+- **Oppia Foundation (2026–Present):** Co-Lead, UX Research (Remote · English). Usability testing, cognitive load evaluation for low-connectivity learners, and ResearchOps onboarding playbooks.
+- **Children International & MIES Ecuador (2024–2026):** Built a self-service routing web app (TerritoryOps PWA), centralized Loop/Sheets tracking across 17 community groups (600+ families), and offline-first EXIF/PDF reporting—lifting field compliance from 30% to 65% in 5 months.
+- **Qhatu POS:** 43-slide B2B UX & heuristic audit diagnosing offline/online tablet sync drop-offs and defining product rules for an informal retail credit ("fiado") workflow.
+- **UNICEF Bolivia (UNV) & MINTEL (2023–2025):** Humanitarian information management matrices and coordination of 19 rural Digital Points (130+ learners).
