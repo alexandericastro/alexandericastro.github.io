@@ -41,7 +41,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206e" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
 
   <script type="application/ld+json">
   {
@@ -231,9 +231,25 @@
           <a class="btn-sober" href="/tesis-utn-personalidad-ansiedad/">Ver Tesis UTN 2022 (Hamilton) →</a>
         </div>
 
+        <!-- Resumen Estructurado (Abstract Ejecutivo) -->
+        <section class="abstract-box abstract-data" id="resumen" aria-labelledby="h-resumen-26">
+          <h2 id="h-resumen-26">Resumen estructurado y qué se encontró</h2>
+          <dl class="abstract-grid">
+            <dt>Objetivo</dt>
+            <dd>Desagregar a nivel de facetas por qué el rasgo Tesón supera a Estabilidad Emocional en educación en línea, cuantificar la distorsión por deseabilidad social (<em>BFQ-Lie</em>) y poner a prueba si la madurez rasguística explica el efecto protector de la edad.</dd>
+            <dt>Datos y método</dt>
+            <dd>Reanálisis reproducible en Python sobre la matriz censal anonimizada de <strong>277 estudiantes × 155 variables</strong> (132 ítems BFQ + <em>Lie</em>; 0 valores perdidos; KMO = 0,797): fiabilidad α/ω, regresión jerárquica y por facetas, mediación paralela <em>Bootstrap</em> (5.000 muestras) y segmentación <em>K-Means</em> (k = 3).</dd>
+            <dt>Qué se encontró</dt>
+            <dd>La regresión por facetas explicó el <strong>44,7 % de la varianza</strong> (<em>R²</em> adj. = 42,4 %): <strong>Perseverancia</strong> (β = −0,416, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158) protegen, mientras <strong>Escrupulosidad/Orden resulta nula</strong> (<em>p</em> = 0,1603). Tesón y Energía median totalmente el <strong>59,9 %</strong> del efecto protector de la edad, y el sesgo <em>Lie</em> atenúa el autoinforme ansioso (β = −0,296).</dd>
+            <dt>Reutilización</dt>
+            <dd>Identifica un <strong>26,0 % en alta vulnerabilidad</strong> (<em>n</em> = 72) y libera la matriz completa y scripts reproducibles en GitHub/Zenodo bajo <strong>CC BY 4.0</strong> y estándar <strong>MLCommons Croissant 1.0</strong>.</dd>
+          </dl>
+        </section>
+
         <details class="toc-mobile">
           <summary>Contenido de este estudio</summary>
           <nav>
+            <a href="#resumen">Resumen y qué se encontró</a>
             <a href="#ficha-2026">Ficha técnica del preprint</a>
             <a href="#hallazgos-2026">Hallazgos empíricos (01–05)</a>
             <a href="#tablas-2026">Tablas psicométricas y facetas</a>
@@ -465,6 +481,7 @@ ER  -</pre></div>
       <aside class="toc-desktop" aria-label="Índice del estudio">
         <p class="toc-title">Preprint 2026</p>
         <nav>
+          <a href="#resumen">Resumen y hallazgo</a>
           <a href="#ficha-2026">Ficha técnica</a>
           <a href="#hallazgos-2026">Hallazgos (01–05)</a>
           <a href="#tablas-2026">Tablas α/ω y Facetas</a>
@@ -484,6 +501,7 @@ ER  -</pre></div>
         <a href="/publicaciones/">Publicaciones</a>
         <a href="/datos/">Datos FAIR</a>
         <a href="/tesis-utn-personalidad-ansiedad/">Tesis UTN 2022</a>
+        <a href="/privacidad/">Privacidad</a>
         <a href="./resumen.md">Markdown (IA)</a>
         <a href="./ro-crate-metadata.json">RO-Crate JSON</a>
       </div>
@@ -491,6 +509,6 @@ ER  -</pre></div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
-  <script src="/assets/js/site.js?v=20261206e"></script>
+  <script src="/assets/js/site.js?v=20261206g"></script>
 </body>
 </html>

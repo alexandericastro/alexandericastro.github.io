@@ -44,7 +44,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206f" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
 
   <script type="application/ld+json">
   {
@@ -239,34 +239,37 @@
           </div>
         </div>
 
-        <!-- 3 Role-Based Visitor Routes (Information Scent) -->
-        <div class="route-grid" aria-label="Rutas rápidas según perfil de visitante">
-          <a href="/portafolio/#h-casos" class="route-card">
-            <div>
-              <div class="route-kicker" data-i18n="r1k">Reclutamiento UX / Data</div>
-              <h3 data-i18n="r1t">UX Research &amp; Producto</h3>
-              <p data-i18n="r1d">Co-Lead en Oppia Foundation (EN), auditoría de 43 láminas en Qhatu POS (Canva) y métodos mixtos.</p>
-            </div>
-            <span class="route-cta" data-i18n="r1c">Ver casos de estudio y CV →</span>
-          </a>
+        <!-- 3 Role-Based Visitor Routes (Visually separated from static proof strip) -->
+        <div class="route-section">
+          <p class="route-section-lbl" data-i18n="routeLbl">Explorar según tu perfil</p>
+          <div class="route-grid" aria-label="Rutas rápidas según perfil de visitante">
+            <a href="/portafolio/#h-casos" class="route-card">
+              <div>
+                <div class="route-kicker" data-i18n="r1k">Reclutamiento UX / Data</div>
+                <h3 data-i18n="r1t">UX Research &amp; Producto</h3>
+                <p data-i18n="r1d">Co-Lead en Oppia Foundation (EN), auditoría de 43 láminas en Qhatu POS (Canva) y métodos mixtos.</p>
+              </div>
+              <span class="route-cta" data-i18n="r1c">Ver casos de estudio y CV →</span>
+            </a>
 
-          <a href="/publicaciones/" class="route-card route-data">
-            <div>
-              <div class="route-kicker" data-i18n="r2k">Academia · Agentes IA</div>
-              <h3 data-i18n="r2t">Publicaciones y Datos FAIR</h3>
-              <p data-i18n="r2d">Tesis UTN (2022) y Preprint Zenodo (2026) separados por constructo + CSV 155 cols y Croissant 1.0.</p>
-            </div>
-            <span class="route-cta" data-i18n="r2c">Explorar citas y dataset →</span>
-          </a>
+            <a href="/publicaciones/" class="route-card route-data">
+              <div>
+                <div class="route-kicker" data-i18n="r2k">Academia · Agentes IA</div>
+                <h3 data-i18n="r2t">Publicaciones y Datos FAIR</h3>
+                <p data-i18n="r2d">Tesis UTN (2022) y Preprint Zenodo (2026) separados por constructo + CSV 155 cols y Croissant 1.0.</p>
+              </div>
+              <span class="route-cta" data-i18n="r2c">Explorar citas y dataset →</span>
+            </a>
 
-          <a href="/portafolio/#meal" class="route-card">
-            <div>
-              <div class="route-kicker" data-i18n="r3k">ONG · Sector Público</div>
-              <h3 data-i18n="r3t">MEAL &amp; Civic Tech Offline</h3>
-              <p data-i18n="r3d">MEAL DPro, PWA TerritoryOps, Dynamics 365, KoboToolbox, UNICEF Bolivia y reportes EXIF→PDF.</p>
-            </div>
-            <span class="route-cta" data-i18n="r3c">Ver sistemas y experiencia →</span>
-          </a>
+            <a href="/portafolio/#meal" class="route-card">
+              <div>
+                <div class="route-kicker" data-i18n="r3k">ONG · Sector Público</div>
+                <h3 data-i18n="r3t">MEAL &amp; Civic Tech Offline</h3>
+                <p data-i18n="r3d">MEAL DPro, PWA TerritoryOps, Dynamics 365, KoboToolbox, UNICEF Bolivia y reportes EXIF→PDF.</p>
+              </div>
+              <span class="route-cta" data-i18n="r3c">Ver sistemas y experiencia →</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -337,6 +340,7 @@
               <div class="pub-actions">
                 <a href="/big-five-ansiedad-educacion-en-linea-2026/" data-i18n="lnkSheet">Abrir estudio 2026 →</a>
                 <a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">Concept DOI ↗</a>
+                <a href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer" data-i18n="lnkCode">Código Python (GitHub) ↗</a>
                 <a href="/datos/#utn-bfq-277" data-i18n="lnkCsv">Dataset CSV</a>
               </div>
             </div>
@@ -421,6 +425,7 @@
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="/llms.txt">llms.txt</a>
         <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>
       </div>
@@ -439,6 +444,7 @@
         imp2: 'Cobertura censal en Psicología en Línea (UTN), liberada como dataset FAIR abierto (<strong>CC BY 4.0</strong> · Zenodo).',
         imp3v: '+1.230 personas', imp3d: '4 programas sociales',
         imp3: 'Beneficiarios directos gestionados en campo (610 NNA/familias, 5 comunidades, 19 Puntos Digitales y adultos mayores).',
+        routeLbl: 'Explorar según tu perfil',
         r1k: 'Reclutamiento UX / Data', r1t: 'UX Research & Producto', r1d: 'Co-Lead en Oppia Foundation (EN), auditoría de 43 láminas en Qhatu POS (Canva) y métodos mixtos.', r1c: 'Ver casos de estudio y CV →',
         r2k: 'Academia · Agentes IA', r2t: 'Publicaciones y Datos FAIR', r2d: 'Tesis UTN (2022) y Preprint Zenodo (2026) separados por constructo + CSV 155 cols y Croissant 1.0.', r2c: 'Explorar citas y dataset →',
         r3k: 'ONG · Sector Público', r3t: 'MEAL & Civic Tech Offline', r3d: 'MEAL DPro, PWA TerritoryOps, Dynamics 365, KoboToolbox, UNICEF Bolivia y reportes EXIF→PDF.', r3c: 'Ver sistemas y experiencia →',
@@ -452,7 +458,7 @@
         p2t: 'Ciencia abierta y reproducibilidad', p2d: 'Datasets anonimizados FAIR (0 PII, CC BY 4.0, Croissant 1.0), fiabilidad α/ω, mediación Bootstrap y código auditable en Python y R.',
         p3t: 'UX Research y tecnología cívica', p3d: 'Usabilidad en contextos de conectividad limitada (EdTech), auditorías heurísticas B2B y herramientas offline-first para monitoreo social en campo.',
         hPub: 'Publicaciones seleccionadas', seeAllPub: 'Ver archivo completo →',
-        lnkSheet: 'Abrir estudio 2026 →', lnkCsv: 'Dataset CSV', lnkUtn: 'Abrir tesis 2022 (ES/PT/EN) →',
+        lnkSheet: 'Abrir estudio 2026 →', lnkCode: 'Código Python (GitHub) ↗', lnkCsv: 'Dataset CSV', lnkUtn: 'Abrir tesis 2022 (ES/PT/EN) →',
         kData: 'Datos abiertos FAIR · MLCommons Croissant 1.0',
         dData: 'Data Card interactiva con vista previa real, diccionario de 155 variables, código Python/R en 3 líneas y manifiesto Croissant 1.0 (0 PII, 0 perdidos). <a href="/datos/">Explorar Data Card →</a>',
         hEdu: 'Formación académica y títulos',
@@ -472,6 +478,7 @@
         imp2: 'Near-census cohort coverage in Online Psychology (UTN), published as an open FAIR dataset (<strong>CC BY 4.0</strong> · Zenodo).',
         imp3v: '1,230+ people', imp3d: '4 social programs',
         imp3: 'Direct field beneficiaries managed across 4 programs (610 youth/families, 5 border communities, 19 Digital Hubs & older adults).',
+        routeLbl: 'Explore by visitor role',
         r1k: 'UX / Data Hiring', r1t: 'UX Research & Product', r1d: 'Co-Lead at Oppia Foundation (EN), 43-slide Qhatu POS heuristic audit (Canva), and mixed-methods UX.', r1c: 'View case studies & CV →',
         r2k: 'Academia · AI Agents', r2t: 'Publications & FAIR Data', r2d: 'UTN Thesis (2022) and Zenodo Preprint (2026) cleanly separated by construct + 155-col CSV & Croissant 1.0.', r2c: 'Explore citations & dataset →',
         r3k: 'NGOs · Public Sector', r3t: 'MEAL & Offline Civic Tech', r3d: 'MEAL DPro, TerritoryOps PWA, Dynamics 365, KoboToolbox, UNICEF Bolivia, and offline EXIF→PDF tools.', r3c: 'View systems & experience →',
@@ -485,7 +492,7 @@
         p2t: 'Open Science & Reproducibility', p2d: 'FAIR anonymized datasets (0 PII, CC BY 4.0, Croissant 1.0), α/ω reliability, Bootstrap mediation, and auditable Python and R pipelines.',
         p3t: 'UX Research & Civic Tech', p3d: 'Usability under low-connectivity constraints (EdTech), B2B heuristic audits, and offline-first tools for rural field operations.',
         hPub: 'Selected Publications', seeAllPub: 'Full archive →',
-        lnkSheet: 'Open 2026 study →', lnkCsv: 'CSV Dataset', lnkUtn: 'Open 2022 thesis (ES/PT/EN) →',
+        lnkSheet: 'Open 2026 study →', lnkCode: 'Python Code (GitHub) ↗', lnkCsv: 'CSV Dataset', lnkUtn: 'Open 2022 thesis (ES/PT/EN) →',
         kData: 'FAIR Open Data · MLCommons Croissant 1.0',
         dData: 'Interactive Data Card with live row preview, 155-variable schema, 3-line Python/R loader, and Croissant 1.0 manifest (0 PII, zero missing). <a href="/datos/">Explore Data Card →</a>',
         hEdu: 'Education & Degrees',
@@ -505,6 +512,7 @@
         imp2: 'Cobertura censitária em Psicologia EAD (UTN), publicada como dataset FAIR aberto (<strong>CC BY 4.0</strong> · Zenodo).',
         imp3v: '+1.230 pessoas', imp3d: '4 programas sociais',
         imp3: 'Beneficiários diretos geridos em campo (610 crianças/famílias, 5 comunidades, 19 Pontos Digitais e idosos).',
+        routeLbl: 'Explorar por perfil',
         r1k: 'Vagas UX / Dados', r1t: 'UX Research & Produto', r1d: 'Co-Lead na Oppia Foundation (EN), auditoria de 43 telas Qhatu POS (Canva) e métodos mistos.', r1c: 'Ver casos de estudo e CV →',
         r2k: 'Academia · Agentes IA', r2t: 'Publicações e Dados FAIR', r2d: 'Tese UTN (2022) e Preprint Zenodo (2026) separados por construto + CSV 155 cols e Croissant 1.0.', r2c: 'Explorar citações e dataset →',
         r3k: 'ONGs · Setor Público', r3t: 'MEAL & Civic Tech Offline', r3d: 'MEAL DPro, PWA TerritoryOps, Dynamics 365, KoboToolbox, UNICEF Bolívia e relatórios EXIF→PDF.', r3c: 'Ver sistemas e experiência →',
@@ -518,7 +526,7 @@
         p2t: 'Ciência aberta e reprodutibilidade', p2d: 'Datasets anonimizados FAIR (0 PII, CC BY 4.0, Croissant 1.0), fidedignidade α/ω, mediação Bootstrap e código aberto em Python e R.',
         p3t: 'UX Research e tecnologia cívica', p3d: 'Usabilidade em baixa conectividade (EdTech), auditoria B2B e ferramentas offline-first para operações sociais em campo.',
         hPub: 'Publicações selecionadas', seeAllPub: 'Arquivo completo →',
-        lnkSheet: 'Abrir estudo 2026 →', lnkCsv: 'Dataset CSV', lnkUtn: 'Abrir tese 2022 (ES/PT/EN) →',
+        lnkSheet: 'Abrir estudo 2026 →', lnkCode: 'Código Python (GitHub) ↗', lnkCsv: 'Dataset CSV', lnkUtn: 'Abrir tese 2022 (ES/PT/EN) →',
         kData: 'Dados abertos FAIR · MLCommons Croissant 1.0',
         dData: 'Data Card interativo com amostra real, dicionário de 155 variáveis, código Python/R em 3 linhas e manifesto Croissant 1.0 (0 PII). <a href="/datos/">Explorar Data Card →</a>',
         hEdu: 'Formação académica e títulos',
@@ -531,6 +539,6 @@
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206f"></script>
+  <script src="/assets/js/site.js?v=20261206g"></script>
 </body>
 </html>

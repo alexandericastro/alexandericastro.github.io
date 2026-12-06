@@ -412,6 +412,64 @@ h2 {
 }
 .section-heading h2 { margin: 0; }
 
+/* Document / Study Section Rhythm & Structured Abstract */
+.section-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  margin: 2.75rem 0 1.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-hairline);
+}
+.section-bar h2 {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-size: clamp(1.18rem, 2.2vw, 1.44rem);
+}
+.doc-main h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--border-hairline);
+}
+.abstract-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  padding: 1.2rem 1.35rem;
+  margin: 1.35rem 0 1.75rem;
+}
+.abstract-box.abstract-data { border-left-color: var(--accent-data); }
+.abstract-box h2 {
+  margin: 0 0 0.8rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+}
+.abstract-grid {
+  display: grid;
+  grid-template-columns: 124px minmax(0, 1fr);
+  gap: 0.55rem 1rem;
+  margin: 0;
+  font-size: 0.91rem;
+}
+.abstract-grid dt {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.73rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  padding-top: 0.14rem;
+}
+.abstract-box.abstract-data .abstract-grid dt { color: var(--accent-data); }
+.abstract-grid dd { margin: 0; color: var(--text-secondary); line-height: 1.58; }
+
 h3 {
   font-size: 1.05rem;
   font-weight: 600;
@@ -1003,10 +1061,10 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   margin-top: 1.65rem;
 }
 .impact-cell {
-  background: var(--bg-card);
+  background: var(--bg-band);
   border: 1px solid var(--border-hairline);
   border-radius: 10px;
-  padding: 1rem 1.15rem;
+  padding: 1.05rem 1.15rem;
 }
 .impact-head {
   display: flex;
@@ -1059,11 +1117,24 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
 }
 
 /* Visitor Role Routing Cards (Layer-Cake Information Scent) */
+.route-section {
+  margin-top: 2rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border-hairline);
+}
+.route-section-lbl {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin: 0 0 0.85rem;
+}
 .route-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
-  margin-top: 1.15rem;
 }
 .route-card {
   display: flex;
@@ -1071,17 +1142,21 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   justify-content: space-between;
   background: var(--bg-card);
   border: 1px solid var(--border-hairline);
+  border-top: 2.5px solid var(--accent);
   border-radius: 10px;
-  padding: 1rem 1.1rem;
+  padding: 1.05rem 1.15rem;
   text-decoration: none;
   color: inherit;
-  transition: border-color 160ms ease, transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 160ms ease;
+  transition: border-color 160ms ease, transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 160ms ease, box-shadow 180ms ease;
 }
+.route-card.route-data { border-top-color: var(--accent-data); }
 .route-card:hover {
   border-color: var(--accent);
   transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
   text-decoration: none;
 }
+.route-card.route-data:hover { border-color: var(--accent-data); }
 .route-card:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -1360,6 +1435,9 @@ html[data-theme="dark"] .btn-sober-primary:hover { color: #0D1114; }
   .pub-rail { flex-direction: row; align-items: center; gap: 0.45rem; }
   .pub-year { justify-self: start; }
   .meta-grid { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
+  .abstract-grid { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
+  .abstract-grid dt { margin-top: 0.55rem; }
+  .abstract-grid dt:first-child { margin-top: 0; }
   .meta-grid dt { margin-top: 0.6rem; }
   .meta-grid dt:first-child { margin-top: 0; }
   .case-grid-3, .skills-grid { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; }

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacidad, Cero Cookies y Aviso Legal — Alexander Imbaquingo</title>
+  <meta name="description" content="Política de privacidad y transparencia técnica de alexandericastro.github.io: sitio estático sin cookies de rastreo ni analítica publicitaria, cumplimiento LOPDP (Ecuador) y GDPR/ePrivacy (UE), ética 0 PII y licencia CC BY 4.0." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Jaime Alexander Imbaquingo Castro" />
+  <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="canonical" href="https://alexandericastro.github.io/privacidad/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('site-theme'); } catch (e) {}
+      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var t = d ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+      var m = document.getElementById('meta-theme-color');
+      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacidad, Cero Cookies y Aviso Legal — Alexander Imbaquingo",
+    "url": "https://alexandericastro.github.io/privacidad/",
+    "author": { "@id": "https://alexandericastro.github.io/#person" }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="site-brand">
+        <img src="/alexander-imbaquingo.jpg" width="30" height="30" alt="" class="brand-photo" />
+        <span class="notranslate" translate="no">Alexander Imbaquingo</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/datos/" data-i18n="navData">Datos y Código</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch notranslate" translate="no" role="group" aria-label="Idioma">
+          <button type="button" class="active" data-set-lang="es">ES</button>
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="pt">PT</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-lbl">Oscuro</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menú móvil">
+    <div class="drawer-head">
+      <span class="drawer-title" data-i18n="drawerTitle">Navegación</span>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="/" data-i18n="navBio">Biografía</a>
+      <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+      <a href="/datos/" data-i18n="navData">Datos y Código</a>
+      <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+    </nav>
+    <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
+    <div class="drawer-nav">
+      <button type="button" class="drawer-lang-btn active" data-set-lang="es">Español (ES)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="en">English (EN)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="pt">Português (PT-BR)</button>
+    </div>
+  </aside>
+
+  <main>
+    <section class="band">
+      <div class="container-narrow">
+        <nav class="breadcrumb" aria-label="Ruta">
+          <a href="/" data-i18n="navBio">Biografía</a>
+          <span>/</span>
+          <span data-i18n="navPriv">Privacidad y aviso</span>
+        </nav>
+        <p class="kicker" style="color:var(--accent-data);" data-i18n="prKicker">Privacidad por Diseño · Cero Cookies de Rastreo · LOPDP &amp; GDPR</p>
+        <h1 data-i18n="prTitle">Privacidad, transparencia técnica y aviso legal</h1>
+        <p data-i18n="prLead">
+          Este sitio académico y profesional funciona como página estática sin rastreadores publicitarios, sin analítica invasiva y sin formularios que almacenen datos personales. Por esta razón no muestra ventanas emergentes de consentimiento de cookies.
+        </p>
+      </div>
+    </section>
+
+    <section class="band band-alt band-last">
+      <div class="container-narrow">
+        <dl class="meta-grid">
+          <dt data-i18n="pr1t">1. Cero cookies de rastreo</dt>
+          <dd data-i18n="pr1d">No se instalan cookies de seguimiento, perfiles publicitarios, píxeles de redes sociales ni Google Analytics. El navegador únicamente guarda de forma local (<code>localStorage</code>) tus preferencias estrictamente funcionales de tema visual (<code>site-theme</code>) e idioma (<code>site-lang</code>), exentas de banners bajo el Art. 5.3 de la Directiva ePrivacy (UE) y la LOPDP de Ecuador.</dd>
+
+          <dt data-i18n="pr2t">2. Infraestructura y terceros</dt>
+          <dd data-i18n="pr2d">El sitio se aloja en <strong>GitHub Pages</strong> (GitHub, Inc.), que puede procesar registros técnicos estándar de IP por seguridad y entrega de red según su propia política de privacidad. Además se cargan tipografías desde Google Fonts y, en la página de Publicaciones, una consulta de solo lectura a la API pública de DataCite para contar citas de DOI sin enviar datos personales.</dd>
+
+          <dt data-i18n="pr3t">3. Ética de datos abiertos</dt>
+          <dd data-i18n="pr3d">Los conjuntos de datos publicados en <code>/datos/</code> pasan por anonimización irreversible (<code>0 PII</code>: sin nombres, correos ni marcas temporales) antes de su publicación académica.</dd>
+
+          <dt data-i18n="pr4t">4. Propiedad intelectual</dt>
+          <dd data-i18n="pr4d">Salvo indicación contraria (como el retrato personal con derechos reservados), las fichas verificadas, tablas, gráficos científicos y datasets se distribuyen bajo licencia <strong>Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</strong>.</dd>
+
+          <dt data-i18n="pr5t">5. Responsable y derechos</dt>
+          <dd data-i18n="pr5d">Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-narrow footer-inner">
+      <span>© 2022–2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a></span>
+      <div class="footer-links">
+        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/datos/" data-i18n="navData">Datos y Código</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
+  <script>
+    window.PAGE_I18N = {
+      es: {
+        prKicker: 'Privacidad por Diseño · Cero Cookies de Rastreo · LOPDP & GDPR',
+        prTitle: 'Privacidad, transparencia técnica y aviso legal',
+        prLead: 'Este sitio académico y profesional funciona como página estática sin rastreadores publicitarios, sin analítica invasiva y sin formularios que almacenen datos personales. Por esta razón no muestra ventanas emergentes de consentimiento de cookies.',
+        pr1t: '1. Cero cookies de rastreo',
+        pr1d: 'No se instalan cookies de seguimiento, perfiles publicitarios, píxeles de redes sociales ni Google Analytics. El navegador únicamente guarda de forma local (localStorage) tus preferencias estrictamente funcionales de tema visual (site-theme) e idioma (site-lang), exentas de banners bajo el Art. 5.3 de la Directiva ePrivacy (UE) y la LOPDP de Ecuador.',
+        pr2t: '2. Infraestructura y terceros',
+        pr2d: 'El sitio se aloja en GitHub Pages (GitHub, Inc.), que puede procesar registros técnicos estándar de IP por seguridad y entrega de red según su propia política de privacidad. Además se cargan tipografías desde Google Fonts y, en la página de Publicaciones, una consulta de solo lectura a la API pública de DataCite para contar citas de DOI sin enviar datos personales.',
+        pr3t: '3. Ética de datos abiertos',
+        pr3d: 'Los conjuntos de datos publicados en /datos/ pasan por anonimización irreversible (0 PII: sin nombres, correos ni marcas temporales) antes de su publicación académica.',
+        pr4t: '4. Propiedad intelectual',
+        pr4d: 'Salvo indicación contraria (como el retrato personal con derechos reservados), las fichas verificadas, tablas, gráficos científicos y datasets se distribuyen bajo licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).',
+        pr5t: '5. Responsable y derechos',
+        pr5d: 'Titular: Jaime Alexander Imbaquingo Castro (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a alex.imba95@gmail.com.'
+      },
+      en: {
+        prKicker: 'Privacy by Design · Zero Tracking Cookies · LOPDP & GDPR',
+        prTitle: 'Privacy, Technical Transparency & Legal Notice',
+        prLead: 'This academic and professional website runs as a static site with zero ad trackers, zero behavioral analytics, and zero data-collecting forms. Therefore, no cookie consent popup is required.',
+        pr1t: '1. Zero Tracking Cookies',
+        pr1d: 'No tracking cookies, ad profiles, social pixels, or Google Analytics are installed. Your browser only stores two strictly functional local preferences (site-theme and site-lang in localStorage), exempt from consent banners under EU ePrivacy Art. 5(3), GDPR, and Ecuador LOPDP.',
+        pr2t: '2. Hosting & Third Parties',
+        pr2d: 'Hosted on GitHub Pages (GitHub, Inc.), which may log standard network IP requests for security and delivery. Web fonts are served via Google Fonts, and the Publications page performs a read-only call to DataCite public REST API for DOI citation counts without transmitting personal data.',
+        pr3t: '3. Open Data Ethics',
+        pr3d: 'All open datasets published under /datos/ undergo irreversible anonymization (0 PII: no names, emails, or timestamps) prior to release.',
+        pr4t: '4. Licensing',
+        pr4d: 'Unless noted otherwise (such as the personal portrait photo, all rights reserved), research summaries, tables, figures, and datasets are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).',
+        pr5t: '5. Controller & Contact',
+        pr5d: 'Owner: Jaime Alexander Imbaquingo Castro (Ecuador). For any privacy, data-rights, or licensing inquiries, contact alex.imba95@gmail.com.'
+      },
+      pt: {
+        prKicker: 'Privacidade por Design · Zero Cookies de Rastreamento · LOPDP & GDPR',
+        prTitle: 'Privacidade, transparência técnica e aviso legal',
+        prLead: 'Este site acadêmico e profissional opera como página estática sem rastreadores publicitários, sem analytics invasivo e sem formulários que coletem dados pessoais. Por isso não exibe pop-ups de cookies.',
+        pr1t: '1. Zero cookies de rastreamento',
+        pr1d: 'Nenhum cookie de rastreamento, anúncio ou Google Analytics é instalado. O navegador salva apenas preferências funcionais locais (site-theme e site-lang em localStorage), isentas de banner sob a Diretiva ePrivacy (UE), GDPR e LOPDP do Equador.',
+        pr2t: '2. Infraestrutura e terceiros',
+        pr2d: 'Hospedado no GitHub Pages (GitHub, Inc.), que pode processar logs técnicos padrão de IP por segurança de rede. Fontes são carregadas via Google Fonts e a página Publicações faz leitura anônima da API pública DataCite para contagem de citações.',
+        pr3t: '3. Ética em dados abertos',
+        pr3d: 'Todos os datasets em /datos/ passam por anonimização irreversível (0 PII) antes da publicação científica.',
+        pr4t: '4. Licença',
+        pr4d: 'Salvo indicação em contrário (como o retrato pessoal com direitos reservados), fichas, tabelas, gráficos e datasets seguem licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0).',
+        pr5t: '5. Contato e direitos',
+        pr5d: 'Titular: Jaime Alexander Imbaquingo Castro (Equador). Para solicitações sobre privacidade ou licenciamento, escreva para alex.imba95@gmail.com.'
+      }
+    };
+  </script>
+  <script src="/assets/js/site.js?v=20261206g"></script>
+</body>
+</html>
