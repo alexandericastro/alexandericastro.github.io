@@ -1320,6 +1320,7 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .route-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1381,33 +1382,46 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   color: var(--text-primary);
   text-decoration: none;
 }
-.route-card h3 a:hover { text-decoration: underline; }
+.route-card h3 a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 10px;
+}
+.route-card h3 a:hover { text-decoration: none; }
 .route-actions {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem 0.75rem;
+  gap: 0.45rem;
   padding-top: 0.55rem;
   margin-top: 0.2rem;
   border-top: 1px solid color-mix(in srgb, var(--border-hairline) 75%, transparent);
 }
+.route-cta { white-space: nowrap; }
 .route-sub-cta {
+  position: relative;
+  z-index: 2;
+  white-space: nowrap;
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 0.73rem;
+  font-size: 0.71rem;
   color: var(--text-muted);
   text-decoration: none;
-  padding: 0.22rem 0.5rem;
+  padding: 0.2rem 0.46rem;
   border-radius: 6px;
   border: 1px solid var(--border-hairline);
   background: var(--bg-card);
-  transition: border-color 150ms ease, color 150ms ease;
+  transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
 }
 .route-sub-cta:hover {
-  border-color: var(--border-strong);
+  border-color: var(--accent);
   color: var(--text-primary);
   text-decoration: none;
 }
+.route-card.route-meal .route-sub-cta:hover { border-color: var(--accent-meal); }
+.route-card.route-data .route-sub-cta:hover { border-color: var(--accent-data); }
 @media (pointer: coarse) {
   .route-cta, .route-sub-cta { min-height: 36px; display: inline-flex; align-items: center; }
 }
