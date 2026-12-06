@@ -58,7 +58,6 @@ Alexander Imbaquingo (academic signature: Jaime Alexander Imbaquingo Castro) bri
 - **Model Note (Exact Disambiguation):** In the hierarchical domain model (`R² = 39.7%`), `BFQ-Lie` has `β = -0.296` (`t = -5.97`, `p < 0.0001`). In the 10-predictor facet model (`R² = 44.7%`, adj. `R² = 42.4%`), `BFQ-Lie` has `β = -0.275` (`t = -5.59`, `p < 0.0001`), **Perseverance** (`Pe_mean`) has `β = -0.416` (`p < 0.0001`), **Dynamism** (`Di_mean`) has `β = -0.158` (`p = 0.0154`), and **Scrupulousness/Orderliness** (`Es_mean`) is statistically **null** (`β = +0.081`, `p = 0.1603`). Parallel Bootstrap age mediation (5,000 iterations) accounts for **59.9%** of the age effect via Conscientiousness (`ab = -0.0398`) and Energy (`ab = -0.0307`).
 
 ## 4. Free Client-Side Tools
-Available at `https://alexandericastro.github.io/herramientas/` (100% browser-local, 0 cookies, 0 data upload, ES/EN/PT):
 1. **MEAL Sample Size & Power Calculator:** Cochran (1977) + Finite Population Correction + Design Effect (DEFF, Kish 1965) + Non-Response + Hamilton Largest-Remainder Stratification + Two-Proportions Baseline/Endline & A/B UX Power.
 2. **SUS Usability & Psychometric Auditor:** Brooke (1996) individual & batch CSV/Excel scoring + Lewis & Sauro (2009) Usability/Learnability + exact Student-t 95% CI + Sauro & Lewis (2016) Curved Grade + Cronbach's alpha + Straight-Lining detector with live sensitivity exclusion.
 

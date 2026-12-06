@@ -8,7 +8,6 @@ GitHub: https://github.com/alexandericastro
 
 /* SITE */
 Standards: HTML5, CSS3, Vanilla JS, WCAG 2.2 AAA + APCA, Schema.org JSON-LD, MLCommons Croissant 1.0, RO-Crate 1.2, A2A Agent Card, Atom/JSON Feeds, FAIR Open Data
-Tools: 100% browser-local MEAL Sample Size Calculator & SUS Psychometric Auditor (/herramientas/)
 Privacy: Zero cookies, zero tracking scripts, LOPDP (Ecuador) & GDPR/ePrivacy Art. 5.3 compliant
 License: CC BY 4.0 (scientific texts, tables, figures & datasets)
 Updated: 2026-12-06

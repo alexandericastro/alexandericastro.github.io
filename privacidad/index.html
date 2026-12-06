@@ -52,7 +52,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206k" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206m" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -102,7 +102,6 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
       </nav>
@@ -134,7 +133,6 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
-      <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
       <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -178,8 +176,8 @@
           <dt data-i18n="pr4t">4. Propiedad intelectual</dt>
           <dd data-i18n="pr4d" data-i18n-html="1">Salvo indicación contraria (como el retrato personal con derechos reservados), las fichas verificadas, tablas, gráficos científicos y datasets se distribuyen bajo licencia <strong>Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</strong>.</dd>
 
-          <dt data-i18n="pr5t">5. Herramientas interactivas locales</dt>
-          <dd data-i18n="pr5d" data-i18n-html="1">Las calculadoras de muestreo MEAL y usabilidad SUS en <a href="/herramientas/">/herramientas/</a> y el borrador de correo en <code>/portafolio/#contacto</code> se ejecutan <strong>100 % en la memoria de tu navegador</strong>. Ningún archivo CSV, puntaje o texto ingresado se envía ni almacena en servidores externos.</dd>
+          <dt data-i18n="pr5t">5. Interacciones locales sin servidor</dt>
+          <dd data-i18n="pr5d" data-i18n-html="1">El borrador rápido de correo en <code>/portafolio/#contacto</code> y los filtros de búsqueda en <code>/publicaciones/</code> se ejecutan <strong>100 % en tu navegador</strong> sin enviar ni almacenar datos en servidores externos.</dd>
 
           <dt data-i18n="pr6t">6. Responsable y derechos</dt>
           <dd data-i18n="pr6d" data-i18n-html="1">Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.</dd>
@@ -195,7 +193,6 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
         <a href="/llms.txt">llms.txt</a>
       </div>
@@ -219,8 +216,8 @@
         pr3d: 'Los conjuntos de datos publicados en /datos/ pasan por anonimización irreversible (0 PII: sin nombres, correos ni marcas temporales) antes de su publicación académica.',
         pr4t: '4. Propiedad intelectual',
         pr4d: 'Salvo indicación contraria (como el retrato personal con derechos reservados), las fichas verificadas, tablas, gráficos científicos y datasets se distribuyen bajo licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).',
-        pr5t: '5. Herramientas interactivas locales',
-        pr5d: 'Las calculadoras de muestreo MEAL y usabilidad SUS en <a href="/herramientas/">/herramientas/</a> y el borrador de correo en <code>/portafolio/#contacto</code> se ejecutan <strong>100 % en la memoria de tu navegador</strong>. Ningún archivo CSV, puntaje o texto ingresado se envía ni almacena en servidores externos.',
+        pr5t: '5. Interacciones locales sin servidor',
+        pr5d: 'El borrador rápido de correo en <code>/portafolio/#contacto</code> y los filtros de búsqueda en <code>/publicaciones/</code> se ejecutan <strong>100 % en tu navegador</strong> sin enviar ni almacenar datos en servidores externos.',
         pr6t: '6. Responsable y derechos',
         pr6d: 'Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.'
       },
@@ -238,8 +235,8 @@
         pr3d: 'All open datasets published under /datos/ undergo irreversible anonymization (0 PII: no names, emails, or timestamps) prior to release.',
         pr4t: '4. Licensing',
         pr4d: 'Unless noted otherwise (such as the personal portrait photo, all rights reserved), research summaries, tables, figures, and datasets are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).',
-        pr5t: '5. Browser-Local Interactive Tools',
-        pr5d: 'Both calculators under <a href="/herramientas/">/herramientas/</a> (MEAL sampling &amp; SUS audit) and the optional message composer at <code>/portafolio/#contacto</code> execute <strong>100% inside your browser memory</strong>. Zero CSV uploads, scores, or text leave your device.',
+        pr5t: '5. Client-Side Only Interactions',
+        pr5d: 'The optional email composer at <code>/portafolio/#contacto</code> and publication filters run <strong>100% inside your browser</strong> without sending or storing data on external servers.',
         pr6t: '6. Controller & Contact',
         pr6d: 'Owner: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). For any privacy, data-rights, or licensing inquiries, contact <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.'
       },
@@ -257,13 +254,13 @@
         pr3d: 'Todos os datasets em /datos/ passam por anonimização irreversível (0 PII) antes da publicação científica.',
         pr4t: '4. Licença',
         pr4d: 'Salvo indicação em contrário (como o retrato pessoal com direitos reservados), fichas, tabelas, gráficos e datasets seguem licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0).',
-        pr5t: '5. Ferramentas interativas locais',
-        pr5d: 'As calculadoras em <a href="/herramientas/">/herramientas/</a> (amostragem MEAL e usabilidade SUS) e o rascunho de mensagem em <code>/portafolio/#contacto</code> rodam <strong>100% na memória do navegador</strong>. Nenhum CSV, pontuação ou texto é enviado a servidores.',
+        pr5t: '5. Interações locais sem servidor',
+        pr5d: 'O rascunho de mensagem em <code>/portafolio/#contacto</code> e os filtros de busca rodam <strong>100% no seu navegador</strong> sem enviar nem armazenar dados em servidores.',
         pr6t: '6. Contato e direitos',
         pr6d: 'Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Equador). Para solicitações sobre privacidade ou licenciamento, escreva para <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.'
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206l" defer></script>
+  <script src="/assets/js/site.js?v=20261206m" defer></script>
 </body>
 </html>

@@ -87,7 +87,7 @@
       tocCopyBtn: 'Copiar enlace de esta ficha',
       citesSuffix: 'citas · DataCite',
       lbDialog: 'Visor de imagen científica', lbOut: 'Alejar', lbIn: 'Acercar',
-      lbReset: 'Restablecer zoom al 100%', lbDl: 'Descargar PNG ↓', lbClose: '× Cerrar',
+      lbReset: 'Restablecer zoom al 100%', lbDl: 'PNG ↓', lbClose: '× Cerrar',
       lbPrev: 'Figura anterior', lbNext: 'Figura siguiente', lbErr: 'No se pudo cargar la imagen.'
     },
     en: {
@@ -115,7 +115,7 @@
       tocCopyBtn: 'Copy page link',
       citesSuffix: 'citations · DataCite',
       lbDialog: 'Scientific image viewer', lbOut: 'Zoom out', lbIn: 'Zoom in',
-      lbReset: 'Reset zoom to 100%', lbDl: 'Download PNG ↓', lbClose: '× Close',
+      lbReset: 'Reset zoom to 100%', lbDl: 'PNG ↓', lbClose: '× Close',
       lbPrev: 'Previous figure', lbNext: 'Next figure', lbErr: 'Image could not be loaded.'
     },
     pt: {
@@ -143,7 +143,7 @@
       tocCopyBtn: 'Copiar link desta ficha',
       citesSuffix: 'citações · DataCite',
       lbDialog: 'Visualizador de imagem científica', lbOut: 'Reduzir zoom', lbIn: 'Ampliar zoom',
-      lbReset: 'Redefinir zoom para 100%', lbDl: 'Baixar PNG ↓', lbClose: '× Fechar',
+      lbReset: 'Redefinir zoom para 100%', lbDl: 'PNG ↓', lbClose: '× Fechar',
       lbPrev: 'Figura anterior', lbNext: 'Próxima figura', lbErr: 'Não foi possível carregar a imagem.'
     }
   };
@@ -652,18 +652,22 @@
     el.innerHTML =
       '<div class="lb-bar">' +
         '<span class="mono" id="lb-zoom-lbl" aria-live="polite" aria-atomic="true">100%</span>' +
-        '<div class="lb-controls">' +
-          '<button type="button" class="lb-btn hidden" id="lb-prev" aria-label="Figura anterior">←</button>' +
-          '<button type="button" class="lb-btn hidden" id="lb-next" aria-label="Figura siguiente">→</button>' +
-          '<button type="button" class="lb-btn" id="lb-out" aria-label="Alejar">−</button>' +
-          '<button type="button" class="lb-btn" id="lb-reset">100%</button>' +
-          '<button type="button" class="lb-btn" id="lb-in" aria-label="Acercar">+</button>' +
-          '<a class="lb-btn" id="lb-dl" href="#" download>Descargar PNG ↓</a>' +
-          '<button type="button" class="lb-btn" id="lb-close" aria-label="Cerrar">× Cerrar</button>' +
-        '</div>' +
+        '<button type="button" class="lb-btn" id="lb-close" aria-label="Cerrar">× Cerrar</button>' +
       '</div>' +
       '<div class="lb-stage" id="lb-stage"><img id="lb-img" src="" alt="" draggable="false" /></div>' +
-      '<div class="lb-caption" id="lb-cap"></div>';
+      '<div class="lb-dock">' +
+        '<div class="lb-caption" id="lb-cap"></div>' +
+        '<div class="lb-controls lb-thumb-bar">' +
+          '<button type="button" class="lb-btn lb-nav-btn hidden" id="lb-prev" aria-label="Figura anterior">←</button>' +
+          '<div class="lb-zoom-group">' +
+            '<button type="button" class="lb-btn" id="lb-out" aria-label="Alejar">−</button>' +
+            '<button type="button" class="lb-btn" id="lb-reset">100%</button>' +
+            '<button type="button" class="lb-btn" id="lb-in" aria-label="Acercar">+</button>' +
+            '<a class="lb-btn" id="lb-dl" href="#" download>PNG ↓</a>' +
+          '</div>' +
+          '<button type="button" class="lb-btn lb-nav-btn hidden" id="lb-next" aria-label="Figura siguiente">→</button>' +
+        '</div>' +
+      '</div>';
     document.body.appendChild(el);
 
     var stage = el.querySelector('#lb-stage');
@@ -682,8 +686,22 @@
       }
     }
 
-    /* Real pointer drag pan when zoomed (#245) */
+    /* Real pointer drag pan when zoomed (#245) + thumb horizontal swipe when 100% */
     var dragging = false, startX = 0, startY = 0, sLeft = 0, sTop = 0;
+    var swipeX = 0, swipeY = 0, swiping = false;
+    stage.addEventListener('touchstart', function (ev) {
+      if (lbScale > 1.01 || lbTriggers.length <= 1 || ev.touches.length !== 1) { swiping = false; return; }
+      swiping = true;
+      swipeX = ev.touches[0].clientX;
+      swipeY = ev.touches[0].clientY;
+    }, { passive: true });
+    stage.addEventListener('touchend', function (ev) {
+      if (!swiping || !ev.changedTouches.length) return;
+      swiping = false;
+      var dx = ev.changedTouches[0].clientX - swipeX;
+      var dy = Math.abs(ev.changedTouches[0].clientY - swipeY);
+      if (Math.abs(dx) > 54 && dy < 54) stepLightbox(dx < 0 ? 1 : -1);
+    }, { passive: true });
     img.addEventListener('pointerdown', function (ev) {
       if (lbScale <= 1.01) return;
       dragging = true;

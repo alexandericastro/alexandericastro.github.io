@@ -1,6 +1,6 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Alexander Imbaquingo — Publicaciones, Datos FAIR y Herramientas UX/MEAL",
+  "title": "Alexander Imbaquingo — Publicaciones y Datos Abiertos FAIR",
   "home_page_url": "https://alexandericastro.github.io/",
   "feed_url": "https://alexandericastro.github.io/feed.json",
   "language": "es",
@@ -11,13 +11,6 @@
     }
   ],
   "items": [
-    {
-      "id": "https://alexandericastro.github.io/herramientas/",
-      "url": "https://alexandericastro.github.io/herramientas/",
-      "title": "Herramientas gratuitas locales: Calculadora MEAL de Tamaño Muestral y Evaluador SUS Psicométrico",
-      "date_published": "2026-12-06T19:30:00Z",
-      "summary": "Calculadoras trilingües 100 % en el navegador (0 cookies, offline-first) para muestreo MEAL (Cochran + FPC + DEFF + Hamilton + Potencia Pre/Post) y auditoría SUS (IC 95 %, alfa de Cronbach y straight-lining)."
-    },
     {
       "id": "https://doi.org/10.5281/zenodo.24615508",
       "url": "https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/",

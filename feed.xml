@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Alexander Imbaquingo — Publicaciones, Datos FAIR y Herramientas UX/MEAL</title>
-  <subtitle>Actualizaciones de investigación abierta, datasets FAIR (CC BY 4.0) y herramientas gratuitas de muestreo MEAL y usabilidad SUS.</subtitle>
+  <title>Alexander Imbaquingo — Publicaciones y Datos Abiertos FAIR</title>
+  <subtitle>Actualizaciones de investigación abierta, publicaciones verificadas y datasets FAIR (CC BY 4.0).</subtitle>
   <link href="https://alexandericastro.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://alexandericastro.github.io/" rel="alternate" type="text/html"/>
   <id>https://alexandericastro.github.io/</id>
@@ -10,13 +10,6 @@
     <name>Jaime Alexander Imbaquingo Castro</name>
     <uri>https://orcid.org/0009-0001-3526-946X</uri>
   </author>
-  <entry>
-    <title>Herramientas gratuitas locales: Calculadora MEAL de Tamaño Muestral y Evaluador SUS Psicométrico</title>
-    <link href="https://alexandericastro.github.io/herramientas/"/>
-    <id>https://alexandericastro.github.io/herramientas/</id>
-    <updated>2026-12-06T19:30:00Z</updated>
-    <summary>Calculadoras trilingües 100 % en el navegador (0 cookies, 0 subida de datos): Cochran con población finita, DEFF, estratificación Hamilton, potencia Pre/Post, SUS con IC 95 %, alfa de Cronbach y detector straight-lining.</summary>
-  </entry>
   <entry>
     <title>Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes en línea (Preprint Zenodo 2026, N = 277)</title>
     <link href="https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/"/>
