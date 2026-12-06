@@ -109,6 +109,27 @@
     }
   }
 
+  function flashButton(btn) {
+    if (!btn || btn.dataset.flashing === '1') return;
+    var orig = btn.textContent;
+    var lang = getLang();
+    btn.dataset.flashing = '1';
+    btn.textContent = lang === 'en' ? '✓ Copied' : (lang === 'pt' ? '✓ Copiado' : '✓ Copiado');
+    setTimeout(function () {
+      btn.textContent = orig;
+      btn.dataset.flashing = '0';
+    }, 1600);
+  }
+
+  function openHashDetails() {
+    var h = window.location.hash;
+    if (!h || h.length < 2) return;
+    var target = document.getElementById(h.slice(1));
+    if (!target) return;
+    var det = target.tagName === 'DETAILS' ? target : target.closest('details');
+    if (det) det.open = true;
+  }
+
   function showToast(msg) {
     var el = document.getElementById('toast');
     if (!el) return;
@@ -198,7 +219,10 @@
     var copyBtn = e.target.closest('[data-copy-target]');
     if (copyBtn) {
       var src = document.getElementById(copyBtn.getAttribute('data-copy-target'));
-      if (src) copyString(src.textContent.trim(), copyBtn.getAttribute('data-copied-msg') || 'Copiado');
+      if (src) {
+        copyString(src.textContent.trim(), copyBtn.getAttribute('data-copied-msg') || 'Copiado');
+        flashButton(copyBtn);
+      }
       return;
     }
 
@@ -207,6 +231,7 @@
       var lang = getLang();
       var fallbackMsg = COMMON_I18N[lang].copiedEmail;
       copyString(copyLit.getAttribute('data-copy-text'), copyLit.getAttribute('data-copied-msg') || fallbackMsg);
+      flashButton(copyLit);
       return;
     }
 
@@ -357,6 +382,8 @@
       applyLang(getLang(), false);
     }
     hydrateCitations();
+    openHashDetails();
+    window.addEventListener('hashchange', openHashDetails);
 
     var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc-desktop a[href^="#"]'));
     if (tocLinks.length && 'IntersectionObserver' in window) {

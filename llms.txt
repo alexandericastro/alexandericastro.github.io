@@ -1,18 +1,21 @@
 # Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo)
 
-> Psychologist, Mixed-Methods UX Researcher & Behavioral Data Analyst based in Ecuador.
+> Psychologist (UTN, 2022), M.S. Clinical Psychology (UNEMI, 2026), Co-Lead UX Research (Oppia Foundation) & Behavioral Data Analyst based in Ecuador (UTC-5 · Global Remote ES/EN).
 
 ## Site Map
-- Biography & Academic Profile: https://alexandericastro.github.io/
+- Home, Visual Impact & Role Routes: https://alexandericastro.github.io/
 - Publications Archive (Theses & Preprints): https://alexandericastro.github.io/publicaciones/
 - Master BibTeX: https://alexandericastro.github.io/publicaciones/publications.bib
-- Open Datasets & Reproducible Code (FAIR): https://alexandericastro.github.io/datos/
-- Applied UX Research & Civic Tech Portfolio: https://alexandericastro.github.io/portafolio/
+- Dedicated Study — Zenodo Preprint (2026, Big Five Facets, Lie Bias & Anxious Reactivity): https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/
+- Dedicated Study — UTN Thesis (2022, Hamilton Clinical Anxiety & BFQ): https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/
+- Open Datasets Data Card & Reproducible Code (FAIR): https://alexandericastro.github.io/datos/
+- MLCommons Croissant 1.0 Dataset Manifest: https://alexandericastro.github.io/datos/utn-bfq-277-croissant.json
+- Applied UX Research, MEAL & CV Portfolio: https://alexandericastro.github.io/portafolio/
 
 ## Verified Digital Identity
 - Academic / Legal Name: Jaime Alexander Imbaquingo Castro
 - Professional Brand Name: Alexander Imbaquingo
-- Location: Ecuador (Native Spanish & Professional English)
+- Base & Timezone: Ecuador (UTC-5 · Native Spanish & Professional English)
 - Email: alex.imba95@gmail.com
 - ORCID: https://orcid.org/0009-0001-3526-946X
 - Google Scholar: https://scholar.google.com/citations?user=mNEt-mgAAAAJ
@@ -21,21 +24,25 @@
 - GitHub: https://github.com/alexandericastro
 - LinkedIn: https://www.linkedin.com/in/jaimealexanderimbaquingocastro/
 
-## Academic Publications & Open Data
+## Academic Publications & Open Data (Strictly Separated by Construct)
 1. **Imbaquingo Castro, J. A. (2022).** *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte.* B.S. Thesis, Universidad Técnica del Norte (UTN, ROR: https://ror.org/03f0t8b71), Ecuador.
    - Official UTN Handle (HTTPS): https://repositorio.utn.edu.ec/handle/123456789/12800
-   - Verified Data Portal (ES / PT-BR / EN): https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/
+   - Dedicated Web Portal (ES / PT-BR / EN): https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/
    - Markdown Mirror: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md
    - RO-Crate 1.2 Metadata: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json
-   - Key Verified Findings (N = 277 / 285 census = 97.2% coverage; 95.7% working/caregiving native online students; BFQ + Hamilton Anxiety): 53.4% anxiety prevalence (19.1% severe); women 60.2% (22.4% severe) vs men 37.0% (11.1% severe); psychic 32.13% vs somatic 11.91%; counter-consensus pattern where Conscientiousness/Tesón (r = -0.508, p < 0.001) nearly triples Emotional Stability (r = -0.177, p = 0.003).
+   - Key Verified Findings (Dependent variable = 14-item Hamilton Anxiety Scale; N = 277 / 285 census = 97.2% coverage; 95.7% working/caregiving native online students): 53.4% anxiety prevalence (19.1% severe); women 60.2% (22.4% severe) vs men 37.0% (11.1% severe); psychic 32.13% vs somatic 11.91%; counter-consensus pattern where Conscientiousness/Tesón (r = -0.508, p < 0.001) nearly triples Emotional Stability (r = -0.177, p = 0.003).
 2. **Imbaquingo Castro, J. A. (2026).** *Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277).* Zenodo Open Preprint (v2) & FAIR Dataset (CC BY 4.0).
    - Concept DOI: https://doi.org/10.5281/zenodo.24615508
-   - Open Dataset (132 BFQ items + Lie scale + 7 open-ended narratives, N = 277, 0 PII) & Python Code: https://github.com/alexandericastro/utn-bfq-anxiety-study
-   - Key Verified Findings (Dispositional Anxious Reactivity `Ce` inverted, distinct from Hamilton): KMO = 0.797; α = 0.700–0.913, ω = 0.773–0.925; facet regression R² = 44.7% (Perseverance β = -0.416, p < 0.0001; Dynamism β = -0.158; Scrupulousness/Order p = 0.160 ns); full Bootstrap age mediation (59.9% via Conscientiousness & Energy); Lie social desirability bias β = -0.296.
+   - Dedicated Web Portal: https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/
+   - Markdown Mirror: https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/resumen.md
+   - RO-Crate 1.2 Metadata: https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/ro-crate-metadata.json
+   - Croissant 1.0 Manifest: https://alexandericastro.github.io/datos/utn-bfq-277-croissant.json
+   - Open Dataset (277 rows x 155 strictly structured numeric/categorical columns, 120,914 B, SHA-256 8655b5782be4c7c910b29782ca3eb179293b81cd43c203b8a2200398a3789924, 0 PII, 0 missing values; qualitative themes synthesized in preprint outside CSV) & Python Code: https://github.com/alexandericastro/utn-bfq-anxiety-study
+   - Key Verified Findings (Dependent variable = Dispositional Anxious Reactivity `Ce` inverted, distinct from Hamilton): KMO = 0.797; α = 0.700–0.913, ω = 0.773–0.925; facet regression R² = 44.7% (Perseverance β = -0.416, p < 0.0001; Dynamism β = -0.158; Scrupulousness/Order p = 0.160 ns); full Bootstrap age mediation (59.9% via Conscientiousness & Energy); Lie social desirability bias β = -0.296; K-Means k=3 profiles (26% vulnerable / 43% moderate / 31% resilient).
 
 ## Education
 - Specialization in Politics, Network Analysis & Big Data — FLACSO Ecuador (In progress)
-- M.S. in Clinical Psychology (Emergencies & Disasters) — Universidad Estatal de Milagro (UNEMI, graduated via comprehensive exam)
+- M.S. in Clinical Psychology (Emergencies & Disasters) — Universidad Estatal de Milagro (UNEMI, 2026, graduated via comprehensive exam)
 - B.S. in Psychology — Universidad Técnica del Norte (UTN, 2022)
 
 ## Applied UX Research, MEAL & Civic Tech
@@ -45,5 +52,5 @@
 - **UNICEF Bolivia (UNV, 2025):** "Familia Segura" Protection Cluster confidential case matrices & SitReps (UN/IASC standards).
 - **MIES & GAD Municipal Sucumbíos (2024–2025):** Longitudinal monitoring of 40 high-vulnerability older adults + offline-first HTML/JS EXIF/PDF reporting pipeline.
 - **GAD El Playón / Sucumbíos & MINTEL (2023–2024):** M&E systems for 450+ direct beneficiaries (350 children/youth, 110 adults across 5 northern border communities) and provincial coordination of 19 rural Digital Hubs serving 130+ youth across 7 cantons.
-- **Qhatu POS:** 43-slide B2B offline-first heuristic audit and informal credit UX rules.
+- **Qhatu POS (Dablab S.A.S.):** 43-slide B2B offline-first heuristic audit and informal credit UX rules (selected by product team; public deck: https://www.canva.com/design/DAGoA9f3bHM/dKjrFsTpRoSREOQhvMzk5g/view).
 - **Certifications:** MEAL DPro (PM4NGOs), UX Research (University of Michigan), Computational Social Science (UC Davis), Humanitarian IM & Power BI (UNICEF), Washington Group Questions (Kaya).

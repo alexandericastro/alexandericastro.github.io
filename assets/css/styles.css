@@ -957,12 +957,17 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   text-align: center;
 }
 
-/* Impact Metrics Strip (Harvard/MEAL causal rigor) */
+/* Impact Metrics Strip (Harvard/MEAL causal rigor + inline micro-SVG) */
+.bio-sub {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin: -0.35rem 0 0.85rem;
+}
 .impact-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
-  margin-top: 1.75rem;
+  margin-top: 1.65rem;
 }
 .impact-cell {
   background: var(--bg-card);
@@ -970,19 +975,182 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   border-radius: 10px;
   padding: 1rem 1.15rem;
 }
+.impact-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.3rem 0.5rem;
+}
 .impact-val {
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 1.3rem;
+  font-size: 1.24rem;
   font-weight: 600;
   color: var(--accent);
   line-height: 1.2;
 }
+.impact-delta {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.micro-viz {
+  display: block;
+  width: 100%;
+  height: 22px;
+  margin: 0.45rem 0 0.35rem;
+}
+.micro-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.65rem;
+  font-size: 0.69rem;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+.micro-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+}
+.micro-legend i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+}
 .impact-lbl {
-  font-size: 0.83rem;
+  font-size: 0.82rem;
   color: var(--text-secondary);
-  margin-top: 0.3rem;
+  margin-top: 0.25rem;
   line-height: 1.45;
 }
+
+/* Visitor Role Routing Cards (Layer-Cake Information Scent) */
+.route-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.15rem;
+}
+.route-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 160ms ease, transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 160ms ease;
+}
+.route-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.route-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.route-kicker {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+.route-card.route-data .route-kicker { color: var(--accent-data); }
+.route-card h3 {
+  font-size: 0.96rem;
+  margin: 0 0 0.35rem;
+  color: var(--text-primary);
+}
+.route-card p {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  margin: 0 0 0.65rem;
+  line-height: 1.45;
+}
+.route-cta {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+.route-card.route-data .route-cta { color: var(--accent-data); }
+
+/* Bidirectional Study Bridge Banner */
+.study-bridge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.95rem 1.15rem;
+  margin: 1.15rem 0 1.45rem;
+  background: var(--accent-subtle);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.88rem;
+}
+.study-bridge.bridge-data {
+  background: var(--accent-data-soft);
+  border-left-color: var(--accent-data);
+}
+.study-bridge p { margin: 0; color: var(--text-secondary); flex: 1 1 280px; }
+
+/* Open Data Interactive Card (FAIR / Croissant) */
+.dc-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.55rem;
+  margin: 0.75rem 0 1rem;
+}
+.dc-badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.74rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 5px;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+.dc-badge.badge-ok {
+  border-color: transparent;
+  background: var(--accent-data-soft);
+  color: var(--accent-data);
+  font-weight: 600;
+}
+.dc-uses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+.dc-use {
+  background: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+}
+.dc-use h3 { font-size: 0.95rem; margin: 0 0 0.35rem; }
+.dc-use p { font-size: 0.86rem; margin: 0; color: var(--text-secondary); }
+.dc-hash {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
 .cite-pill {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.72rem;
@@ -993,7 +1161,7 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   font-weight: 600;
 }
 @media (max-width: 767px) {
-  .impact-strip { grid-template-columns: minmax(0, 1fr); }
+  .impact-strip, .route-grid, .dc-uses { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Citation Tabs & Code Blocks */
@@ -1051,7 +1219,9 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   text-decoration: none;
   cursor: pointer;
   min-height: 38px;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease, transform 100ms ease;
 }
+.btn-sober:active { transform: scale(0.98); }
 .btn-sober:hover {
   border-color: var(--accent);
   color: var(--accent);
@@ -1176,4 +1346,14 @@ html[data-theme="dark"] .btn-sober-primary:hover { color: #0D1114; }
   .site-header, .toc-desktop, .toc-mobile, .filter-strip, .topic-strip, .btn-sober, .mobile-drawer, .drawer-backdrop, .no-print { display: none !important; }
   body, .band, .band-alt, .surface-block { background: #FFFFFF !important; color: #000000 !important; border: 0 !important; padding: 0.5rem 0 !important; }
   .doc-layout { grid-template-columns: 1fr; }
+}
+
+/* WCAG 2.2 SC 2.3.3 — Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
