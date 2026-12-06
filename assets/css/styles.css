@@ -576,9 +576,14 @@ p strong { color: var(--text-primary); font-weight: 600; }
   border-radius: 10px;
   padding: clamp(1.2rem, 2.8vw, 1.65rem);
   display: grid;
-  grid-template-columns: 76px minmax(0, 1fr);
-  gap: 0.4rem 1.35rem;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 0.45rem 1.35rem;
   align-items: start;
+}
+.pub-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
 }
 .pub-year {
   font-family: 'IBM Plex Mono', monospace;
@@ -590,6 +595,34 @@ p strong { color: var(--text-primary); font-weight: 600; }
   border-radius: 5px;
   text-align: center;
   font-variant-numeric: tabular-nums;
+}
+.pub-kind {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.2rem 0.45rem;
+  border-radius: 5px;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+.pub-kind-preprint {
+  border-color: var(--accent);
+  background: transparent;
+  color: var(--accent);
+}
+.pub-kind-tesis {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+.pub-kind-article {
+  border-color: var(--accent-data);
+  background: var(--accent-data-soft);
+  color: var(--accent-data);
 }
 .pub-body { min-width: 0; }
 .pub-title { font-size: 1.05rem; font-weight: 600; line-height: 1.38; margin: 0 0 0.4rem; color: var(--text-primary); }
@@ -1324,6 +1357,7 @@ html[data-theme="dark"] .btn-sober-primary:hover { color: #0D1114; }
   .bio-grid { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
   .bio-photo { width: 112px; height: 112px; order: -1; }
   .pub-item { grid-template-columns: minmax(0, 1fr); gap: 0.65rem; }
+  .pub-rail { flex-direction: row; align-items: center; gap: 0.45rem; }
   .pub-year { justify-self: start; }
   .meta-grid { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
   .meta-grid dt { margin-top: 0.6rem; }

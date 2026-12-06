@@ -53,19 +53,22 @@
       navBio: 'Biografía', navPub: 'Publicaciones', navData: 'Datos y Código', navPort: 'Portafolio y CV',
       drawerTitle: 'Navegación', drawerLang: 'Idioma', drawerQuick: 'Acceso directo',
       copyEmail: 'Copiar correo', copiedEmail: 'Correo copiado: alex.imba95@gmail.com',
-      printCv: 'Imprimir / Guardar CV (PDF)'
+      printCv: 'Imprimir / Guardar CV (PDF)',
+      kPreprint: 'Preprint', kThesis: 'Tesis', kArticle: 'Artículo'
     },
     en: {
       navBio: 'Biography', navPub: 'Publications', navData: 'Data & Code', navPort: 'Portfolio & CV',
       drawerTitle: 'Navigation', drawerLang: 'Language', drawerQuick: 'Quick links',
       copyEmail: 'Copy email', copiedEmail: 'Email copied: alex.imba95@gmail.com',
-      printCv: 'Print / Save CV (PDF)'
+      printCv: 'Print / Save CV (PDF)',
+      kPreprint: 'Preprint', kThesis: 'Thesis', kArticle: 'Article'
     },
     pt: {
       navBio: 'Biografia', navPub: 'Publicações', navData: 'Dados e Código', navPort: 'Portfólio e CV',
       drawerTitle: 'Navegação', drawerLang: 'Idioma', drawerQuick: 'Acesso direto',
       copyEmail: 'Copiar e-mail', copiedEmail: 'E-mail copiado: alex.imba95@gmail.com',
-      printCv: 'Imprimir / Salvar CV (PDF)'
+      printCv: 'Imprimir / Salvar CV (PDF)',
+      kPreprint: 'Preprint', kThesis: 'Tese', kArticle: 'Artigo'
     }
   };
 
