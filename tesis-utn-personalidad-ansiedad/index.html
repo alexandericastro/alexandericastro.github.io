@@ -48,7 +48,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206h" />
 
   <script type="application/ld+json">
   {
@@ -117,6 +117,7 @@
   </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
@@ -125,7 +126,7 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/">Biografía</a>
+        <a href="/">Inicio</a>
         <a href="/publicaciones/" aria-current="page">Publicaciones</a>
         <a href="/datos/">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
@@ -133,14 +134,14 @@
       </nav>
 
       <div class="header-controls">
-        <nav class="lang-switch" aria-label="Idioma de esta ficha">
-          <a href="./" class="active" hreflang="es">ES</a>
-          <a href="./pt/" hreflang="pt-BR">PT</a>
-          <a href="./en/" hreflang="en">EN</a>
+        <nav class="lang-switch notranslate" translate="no" aria-label="Idioma de esta ficha">
+          <a href="./" class="active" hreflang="es" data-save-lang="es">ES</a>
+          <a href="./en/" hreflang="en" data-save-lang="en">EN</a>
+          <a href="./pt/" hreflang="pt-BR" data-save-lang="pt">PT</a>
         </nav>
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-          <span class="theme-lbl">Oscuro</span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar a tema oscuro" title="Cambiar a tema oscuro">
+          <svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
@@ -156,20 +157,20 @@
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/">Biografía</a>
+      <a href="/">Inicio</a>
       <a href="/publicaciones/" aria-current="page">Publicaciones</a>
       <a href="/datos/">Datos y Código</a>
       <a href="/portafolio/">Portafolio y CV</a>
     </nav>
     <span class="drawer-section-lbl">Idioma de esta tesis</span>
     <nav class="drawer-nav">
-      <a href="./" aria-current="page">Español (ES)</a>
-      <a href="./pt/">Português (PT-BR)</a>
-      <a href="./en/">English (EN)</a>
+      <a href="./" aria-current="page" data-save-lang="es">Español (ES)</a>
+      <a href="./en/" data-save-lang="en">English (EN)</a>
+      <a href="./pt/" data-save-lang="pt">Português (PT-BR)</a>
     </nav>
   </aside>
 
-  <main class="band band-last"><div class="container">
+  <main id="main-content" class="band band-last"><div class="container">
     <div class="doc-layout">
       <article class="doc-main">
         <nav class="breadcrumb" aria-label="Ruta">
@@ -472,6 +473,6 @@ ER  -</pre></div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
-  <script src="/assets/js/site.js?v=20261206g"></script>
+  <script src="/assets/js/site.js?v=20261206h"></script>
 </body>
 </html>

@@ -31,7 +31,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206h" />
 
   <script type="application/ld+json">
   {
@@ -82,6 +82,7 @@
   </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
@@ -90,7 +91,7 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" aria-current="page" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
@@ -103,9 +104,9 @@
           <button type="button" data-set-lang="en">EN</button>
           <button type="button" data-set-lang="pt">PT</button>
         </div>
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-          <span class="theme-lbl">Oscuro</span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar a tema oscuro" title="Cambiar a tema oscuro">
+          <svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
@@ -121,7 +122,7 @@
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/" data-i18n="navBio">Biografía</a>
+      <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" aria-current="page" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
       <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
@@ -134,12 +135,12 @@
     </div>
   </aside>
 
-  <main>
+  <main id="main-content">
     <!-- BAND 1: HEADER & CONTROLS -->
     <section class="band">
       <div class="container-narrow">
         <nav class="breadcrumb" aria-label="Ruta">
-          <a href="/" data-i18n="navBio">Biografía</a>
+          <a href="/" data-i18n="navBio">Inicio</a>
           <span>/</span>
           <span data-i18n="navPub">Publicaciones</span>
         </nav>
@@ -296,7 +297,7 @@
         <p class="hidden" id="pub-empty" style="padding:1.5rem 0;color:var(--text-muted);" data-i18n="emptyMsg">No hay publicaciones que coincidan con el filtro aplicado.</p>
 
         <p style="margin-top:1.75rem;font-size:0.86rem;color:var(--text-muted);" data-i18n="unemiFoot" data-i18n-html="1">
-          Nota académica: la Maestría en Psicología Clínica (UNEMI) fue completada mediante examen complexivo. Los datasets y el código reproducible se catalogan aparte en <a href="/datos/">Datos y Código</a>.
+          Los conjuntos de datos abiertos anonimizados y los scripts reproducibles en Python/R se catalogan aparte en <a href="/datos/">Datos y Código →</a>.
         </p>
       </div>
     </section>
@@ -306,7 +307,7 @@
     <div class="container-narrow footer-inner">
       <span>© 2022–2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a></span>
       <div class="footer-links">
-        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
@@ -333,7 +334,7 @@
         notePre: '<strong>Separación metodológica:</strong> Reanálisis basado en la cohorte censal UTN 2022; modela reactividad ansiosa disposicional (<em>Ce</em> inv., α = 0,867), distinta de la Escala Clínica de Hamilton de la tesis original.',
         noteUtn: 'Texto institucional congelado en DSpace UTN. Citada en revista revisada por pares (REMCA / Redalyc, 2026). Para microdatos abiertos y modelado por facetas, consultar el preprint Zenodo 2026.',
         emptyMsg: 'No hay publicaciones que coincidan con el filtro aplicado.',
-        unemiFoot: 'Nota académica: la Maestría en Psicología Clínica (UNEMI) fue completada mediante examen complexivo. Los datasets y el código reproducible se catalogan aparte en <a href="/datos/">Datos y Código</a>.'
+        unemiFoot: 'Los conjuntos de datos abiertos anonimizados y los scripts reproducibles en Python/R se catalogan aparte en <a href="/datos/">Datos y Código →</a>.'
       },
       en: {
         kPub: 'Bibliographic Archive · Persistent Identifiers',
@@ -350,7 +351,7 @@
         notePre: '<strong>Methodological note:</strong> Open reanalysis of the 2022 UTN census cohort modeling dispositional anxious reactivity (inverted BFQ <em>Ce</em>, α = 0.867), distinct from the Hamilton clinical scale in the 2022 thesis.',
         noteUtn: 'Frozen institutional thesis archived in UTN DSpace. Cited in peer-reviewed journal (REMCA / Redalyc, 2026). For open CSV data and facet modeling, see the 2026 Zenodo preprint.',
         emptyMsg: 'No publications match the current filter.',
-        unemiFoot: 'Academic note: M.S. in Clinical Psychology (UNEMI) was completed via comprehensive exam. Datasets and replication code are cataloged separately under <a href="/datos/">Data & Code</a>.'
+        unemiFoot: 'Anonymized open datasets and reproducible Python/R scripts are cataloged separately under <a href="/datos/">Data & Code →</a>.'
       },
       pt: {
         kPub: 'Arquivo Bibliográfico · Identificadores Persistentes',
@@ -367,11 +368,11 @@
         notePre: '<strong>Separação metodológica:</strong> Reanálise da coorte censitária UTN 2022 modelando reatividade ansiosa disposicional (<em>Ce</em> inv., α = 0,867), distinta da Escala de Hamilton da tese original.',
         noteUtn: 'Texto institucional congelado no DSpace UTN. Citada em periódico revisado por pares (REMCA / Redalyc, 2026). Para microdados abertos e facetas, ver o preprint Zenodo 2026.',
         emptyMsg: 'Nenhuma publicação corresponde ao filtro aplicado.',
-        unemiFoot: 'Nota acadêmica: o Mestrado em Psicologia Clínica (UNEMI) foi concluído por exame abrangente. Datasets e código estão catalogados separadamente em <a href="/datos/">Dados e Código</a>.'
+        unemiFoot: 'Datasets abertos anonimizados e scripts reprodutíveis em Python/R estão catalogados separadamente em <a href="/datos/">Dados e Código →</a>.'
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206g"></script>
+  <script src="/assets/js/site.js?v=20261206h"></script>
   <script>
     (function () {
       var curType = 'all', curTopic = 'all', curQuery = '';

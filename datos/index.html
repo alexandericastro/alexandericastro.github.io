@@ -32,7 +32,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206h" />
 
   <script type="application/ld+json">
   {
@@ -96,6 +96,7 @@
   </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
@@ -104,7 +105,7 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
@@ -117,9 +118,9 @@
           <button type="button" data-set-lang="en">EN</button>
           <button type="button" data-set-lang="pt">PT</button>
         </div>
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-          <span class="theme-lbl">Oscuro</span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar a tema oscuro" title="Cambiar a tema oscuro">
+          <svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
@@ -135,7 +136,7 @@
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/" data-i18n="navBio">Biografía</a>
+      <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
       <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
@@ -148,12 +149,12 @@
     </div>
   </aside>
 
-  <main>
+  <main id="main-content">
     <!-- BAND 1: DATA CARD HEADER (5-SECOND ORIENTATION) -->
     <section class="band" id="utn-bfq-277">
       <div class="container-narrow">
         <nav class="breadcrumb" aria-label="Ruta">
-          <a href="/" data-i18n="navBio">Biografía</a>
+          <a href="/" data-i18n="navBio">Inicio</a>
           <span>/</span>
           <span data-i18n="navData">Datos y Código</span>
         </nav>
@@ -169,9 +170,9 @@
           <h2 style="margin-top:0.4rem;font-size:1.25rem;" data-i18n="dcTitle">utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 ítems) + Escala Lie en educación en línea (Ecuador)</h2>
 
           <div class="dc-badges" aria-label="Especificaciones verificadas del CSV">
-            <span class="dc-badge badge-ok">N = 277 filas</span>
-            <span class="dc-badge">155 columnas</span>
-            <span class="dc-badge badge-ok">0 % perdidos</span>
+            <span class="dc-badge badge-ok" data-i18n="bdRows">N = 277 filas</span>
+            <span class="dc-badge" data-i18n="bdCols">155 columnas</span>
+            <span class="dc-badge badge-ok" data-i18n="bdMiss">0 % perdidos</span>
             <span class="dc-badge badge-ok">0 PII</span>
             <span class="dc-badge">118 KB CSV</span>
             <span class="dc-badge">CC BY 4.0</span>
@@ -372,7 +373,7 @@ print(len(records), records[0]["ID_Estudiante"])</pre></div>
     <div class="container-narrow footer-inner">
       <span>© 2022–2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a></span>
       <div class="footer-links">
-        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
@@ -389,6 +390,7 @@ print(len(records), records[0]["ID_Estudiante"])</pre></div>
         dTitle: 'Datos abiertos y código reproducible',
         dLead: 'Data Cards estructuradas para humanos y agentes de ciencia de datos: vista previa real de registros, diccionario de variables, casos de uso explícitos, código copiable en Python/R y metadatos legibles por máquina (Croissant 1.0 + RO-Crate).',
         dcTitle: 'utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 ítems) + Escala Lie en educación en línea (Ecuador)',
+        bdRows: 'N = 277 filas', bdCols: '155 columnas', bdMiss: '0 % perdidos',
         dcDesc: 'Matriz estrictamente numérica y categórica (277 estudiantes de Psicología en Línea UTN × 155 variables: 5 sociodemográficas, 5 dimensiones Big Five, 10 facetas, Reactividad Ansiosa disposicional Ce inv., escala Lie, perfil K-Means e ítems crudos BFQ_001–BFQ_132). Las 7 preguntas abiertas se sintetizan en el preprint y quedan fuera del CSV para blindar 0 PII.',
         btnDlCsv: 'Descargar CSV (118 KB) ↓', btnGh: 'Código Python (GitHub) ↗', btnPre: 'Ver Preprint 2026 →', btnHash: 'Copiar SHA-256',
         hUses: '¿Para qué sirve este conjunto de datos? (4 casos de uso verificables)',
@@ -419,6 +421,7 @@ print(len(records), records[0]["ID_Estudiante"])</pre></div>
         dTitle: 'Open Data & Reproducible Code',
         dLead: 'Structured Data Cards built for both humans and data/AI agents: real row previews, full 155-column dictionary, explicit reuse cases, copyable Python/R quickstarts, and machine-readable Croissant 1.0 metadata.',
         dcTitle: 'utn-bfq-anxiety-study — BFQ Psychometric Matrix (132 items) + Lie Scale in Online Undergraduates (Ecuador)',
+        bdRows: 'N = 277 rows', bdCols: '155 columns', bdMiss: '0% missing',
         dcDesc: 'Strictly numeric/categorical matrix (277 UTN Online Psychology students × 155 columns: 5 demographics, 5 Big Five dimensions, 10 facets, Dispositional Anxious Reactivity Ce inv., Lie scale, K-Means cluster, and raw items BFQ_001–BFQ_132). Qualitative open-ended themes are synthesized in the preprint and excluded from the CSV to guarantee 0 PII.',
         btnDlCsv: 'Download CSV (118 KB) ↓', btnGh: 'Python Code (GitHub) ↗', btnPre: 'View 2026 Preprint →', btnHash: 'Copy SHA-256',
         hUses: 'What is this dataset for? (4 verifiable reuse cases)',
@@ -449,6 +452,7 @@ print(len(records), records[0]["ID_Estudiante"])</pre></div>
         dTitle: 'Dados abertos e código reprodutível',
         dLead: 'Data Cards estruturados para humanos e agentes de ciência de dados: prévia real de registros, dicionário das 155 variáveis, casos de uso explícitos, código copiável em Python/R e metadados Croissant 1.0.',
         dcTitle: 'utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 itens) + Escala Lie no EAD (Equador)',
+        bdRows: 'N = 277 linhas', bdCols: '155 colunas', bdMiss: '0% ausentes',
         dcDesc: 'Matriz estritamente numérica e categórica (277 estudantes de Psicologia EAD UTN × 155 variáveis: 5 sociodemográficas, 5 dimensões Big Five, 10 facetas, Reatividade Ansiosa disposicional Ce inv., escala Lie, perfil K-Means e itens brutos BFQ_001–BFQ_132). Narrativas abertas permanecem sintetizadas no preprint fora do CSV para garantir 0 PII.',
         btnDlCsv: 'Baixar CSV (118 KB) ↓', btnGh: 'Código Python (GitHub) ↗', btnPre: 'Ver Preprint 2026 →', btnHash: 'Copiar SHA-256',
         hUses: 'Para que serve este conjunto de dados? (4 casos de uso verificáveis)',
@@ -476,6 +480,6 @@ print(len(records), records[0]["ID_Estudiante"])</pre></div>
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206g"></script>
+  <script src="/assets/js/site.js?v=20261206h"></script>
 </body>
 </html>

@@ -44,7 +44,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206h" />
 
   <script type="application/ld+json">
   {
@@ -100,6 +100,7 @@
   </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
@@ -108,7 +109,7 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/" aria-current="page" data-i18n="navBio">Biografía</a>
+        <a href="/" aria-current="page" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
@@ -121,9 +122,9 @@
           <button type="button" data-set-lang="en">EN</button>
           <button type="button" data-set-lang="pt">PT</button>
         </div>
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-          <span class="theme-lbl">Oscuro</span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar a tema oscuro" title="Cambiar a tema oscuro">
+          <svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
@@ -139,7 +140,7 @@
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/" aria-current="page" data-i18n="navBio">Biografía</a>
+      <a href="/" aria-current="page" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
       <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
@@ -158,7 +159,7 @@
     </nav>
   </aside>
 
-  <main>
+  <main id="main-content">
     <!-- BAND 1: ABOVE-THE-FOLD VALUE THESIS + MICRO-SVG PROOF + 3 ROLE ROUTES -->
     <section class="band">
       <div class="container-narrow">
@@ -393,7 +394,7 @@
               <div class="edu-deg" data-i18n="e2t">Maestría en Psicología Clínica (mención Emergencias y Desastres)</div>
               <div class="edu-inst">Universidad Estatal de Milagro (UNEMI)</div>
             </div>
-            <span class="edu-meta" data-i18n="e2m">2026 · Examen complexivo</span>
+            <span class="edu-meta">2026</span>
           </li>
           <li class="edu-item">
             <div>
@@ -463,7 +464,7 @@
         dData: 'Data Card interactiva con vista previa real, diccionario de 155 variables, código Python/R en 3 líneas y manifiesto Croissant 1.0 (0 PII, 0 perdidos). <a href="/datos/">Explorar Data Card →</a>',
         hEdu: 'Formación académica y títulos',
         e1t: 'Especialización en Política, Análisis de Redes y Big Data', e1m: 'En curso',
-        e2t: 'Maestría en Psicología Clínica (mención Emergencias y Desastres)', e2m: '2026 · Examen complexivo',
+        e2t: 'Maestría en Psicología Clínica (mención Emergencias y Desastres)',
         e3t: 'Licenciatura en Psicología',
         ctaPortTitle: 'Cómo colaborar conmigo (foco actual · 2026)',
         ctaPortBody: 'Disponible para <strong>roles remotos de UX Research / Behavioral Data (ES/EN)</strong>, <strong>consultoría en sistemas MEAL, psicometría y auditorías UX</strong>, y <strong>colaboración académica / docencia</strong>.',
@@ -497,7 +498,7 @@
         dData: 'Interactive Data Card with live row preview, 155-variable schema, 3-line Python/R loader, and Croissant 1.0 manifest (0 PII, zero missing). <a href="/datos/">Explore Data Card →</a>',
         hEdu: 'Education & Degrees',
         e1t: 'Specialization in Politics, Network Analysis & Big Data', e1m: 'In progress',
-        e2t: 'M.S. in Clinical Psychology (Emergencies & Disasters)', e2m: '2026 · Comprehensive exam',
+        e2t: 'M.S. in Clinical Psychology (Emergencies & Disasters)',
         e3t: 'B.S. in Psychology',
         ctaPortTitle: 'How to work with me (current focus · 2026)',
         ctaPortBody: 'Open to <strong>remote UX Research / Behavioral Data roles (EN/ES)</strong>, <strong>MEAL systems, psychometrics & UX audit consulting</strong>, and <strong>academic collaboration / teaching</strong>.',
@@ -531,7 +532,7 @@
         dData: 'Data Card interativo com amostra real, dicionário de 155 variáveis, código Python/R em 3 linhas e manifesto Croissant 1.0 (0 PII). <a href="/datos/">Explorar Data Card →</a>',
         hEdu: 'Formação académica e títulos',
         e1t: 'Especialização em Política, Análise de Redes e Big Data', e1m: 'Em andamento',
-        e2t: 'Mestrado em Psicologia Clínica (Emergências e Desastres)', e2m: '2026 · Exame abrangente',
+        e2t: 'Mestrado em Psicologia Clínica (Emergências e Desastres)',
         e3t: 'Licenciatura em Psicologia',
         ctaPortTitle: 'Como colaborar comigo (foco atual · 2026)',
         ctaPortBody: 'Disponível para <strong>vagas remotas de UX Research / Behavioral Data (EN/ES)</strong>, <strong>consultoria em sistemas MEAL, psicometria e auditoria UX</strong>, e <strong>colaboração acadêmica / ensino</strong>.',
@@ -539,6 +540,6 @@
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206g"></script>
+  <script src="/assets/js/site.js?v=20261206h"></script>
 </body>
 </html>

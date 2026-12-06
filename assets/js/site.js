@@ -21,6 +21,10 @@
     return 'es';
   }
 
+  var THEME_ICONS_SVG =
+    '<svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>' +
+    '<svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+
   function syncThemeUI(theme) {
     var isDark = theme === 'dark';
     document.documentElement.dataset.theme = theme;
@@ -29,16 +33,25 @@
     if (meta) meta.setAttribute('content', isDark ? '#111315' : '#FAF9F6');
 
     var lang = getLang();
-    var lblDark = lang === 'en' ? 'Dark' : (lang === 'pt' ? 'Escuro' : 'Oscuro');
-    var lblLight = lang === 'en' ? 'Light' : (lang === 'pt' ? 'Claro' : 'Claro');
+    var tip = isDark
+      ? (lang === 'en' ? 'Switch to light mode' : (lang === 'pt' ? 'Alternar para modo claro' : 'Cambiar a tema claro'))
+      : (lang === 'en' ? 'Switch to dark mode' : (lang === 'pt' ? 'Alternar para modo escuro' : 'Cambiar a tema oscuro'));
 
     document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
       btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
-      var icon = btn.querySelector('.theme-icon');
-      var lbl = btn.querySelector('.theme-lbl');
-      if (icon) icon.textContent = isDark ? '☀' : '☾';
-      if (lbl) lbl.textContent = isDark ? lblLight : lblDark;
+      btn.setAttribute('aria-label', tip);
+      btn.setAttribute('title', tip);
+      if (!btn.querySelector('.svg-moon')) {
+        btn.innerHTML = THEME_ICONS_SVG;
+      }
     });
+
+    var topBtn = document.getElementById('back-to-top');
+    if (topBtn) {
+      var topTip = lang === 'en' ? 'Back to top' : (lang === 'pt' ? 'Voltar ao topo' : 'Volver arriba');
+      topBtn.setAttribute('aria-label', topTip);
+      topBtn.setAttribute('title', topTip);
+    }
   }
 
   function toggleTheme() {
@@ -50,28 +63,31 @@
   /* Global shared nav & common labels in ES / EN / PT */
   var COMMON_I18N = {
     es: {
-      navBio: 'Biografía', navPub: 'Publicaciones', navData: 'Datos y Código', navPort: 'Portafolio y CV',
+      navBio: 'Inicio', navPub: 'Publicaciones', navData: 'Datos y Código', navPort: 'Portafolio y CV',
       drawerTitle: 'Navegación', drawerLang: 'Idioma', drawerQuick: 'Acceso directo',
       copyEmail: 'Copiar correo', copiedEmail: 'Correo copiado: alex.imba95@gmail.com',
       printCv: 'Imprimir / Guardar CV (PDF)',
       kPreprint: 'Preprint', kThesis: 'Tesis', kArticle: 'Artículo',
-      navPriv: 'Privacidad y aviso'
+      navPriv: 'Privacidad y aviso',
+      lblExpand: 'Expandir todo', lblCollapse: 'Contraer todo'
     },
     en: {
-      navBio: 'Biography', navPub: 'Publications', navData: 'Data & Code', navPort: 'Portfolio & CV',
+      navBio: 'Home', navPub: 'Publications', navData: 'Data & Code', navPort: 'Portfolio & CV',
       drawerTitle: 'Navigation', drawerLang: 'Language', drawerQuick: 'Quick links',
       copyEmail: 'Copy email', copiedEmail: 'Email copied: alex.imba95@gmail.com',
       printCv: 'Print / Save CV (PDF)',
       kPreprint: 'Preprint', kThesis: 'Thesis', kArticle: 'Article',
-      navPriv: 'Privacy & Notice'
+      navPriv: 'Privacy & Notice',
+      lblExpand: 'Expand all', lblCollapse: 'Collapse all'
     },
     pt: {
-      navBio: 'Biografia', navPub: 'Publicações', navData: 'Dados e Código', navPort: 'Portfólio e CV',
+      navBio: 'Início', navPub: 'Publicações', navData: 'Dados e Código', navPort: 'Portfólio e CV',
       drawerTitle: 'Navegação', drawerLang: 'Idioma', drawerQuick: 'Acesso direto',
       copyEmail: 'Copiar e-mail', copiedEmail: 'E-mail copiado: alex.imba95@gmail.com',
       printCv: 'Imprimir / Salvar CV (PDF)',
       kPreprint: 'Preprint', kThesis: 'Tese', kArticle: 'Artigo',
-      navPriv: 'Privacidade e aviso'
+      navPriv: 'Privacidade e aviso',
+      lblExpand: 'Expandir tudo', lblCollapse: 'Recolher tudo'
     }
   };
 
@@ -190,6 +206,11 @@
       return;
     }
 
+    var saveLangLink = e.target.closest('[data-save-lang]');
+    if (saveLangLink) {
+      try { localStorage.setItem(LANG_KEY, saveLangLink.getAttribute('data-save-lang')); } catch (err) {}
+    }
+
     var menuBtn = e.target.closest('[data-menu-toggle]');
     if (menuBtn) {
       e.preventDefault();
@@ -247,9 +268,8 @@
       var boxes = Array.prototype.slice.call(scope.querySelectorAll('details.doc-details'));
       var anyClosed = boxes.some(function (d) { return !d.open; });
       boxes.forEach(function (d) { d.open = anyClosed; });
-      expandBtn.textContent = anyClosed
-        ? (expandBtn.getAttribute('data-lbl-collapse') || 'Contraer todo')
-        : (expandBtn.getAttribute('data-lbl-expand') || 'Expandir todo');
+      var c = COMMON_I18N[getLang()] || COMMON_I18N.es;
+      expandBtn.textContent = anyClosed ? c.lblCollapse : c.lblExpand;
     }
   });
 
@@ -318,6 +338,10 @@
     img.alt = alt || '';
     dl.href = href;
     dl.setAttribute('download', href.split('/').pop() || 'figura.png');
+    var lang = getLang();
+    dl.textContent = lang === 'en' ? 'Download PNG ↓' : (lang === 'pt' ? 'Baixar PNG ↓' : 'Descargar PNG ↓');
+    var closeBtn = lb.querySelector('#lb-close');
+    if (closeBtn) closeBtn.textContent = lang === 'en' ? '× Close' : (lang === 'pt' ? '× Fechar' : '× Cerrar');
     cap.textContent = caption || alt || '';
     lb._setZoom(1);
     lb.classList.add('open');
@@ -381,7 +405,53 @@
     document.querySelectorAll('details.doc-details').forEach(function (d) { d.open = true; });
   });
 
+  /* Sober Reading Progress Bar & Back-to-Top Button */
+  function initScrollChrome() {
+    var header = document.querySelector('.site-header');
+    var bar = document.getElementById('scroll-progress');
+    if (header && !bar) {
+      bar = document.createElement('div');
+      bar.id = 'scroll-progress';
+      bar.className = 'scroll-progress';
+      bar.setAttribute('aria-hidden', 'true');
+      header.appendChild(bar);
+    }
+
+    var topBtn = document.getElementById('back-to-top');
+    if (!topBtn) {
+      topBtn = document.createElement('button');
+      topBtn.id = 'back-to-top';
+      topBtn.type = 'button';
+      topBtn.className = 'back-to-top no-print';
+      topBtn.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>';
+      topBtn.addEventListener('click', function () {
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      });
+      document.body.appendChild(topBtn);
+    }
+
+    var ticking = false;
+    function updateScroll() {
+      ticking = false;
+      var y = window.scrollY || document.documentElement.scrollTop || 0;
+      var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      var ratio = Math.min(1, Math.max(0, y / max));
+      if (bar) bar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+      if (topBtn) topBtn.classList.toggle('visible', y > 340);
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateScroll);
+      }
+    }, { passive: true });
+    window.addEventListener('resize', updateScroll, { passive: true });
+    updateScroll();
+  }
+
   function init() {
+    initScrollChrome();
     if (document.documentElement.hasAttribute('data-fixed-lang')) {
       syncThemeUI(getTheme());
     } else {

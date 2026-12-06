@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-fixed-lang="1" data-site-lang="es">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -41,7 +41,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206h" />
 
   <script type="application/ld+json">
   {
@@ -151,6 +151,7 @@
   </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
@@ -159,17 +160,22 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/">Inicio</a>
-        <a href="/publicaciones/" aria-current="page">Publicaciones</a>
-        <a href="/datos/">Datos y Código</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
+        <a href="/publicaciones/" aria-current="page" data-i18n="navPub">Publicaciones</a>
+        <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
-        <a href="/portafolio/">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
       </nav>
 
       <div class="header-controls">
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-          <span class="theme-lbl">Oscuro</span>
+        <div class="lang-switch notranslate" translate="no" role="group" aria-label="Idioma">
+          <button type="button" class="active" data-set-lang="es">ES</button>
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="pt">PT</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar a tema oscuro" title="Cambiar a tema oscuro">
+          <svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
@@ -181,180 +187,186 @@
   <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menú móvil">
     <div class="drawer-head">
-      <span class="drawer-title">Navegación</span>
+      <span class="drawer-title" data-i18n="drawerTitle">Navegación</span>
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/">Inicio</a>
-      <a href="/publicaciones/" aria-current="page">Publicaciones</a>
-      <a href="/datos/">Datos y Código</a>
-      <a href="/portafolio/">Portafolio y CV</a>
+      <a href="/" data-i18n="navBio">Inicio</a>
+      <a href="/publicaciones/" aria-current="page" data-i18n="navPub">Publicaciones</a>
+      <a href="/datos/" data-i18n="navData">Datos y Código</a>
+      <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
     </nav>
-    <span class="drawer-section-lbl">Obra relacionada</span>
+    <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
+    <div class="drawer-nav">
+      <button type="button" class="drawer-lang-btn active" data-set-lang="es">Español (ES)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="en">English (EN)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="pt">Português (PT-BR)</button>
+    </div>
+    <span class="drawer-section-lbl" data-i18n="relLbl">Obra relacionada</span>
     <nav class="drawer-nav">
-      <a href="/tesis-utn-personalidad-ansiedad/">Tesis UTN (2022 · Hamilton)</a>
+      <a href="/tesis-utn-personalidad-ansiedad/" data-i18n="relTesis">Tesis UTN (2022 · Hamilton)</a>
       <a href="/datos/#utn-bfq-277">Dataset CSV + Croissant</a>
     </nav>
   </aside>
 
-  <main class="band band-last"><div class="container">
+  <main id="main-content" class="band band-last"><div class="container">
     <div class="doc-layout">
       <article class="doc-main">
         <nav class="breadcrumb" aria-label="Ruta">
-          <a href="/">Inicio</a>
+          <a href="/" data-i18n="navBio">Inicio</a>
           <span>/</span>
-          <a href="/publicaciones/">Publicaciones</a>
+          <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
           <span>/</span>
-          <span>Preprint Zenodo (2026)</span>
+          <span data-i18n="bcCur">Preprint Zenodo (2026)</span>
         </nav>
 
-        <p class="kicker">Preprint Open Science (v2 · 2026) · Concept DOI Zenodo · CC BY 4.0</p>
-        <h1>Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)</h1>
+        <p class="kicker" data-i18n="kicker">Preprint Open Science (v2 · 2026) · Concept DOI Zenodo · CC BY 4.0</p>
+        <h1 data-i18n="h1">Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)</h1>
 
-        <p>
+        <p data-i18n="lead" data-i18n-html="1">
           Reanálisis psicométrico y computacional reproducible en Python de la matriz completa de 132 ítems del <em>Big Five Questionnaire</em> (BFQ) y escala de deseabilidad social <em>Lie</em> en estudiantes nativos de educación superior en línea (<em>N</em> = 277; 0 valores perdidos). Publicado en acceso abierto con código auditable y conjunto de datos anonimizado bajo licencia <strong>CC BY 4.0</strong>.
-          <span class="cite-pill hidden" data-datacite-doi="10.5281/zenodo.24615508"></span>
         </p>
+        <span class="cite-pill hidden" data-datacite-doi="10.5281/zenodo.24615508"></span>
 
         <div class="inline-links" style="margin-top:0.5rem;margin-bottom:0.85rem;">
-          <a class="btn-sober btn-sober-primary" href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">Preprint Zenodo (Concept DOI) ↗</a>
-          <a class="btn-sober" href="/datos/#utn-bfq-277">Dataset CSV (155 cols · FAIR) →</a>
-          <a class="btn-sober" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">Código Python (GitHub) ↗</a>
-          <a class="btn-sober" href="#citar">Citar ↓</a>
+          <a class="btn-sober btn-sober-primary" href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer" data-i18n="bZen">Preprint Zenodo (Concept DOI) ↗</a>
+          <a class="btn-sober" href="/datos/#utn-bfq-277" data-i18n="bCsv">Dataset CSV (155 cols · FAIR) →</a>
+          <a class="btn-sober" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer" data-i18n="bCode">Código Python (GitHub) ↗</a>
+          <a class="btn-sober" href="#citar" data-i18n="bCite">Citar ↓</a>
         </div>
 
         <!-- Bidirectional Bridge to 2022 UTN Thesis -->
         <div class="study-bridge">
-          <p>
+          <p data-i18n="bridgeTxt" data-i18n-html="1">
             <strong>Separación de constructos y línea base (2022):</strong> este estudio modela la <strong>Reactividad Ansiosa Disposicional</strong> (<em>Ce</em> inv. del BFQ, α = 0,867) sobre la cohorte censal UTN. Si buscas las prevalencias clínicas de la <strong>Escala de Ansiedad de Hamilton (53,4 %; Tesón r = −0,508)</strong>, consulta la ficha independiente de la tesis congelada.
           </p>
-          <a class="btn-sober" href="/tesis-utn-personalidad-ansiedad/">Ver Tesis UTN 2022 (Hamilton) →</a>
+          <a class="btn-sober" href="/tesis-utn-personalidad-ansiedad/" data-i18n="bridgeBtn">Ver Tesis UTN 2022 (Hamilton) →</a>
         </div>
 
         <!-- Resumen Estructurado (Abstract Ejecutivo) -->
         <section class="abstract-box abstract-data" id="resumen" aria-labelledby="h-resumen-26">
-          <h2 id="h-resumen-26">Resumen estructurado y qué se encontró</h2>
+          <h2 id="h-resumen-26" data-i18n="abTitle">Resumen estructurado y qué se encontró</h2>
           <dl class="abstract-grid">
-            <dt>Objetivo</dt>
-            <dd>Desagregar a nivel de facetas por qué el rasgo Tesón supera a Estabilidad Emocional en educación en línea, cuantificar la distorsión por deseabilidad social (<em>BFQ-Lie</em>) y poner a prueba si la madurez rasguística explica el efecto protector de la edad.</dd>
-            <dt>Datos y método</dt>
-            <dd>Reanálisis reproducible en Python sobre la matriz censal anonimizada de <strong>277 estudiantes × 155 variables</strong> (132 ítems BFQ + <em>Lie</em>; 0 valores perdidos; KMO = 0,797): fiabilidad α/ω, regresión jerárquica y por facetas, mediación paralela <em>Bootstrap</em> (5.000 muestras) y segmentación <em>K-Means</em> (k = 3).</dd>
-            <dt>Qué se encontró</dt>
-            <dd>La regresión por facetas explicó el <strong>44,7 % de la varianza</strong> (<em>R²</em> adj. = 42,4 %): <strong>Perseverancia</strong> (β = −0,416, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158) protegen, mientras <strong>Escrupulosidad/Orden resulta nula</strong> (<em>p</em> = 0,1603). Tesón y Energía median totalmente el <strong>59,9 %</strong> del efecto protector de la edad, y el sesgo <em>Lie</em> atenúa el autoinforme ansioso (β = −0,296).</dd>
-            <dt>Reutilización</dt>
-            <dd>Identifica un <strong>26,0 % en alta vulnerabilidad</strong> (<em>n</em> = 72) y libera la matriz completa y scripts reproducibles en GitHub/Zenodo bajo <strong>CC BY 4.0</strong> y estándar <strong>MLCommons Croissant 1.0</strong>.</dd>
+            <dt data-i18n="ab1t">Objetivo</dt>
+            <dd data-i18n="ab1d" data-i18n-html="1">Desagregar a nivel de facetas por qué el rasgo Tesón supera a Estabilidad Emocional en educación en línea, cuantificar la distorsión por deseabilidad social (<em>BFQ-Lie</em>) y poner a prueba si la madurez rasguística explica el efecto protector de la edad.</dd>
+            <dt data-i18n="ab2t">Datos y método</dt>
+            <dd data-i18n="ab2d" data-i18n-html="1">Reanálisis reproducible en Python sobre la matriz censal anonimizada de <strong>277 estudiantes × 155 variables</strong> (132 ítems BFQ + <em>Lie</em>; 0 valores perdidos; KMO = 0,797): fiabilidad α/ω, regresión jerárquica y por facetas, mediación paralela <em>Bootstrap</em> (5.000 muestras) y segmentación <em>K-Means</em> (k = 3).</dd>
+            <dt data-i18n="ab3t">Qué se encontró</dt>
+            <dd data-i18n="ab3d" data-i18n-html="1">La regresión por facetas explicó el <strong>44,7 % de la varianza</strong> (<em>R²</em> adj. = 42,4 %): <strong>Perseverancia</strong> (β = −0,416, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158) protegen, mientras <strong>Escrupulosidad/Orden resulta nula</strong> (<em>p</em> = 0,1603). Tesón y Energía median totalmente el <strong>59,9 %</strong> del efecto protector de la edad, y el sesgo <em>Lie</em> atenúa el autoinforme ansioso (β = −0,296).</dd>
+            <dt data-i18n="ab4t">Reutilización</dt>
+            <dd data-i18n="ab4d" data-i18n-html="1">Identifica un <strong>26,0 % en alta vulnerabilidad</strong> (<em>n</em> = 72) y libera la matriz completa y scripts reproducibles en GitHub/Zenodo bajo <strong>CC BY 4.0</strong> y estándar <strong>MLCommons Croissant 1.0</strong>.</dd>
           </dl>
         </section>
 
         <details class="toc-mobile">
-          <summary>Contenido de este estudio</summary>
+          <summary data-i18n="tocMob">Contenido de este estudio</summary>
           <nav>
-            <a href="#resumen">Resumen y qué se encontró</a>
-            <a href="#ficha-2026">Ficha técnica del preprint</a>
-            <a href="#hallazgos-2026">Hallazgos empíricos (01–05)</a>
-            <a href="#tablas-2026">Tablas psicométricas y facetas</a>
-            <a href="#figuras-2026">Figuras científicas (4 gráficos)</a>
-            <a href="#limitaciones-2026">Limitaciones metodológicas</a>
-            <a href="#citar">Cómo citar (APA 7 / BibTeX / RIS)</a>
+            <a href="#resumen" data-i18n="tocRes">Resumen y hallazgo</a>
+            <a href="#ficha-2026" data-i18n="tocSpec">Ficha técnica</a>
+            <a href="#hallazgos-2026" data-i18n="tocFind">Hallazgos (01–05)</a>
+            <a href="#tablas-2026" data-i18n="tocTab">Tablas α/ω y Facetas</a>
+            <a href="#figuras-2026" data-i18n="tocFig">Figuras (4 gráficos)</a>
+            <a href="#limitaciones-2026" data-i18n="tocLim">Limitaciones</a>
+            <a href="#citar" data-i18n="tocCite">Cómo citar (DOI)</a>
           </nav>
         </details>
 
-        <h2 id="ficha-2026">Ficha técnica del estudio (2026)</h2>
+        <h2 id="ficha-2026" data-i18n="hSpec">Ficha técnica del estudio (2026)</h2>
         <dl class="meta-grid">
-          <dt>Autor</dt>
+          <dt data-i18n="dtAut">Autor</dt>
           <dd>Jaime Alexander Imbaquingo Castro · <a href="https://orcid.org/0009-0001-3526-946X" target="_blank" rel="noopener noreferrer">ORCID 0009-0001-3526-946X ↗</a></dd>
-          <dt>Identificador oficial</dt>
+          <dt data-i18n="dtId">Identificador oficial</dt>
           <dd>Zenodo Concept DOI: <a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.24615508 ↗</a> (preprint v2 · 2026)</dd>
-          <dt>Variable criterio</dt>
-          <dd><strong>Reactividad Ansiosa Disposicional</strong> (subescala invertida de Control de Emociones <em>Ce</em> del BFQ, 12 ítems; α = 0,867, ω = 0,893). <em>Distinta de la Escala de Hamilton (2022).</em></dd>
-          <dt>Base empírica</dt>
-          <dd>Matriz censal UTN anonimizada: <strong>277 estudiantes × 155 columnas</strong> (132 ítems BFQ + <em>Lie</em>; 0 valores perdidos; 0 PII) + síntesis cualitativa de 7 preguntas abiertas en el manuscrito.</dd>
-          <dt>Diagnóstico estadístico</dt>
-          <dd>KMO = 0,797 · Shapiro-Wilk residuales <em>W</em> = 0,9960 (<em>p</em> = 0,7005) · VIF = 1,02–1,93 · Mediación paralela <em>Bootstrap</em> (5.000 iteraciones) · Clustering <em>K-Means</em> (k = 3).</dd>
-          <dt>Acceso máquina (IA)</dt>
+          <dt data-i18n="dtVar">Variable criterio</dt>
+          <dd data-i18n="ddVar" data-i18n-html="1"><strong>Reactividad Ansiosa Disposicional</strong> (subescala invertida de Control de Emociones <em>Ce</em> del BFQ, 12 ítems; α = 0,867, ω = 0,893). <em>Distinta de la Escala de Hamilton (2022).</em></dd>
+          <dt data-i18n="dtBase">Base empírica</dt>
+          <dd data-i18n="ddBase" data-i18n-html="1">Matriz censal UTN anonimizada: <strong>277 estudiantes × 155 columnas</strong> (132 ítems BFQ + <em>Lie</em>; 0 valores perdidos; 0 PII) + síntesis cualitativa de 7 preguntas abiertas en el manuscrito.</dd>
+          <dt data-i18n="dtStat">Diagnóstico estadístico</dt>
+          <dd>KMO = 0,797 · Shapiro-Wilk <em>W</em> = 0,9960 (<em>p</em> = 0,7005) · VIF = 1,02–1,93 · Bootstrap (5.000) · K-Means (k = 3).</dd>
+          <dt data-i18n="dtAi">Acceso máquina (IA)</dt>
           <dd><a href="./resumen.md">resumen.md (Markdown)</a> · <a href="./ro-crate-metadata.json">ro-crate-metadata.json (RO-Crate 1.2)</a> · <a href="/datos/utn-bfq-277-croissant.json">Croissant 1.0 JSON-LD</a></dd>
         </dl>
 
-        <h2 id="hallazgos-2026">Hallazgos empíricos clave del reanálisis (01–05)</h2>
+        <h2 id="hallazgos-2026" data-i18n="hFind">Hallazgos empíricos clave del reanálisis (01–05)</h2>
         <ol class="claims-ol">
           <li>
             <span class="claim-num">01</span>
             <div>
-              <strong>Perseverancia protege; Escrupulosidad/Orden no protege:</strong> al desagregar las 8 facetas del BFQ (<em>R²</em> = 44,7 %, <em>R²</em> adj. = 42,4 %), solo <strong>Perseverancia</strong> (β = −0,416, <em>t</em> = −5,69, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158, <em>t</em> = −2,44, <em>p</em> = 0,0154) amortiguan la reactividad ansiosa, mientras <strong>Escrupulosidad/Orden</strong> no ejerce protección independiente (β = +0,081, <em>p</em> = 0,1603).
-              <span class="claim-ref">Preprint Zenodo 2026 · Tabla 3 · N = 277</span>
+              <span data-i18n="f1" data-i18n-html="1"><strong>Perseverancia protege; Escrupulosidad/Orden no protege:</strong> al desagregar las 8 facetas del BFQ (<em>R²</em> = 44,7 %, <em>R²</em> adj. = 42,4 %), solo <strong>Perseverancia</strong> (β = −0,416, <em>t</em> = −5,69, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158, <em>t</em> = −2,44, <em>p</em> = 0,0154) amortiguan la reactividad ansiosa, mientras <strong>Escrupulosidad/Orden</strong> no ejerce protección independiente (β = +0,081, <em>p</em> = 0,1603).</span>
+              <span class="claim-ref">Preprint Zenodo 2026 · Table 3 · N = 277</span>
             </div>
           </li>
           <li>
             <span class="claim-num">02</span>
             <div>
-              <strong>Sesgo de deseabilidad social (<em>BFQ-Lie</em>):</strong> la distorsión por imagen positiva atenúa sistemáticamente el autoinforme emocional (<em>r</em> = −0,411; β = −0,296, <em>t</em> = −5,97, <em>p</em> &lt; 0,0001), elevando la varianza explicada del 31,7 % al <strong>39,7 %</strong>. El análisis de sensibilidad excluyendo casos con <em>Lie</em> ≥ 3,5 (<em>n</em> = 263) mantiene intacto el efecto protector de Tesón (<em>r</em> = −0,412).
-              <span class="claim-ref">Preprint Zenodo 2026 · Tabla 2 y Figura 4</span>
+              <span data-i18n="f2" data-i18n-html="1"><strong>Sesgo de deseabilidad social (<em>BFQ-Lie</em>):</strong> la distorsión por imagen positiva atenúa sistemáticamente el autoinforme emocional (<em>r</em> = −0,411; β = −0,296, <em>t</em> = −5,97, <em>p</em> &lt; 0,0001), elevando la varianza explicada del 31,7 % al <strong>39,7 %</strong>. El análisis de sensibilidad excluyendo casos con <em>Lie</em> ≥ 3,5 (<em>n</em> = 263) mantiene intacto el efecto protector de Tesón (<em>r</em> = −0,412).</span>
+              <span class="claim-ref">Preprint Zenodo 2026 · Table 2 &amp; Figure 4</span>
             </div>
           </li>
           <li>
             <span class="claim-num">03</span>
             <div>
-              <strong>Mediación total del principio de madurez (<em>Bootstrap</em> 5.000):</strong> el <strong>59,9 %</strong> del efecto protector de la edad sobre la reactividad ansiosa es mediado totalmente por Tesón (<em>ab</em> = −0,0398) y Energía (<em>ab</em> = −0,0307), anulando el efecto directo de la edad cronológica (<em>c'</em> = −0,0472, IC 95 % [−0,1088, +0,0154]).
-              <span class="claim-ref">Preprint Zenodo 2026 · Sección 3.4</span>
+              <span data-i18n="f3" data-i18n-html="1"><strong>Mediación total del principio de madurez (<em>Bootstrap</em> 5.000):</strong> el <strong>59,9 %</strong> del efecto protector de la edad sobre la reactividad ansiosa es mediado totalmente por Tesón (<em>ab</em> = −0,0398) y Energía (<em>ab</em> = −0,0307), anulando el efecto directo de la edad cronológica (<em>c'</em> = −0,0472, IC 95 % [−0,1088, +0,0154]).</span>
+              <span class="claim-ref">Preprint Zenodo 2026 · Section 3.4</span>
             </div>
           </li>
           <li>
             <span class="claim-num">04</span>
             <div>
-              <strong>Brecha de género persistente tras controles multivariantes:</strong> las mujeres presentan mayor reactividad ansiosa disposicional con tamaño de efecto mediano (<em>d</em> = 0,504; β = +0,198, <em>t</em> = +4,28, <em>p</em> &lt; 0,0001) incluso tras controlar facetas del Big Five y deseabilidad social <em>Lie</em>.
-              <span class="claim-ref">Preprint Zenodo 2026 · Tabla 2 y Figura 2</span>
+              <span data-i18n="f4" data-i18n-html="1"><strong>Brecha de género persistente tras controles multivariantes:</strong> las mujeres presentan mayor reactividad ansiosa disposicional con tamaño de efecto mediano (<em>d</em> = 0,504; β = +0,198, <em>t</em> = +4,28, <em>p</em> &lt; 0,0001) incluso tras controlar facetas del Big Five y deseabilidad social <em>Lie</em>.</span>
+              <span class="claim-ref">Preprint Zenodo 2026 · Table 2 &amp; Figure 2</span>
             </div>
           </li>
           <li>
             <span class="claim-num">05</span>
             <div>
-              <strong>Tres perfiles psicológicos latentes (<em>K-Means</em>, k = 3):</strong> la segmentación no supervisada identifica un <strong>26,0 % en alta vulnerabilidad</strong> (<em>n</em> = 72; baja Perseverancia y alta reactividad), <strong>43,0 % moderado</strong> (<em>n</em> = 119) y <strong>31,0 % resiliente</strong> (<em>n</em> = 86), útil para alertas tempranas en tutorías virtuales.
-              <span class="claim-ref">Preprint Zenodo 2026 · Sección 3.5 y Figura 3</span>
+              <span data-i18n="f5" data-i18n-html="1"><strong>Tres perfiles psicológicos latentes (<em>K-Means</em>, k = 3):</strong> la segmentación no supervisada identifica un <strong>26,0 % en alta vulnerabilidad</strong> (<em>n</em> = 72; baja Perseverancia y alta reactividad), <strong>43,0 % moderado</strong> (<em>n</em> = 119) y <strong>31,0 % resiliente</strong> (<em>n</em> = 86), útil para alertas tempranas en tutorías virtuales.</span>
+              <span class="claim-ref">Preprint Zenodo 2026 · Section 3.5 &amp; Figure 3</span>
             </div>
           </li>
         </ol>
 
         <div class="section-bar" id="tablas-2026">
-          <h2>Tablas estadísticas reproducibles (2026)</h2>
-          <button type="button" class="btn-sober" data-expand-all="#sec-tablas-26" data-lbl-expand="Expandir todo" data-lbl-collapse="Contraer todo">Contraer todo</button>
+          <h2 data-i18n="hTab">Tablas estadísticas reproducibles (2026)</h2>
+          <button type="button" class="btn-sober" data-expand-all="#sec-tablas-26" data-i18n="lblCollapse">Contraer todo</button>
         </div>
 
         <div id="sec-tablas-26">
           <details class="doc-details" open>
-            <summary>Tablas 1 y 2 — Fiabilidad psicométrica (α / ω) y regresión por facetas BFQ (R² = 44,7 %)</summary>
+            <summary data-i18n="sumTab">Tablas 1 y 2 — Fiabilidad psicométrica (α / ω) y regresión por facetas BFQ (R² = 44,7 %)</summary>
             <div class="details-body">
-              <p class="table-hint">← Desliza las tablas horizontalmente →</p>
+              <p class="table-hint" data-i18n="tHint">← Desliza las tablas horizontalmente →</p>
               <div class="table-wrap" role="region" aria-label="Tabla 1 Fiabilidad BFQ" tabindex="0">
                 <table class="booktabs">
-                  <caption>Tabla 1. Normas descriptivas y fiabilidad (α de Cronbach y ω de McDonald) del BFQ en educación en línea (N = 277) — Imbaquingo Castro (2026)</caption>
+                  <caption data-i18n="cap1">Tabla 1. Normas descriptivas y fiabilidad (α de Cronbach y ω de McDonald) del BFQ en educación en línea (N = 277) — Imbaquingo Castro (2026)</caption>
                   <thead>
                     <tr>
-                      <th scope="col">Escala / Dimensión BFQ</th>
-                      <th scope="col" class="num">Ítems</th>
+                      <th scope="col" data-i18n="thSc">Escala / Dimensión BFQ</th>
+                      <th scope="col" class="num" data-i18n="thIt">Ítems</th>
                       <th scope="col" class="num">α</th>
                       <th scope="col" class="num">ω</th>
-                      <th scope="col" class="num">Media (1–5)</th>
-                      <th scope="col" class="num">DE</th>
+                      <th scope="col" class="num" data-i18n="thMn">Media (1–5)</th>
+                      <th scope="col" class="num">SD</th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr><td>Estabilidad Emocional (EE)</td><td class="num">24</td><td class="num">0,913</td><td class="num">0,925</td><td class="num">2,999</td><td class="num">0,689</td></tr>
-                    <tr class="emphasis"><td>— Reactividad Ansiosa (Ce inv.)</td><td class="num">12</td><td class="num">0,867</td><td class="num">0,893</td><td class="num">2,973</td><td class="num">0,767</td></tr>
-                    <tr><td>Tesón / Responsabilidad (T)</td><td class="num">24</td><td class="num">0,842</td><td class="num">0,868</td><td class="num">3,708</td><td class="num">0,473</td></tr>
-                    <tr><td>Apertura Mental (AM)</td><td class="num">24</td><td class="num">0,817</td><td class="num">0,848</td><td class="num">3,622</td><td class="num">0,454</td></tr>
-                    <tr><td>Energía / Extraversión (E)</td><td class="num">24</td><td class="num">0,768</td><td class="num">0,808</td><td class="num">3,239</td><td class="num">0,443</td></tr>
-                    <tr><td>Afabilidad / Empatía (A)</td><td class="num">24</td><td class="num">0,700</td><td class="num">0,773</td><td class="num">3,483</td><td class="num">0,387</td></tr>
-                    <tr><td>Distorsión / Deseabilidad Social (Lie)</td><td class="num">12</td><td class="num">0,713</td><td class="num">0,791</td><td class="num">2,567</td><td class="num">0,524</td></tr>
+                    <tr><td>Estabilidad Emocional / Emotional Stability (EE)</td><td class="num">24</td><td class="num">0,913</td><td class="num">0,925</td><td class="num">2,999</td><td class="num">0,689</td></tr>
+                    <tr class="emphasis"><td>— Reactividad Ansiosa / Anxious Reactivity (Ce inv.)</td><td class="num">12</td><td class="num">0,867</td><td class="num">0,893</td><td class="num">2,973</td><td class="num">0,767</td></tr>
+                    <tr><td>Tesón / Conscientiousness (T)</td><td class="num">24</td><td class="num">0,842</td><td class="num">0,868</td><td class="num">3,708</td><td class="num">0,473</td></tr>
+                    <tr><td>Apertura Mental / Openness (AM)</td><td class="num">24</td><td class="num">0,817</td><td class="num">0,848</td><td class="num">3,622</td><td class="num">0,454</td></tr>
+                    <tr><td>Energía / Extraversion (E)</td><td class="num">24</td><td class="num">0,768</td><td class="num">0,808</td><td class="num">3,239</td><td class="num">0,443</td></tr>
+                    <tr><td>Afabilidad / Agreeableness (A)</td><td class="num">24</td><td class="num">0,700</td><td class="num">0,773</td><td class="num">3,483</td><td class="num">0,387</td></tr>
+                    <tr><td>Distorsión / Social Desirability (Lie)</td><td class="num">12</td><td class="num">0,713</td><td class="num">0,791</td><td class="num">2,567</td><td class="num">0,524</td></tr>
                   </tbody>
                 </table>
               </div>
 
               <div class="table-wrap" role="region" aria-label="Tabla 2 Regresión por facetas BFQ" tabindex="0">
                 <table class="booktabs">
-                  <caption>Tabla 2. Regresión múltiple a nivel de facetas BFQ sobre Reactividad Ansiosa (R² = 44,7 %, R² adj. = 42,4 %, N = 277) — Imbaquingo Castro (2026)</caption>
+                  <caption data-i18n="cap2">Tabla 2. Regresión múltiple a nivel de facetas BFQ sobre Reactividad Ansiosa (R² = 44,7 %, R² adj. = 42,4 %, N = 277) — Imbaquingo Castro (2026)</caption>
                   <thead>
                     <tr>
-                      <th scope="col">Predictor / Faceta BFQ</th>
+                      <th scope="col" data-i18n="thPr">Predictor / Faceta BFQ</th>
                       <th scope="col" class="num">r</th>
                       <th scope="col" class="num">β</th>
                       <th scope="col" class="num">t</th>
@@ -362,16 +374,16 @@
                     </tr>
                   </thead>
                   <tbody>
-                    <tr class="emphasis"><td>Perseverancia (Tesón)</td><td class="num">−0,523</td><td class="num">−0,416</td><td class="num">−5,69</td><td class="num">&lt; 0,0001</td></tr>
-                    <tr><td>Distorsión / Deseabilidad Social (Lie)</td><td class="num">−0,411</td><td class="num">−0,275</td><td class="num">−5,59</td><td class="num">&lt; 0,0001</td></tr>
-                    <tr><td>Sexo (Mujer = 1)</td><td class="num">+0,224</td><td class="num">+0,198</td><td class="num">+4,28</td><td class="num">&lt; 0,0001</td></tr>
-                    <tr class="emphasis"><td>Dinamismo (Energía)</td><td class="num">−0,431</td><td class="num">−0,158</td><td class="num">−2,44</td><td class="num">0,0154</td></tr>
-                    <tr><td>Escrupulosidad / Orden (Tesón)</td><td class="num">−0,242</td><td class="num">+0,081</td><td class="num">+1,41</td><td class="num">0,1603</td></tr>
-                    <tr><td>Cooperación / Empatía (Afabilidad)</td><td class="num">−0,248</td><td class="num">+0,090</td><td class="num">+1,54</td><td class="num">0,1252</td></tr>
-                    <tr><td>Apertura a la Cultura (AM)</td><td class="num">−0,377</td><td class="num">−0,082</td><td class="num">−1,25</td><td class="num">0,2115</td></tr>
-                    <tr><td>Cordialidad (Afabilidad)</td><td class="num">−0,316</td><td class="num">−0,057</td><td class="num">−0,96</td><td class="num">0,3358</td></tr>
-                    <tr><td>Dominancia (Energía)</td><td class="num">−0,261</td><td class="num">+0,025</td><td class="num">+0,44</td><td class="num">0,6595</td></tr>
-                    <tr><td>Apertura a la Experiencia (AM)</td><td class="num">−0,351</td><td class="num">+0,010</td><td class="num">+0,15</td><td class="num">0,8805</td></tr>
+                    <tr class="emphasis"><td>Perseverancia / Perseverance (T)</td><td class="num">−0,523</td><td class="num">−0,416</td><td class="num">−5,69</td><td class="num">&lt; 0,0001</td></tr>
+                    <tr><td>Distorsión / Social Desirability (Lie)</td><td class="num">−0,411</td><td class="num">−0,275</td><td class="num">−5,59</td><td class="num">&lt; 0,0001</td></tr>
+                    <tr><td>Sexo / Gender (Female = 1)</td><td class="num">+0,224</td><td class="num">+0,198</td><td class="num">+4,28</td><td class="num">&lt; 0,0001</td></tr>
+                    <tr class="emphasis"><td>Dinamismo / Dynamism (E)</td><td class="num">−0,431</td><td class="num">−0,158</td><td class="num">−2,44</td><td class="num">0,0154</td></tr>
+                    <tr><td>Escrupulosidad / Orderliness (T)</td><td class="num">−0,242</td><td class="num">+0,081</td><td class="num">+1,41</td><td class="num">0,1603</td></tr>
+                    <tr><td>Cooperación / Cooperation (A)</td><td class="num">−0,248</td><td class="num">+0,090</td><td class="num">+1,54</td><td class="num">0,1252</td></tr>
+                    <tr><td>Apertura a la Cultura / Culture (AM)</td><td class="num">−0,377</td><td class="num">−0,082</td><td class="num">−1,25</td><td class="num">0,2115</td></tr>
+                    <tr><td>Cordialidad / Politeness (A)</td><td class="num">−0,316</td><td class="num">−0,057</td><td class="num">−0,96</td><td class="num">0,3358</td></tr>
+                    <tr><td>Dominancia / Dominance (E)</td><td class="num">−0,261</td><td class="num">+0,025</td><td class="num">+0,44</td><td class="num">0,6595</td></tr>
+                    <tr><td>Apertura a la Experiencia / Experience (AM)</td><td class="num">−0,351</td><td class="num">+0,010</td><td class="num">+0,15</td><td class="num">0,8805</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -379,18 +391,18 @@
           </details>
 
           <details class="doc-details" id="figuras-2026" open>
-            <summary>Figuras científicas interactivas (4 gráficos con zoom y descarga PNG · CC BY 4.0)</summary>
+            <summary data-i18n="sumFig">Figuras científicas interactivas (4 gráficos con zoom y descarga PNG · CC BY 4.0)</summary>
             <div class="details-body">
-              <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0.85rem;">Haz clic en cualquier figura para acercar, alejar o descargar en alta resolución con metadatos IPTC/XMP embebidos (CC BY 4.0).</p>
+              <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0.85rem;" data-i18n="figHint">Haz clic en cualquier figura para acercar, alejar o descargar en alta resolución con metadatos IPTC/XMP embebidos (CC BY 4.0).</p>
               <div class="fig-stack">
                 <figure class="academic-fig">
                   <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" class="lightbox-trigger" data-caption="Figura 1 (Preprint 2026, N = 277) — Matriz psicométrica de correlaciones del BFQ, escala Lie y reactividad ansiosa. CC BY 4.0.">
                     <img src="/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" width="1400" height="1210" loading="lazy" decoding="async" alt="Matriz de correlaciones psicométricas del BFQ, escala Lie y reactividad ansiosa disposicional (Imbaquingo Castro, 2026, N = 277)" />
                   </a>
                   <figcaption>
-                    <strong>Figura 1:</strong> Matriz de correlaciones psicométricas del BFQ, escala <em>Lie</em> y reactividad ansiosa disposicional (<em>Ce</em> inv., <em>N</em> = 277).
+                    <span data-i18n="fg1" data-i18n-html="1"><strong>Figura 1:</strong> Matriz de correlaciones psicométricas del BFQ, escala <em>Lie</em> y reactividad ansiosa disposicional (<em>Ce</em> inv., <em>N</em> = 277).</span>
                     <div class="fig-actions">
-                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" download="imbaquingo-2026-matriz-correlaciones-bfq.png">Descargar PNG (CC BY 4.0) ↓</a>
+                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" download="imbaquingo-2026-matriz-correlaciones-bfq.png" data-i18n="dlPng">Descargar PNG (CC BY 4.0) ↓</a>
                     </div>
                   </figcaption>
                 </figure>
@@ -399,9 +411,9 @@
                     <img src="/tesis-utn-personalidad-ansiedad/img/utn-2026-reactividad-ansiosa-sexo-edad.png" width="1400" height="675" loading="lazy" decoding="async" alt="Brecha de género (d = 0,504) y gradiente protector por rango de edad con IC 95 % en Psicología en Línea UTN (N = 277)" />
                   </a>
                   <figcaption>
-                    <strong>Figura 2:</strong> Diferencia por sexo (<em>d</em> = 0,504) y gradiente etario mediado en un 59,9 % por Tesón y Energía.
+                    <span data-i18n="fg2" data-i18n-html="1"><strong>Figura 2:</strong> Diferencia por sexo (<em>d</em> = 0,504) y gradiente etario mediado en un 59,9 % por Tesón y Energía.</span>
                     <div class="fig-actions">
-                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-reactividad-ansiosa-sexo-edad.png" download="imbaquingo-2026-sexo-edad-ansiedad.png">Descargar PNG (CC BY 4.0) ↓</a>
+                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-reactividad-ansiosa-sexo-edad.png" download="imbaquingo-2026-sexo-edad-ansiedad.png" data-i18n="dlPng">Descargar PNG (CC BY 4.0) ↓</a>
                     </div>
                   </figcaption>
                 </figure>
@@ -410,9 +422,9 @@
                     <img src="/tesis-utn-personalidad-ansiedad/img/utn-2026-perfiles-latentes-kmeans-bigfive.png" width="1400" height="814" loading="lazy" decoding="async" alt="Perfiles psicológicos latentes K-Means del Big Five en universitarios en línea (26 % alta vulnerabilidad, 43 % moderado, 31 % resiliente)" />
                   </a>
                   <figcaption>
-                    <strong>Figura 3:</strong> Segmentación no supervisada <em>K-Means</em> (k = 3) sobre los perfiles del Big Five.
+                    <span data-i18n="fg3" data-i18n-html="1"><strong>Figura 3:</strong> Segmentación no supervisada <em>K-Means</em> (k = 3) sobre los perfiles del Big Five.</span>
                     <div class="fig-actions">
-                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-perfiles-latentes-kmeans-bigfive.png" download="imbaquingo-2026-perfiles-kmeans-bfq.png">Descargar PNG (CC BY 4.0) ↓</a>
+                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-perfiles-latentes-kmeans-bigfive.png" download="imbaquingo-2026-perfiles-kmeans-bfq.png" data-i18n="dlPng">Descargar PNG (CC BY 4.0) ↓</a>
                     </div>
                   </figcaption>
                 </figure>
@@ -421,9 +433,9 @@
                     <img src="/tesis-utn-personalidad-ansiedad/img/utn-2026-sesgo-deseabilidad-social-lie.png" width="1400" height="931" loading="lazy" decoding="async" alt="Efecto de la deseabilidad social BFQ-Lie sobre el autoinforme de ansiedad (r = -0,411, p < 0,001, N = 277)" />
                   </a>
                   <figcaption>
-                    <strong>Figura 4:</strong> Atenuación del autoinforme ansioso por deseabilidad social (<em>BFQ-Lie</em>; <em>r</em> = −0,411, β = −0,296).
+                    <span data-i18n="fg4" data-i18n-html="1"><strong>Figura 4:</strong> Atenuación del autoinforme ansioso por deseabilidad social (<em>BFQ-Lie</em>; <em>r</em> = −0,411, β = −0,296).</span>
                     <div class="fig-actions">
-                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-sesgo-deseabilidad-social-lie.png" download="imbaquingo-2026-deseabilidad-social-lie.png">Descargar PNG (CC BY 4.0) ↓</a>
+                      <a href="/tesis-utn-personalidad-ansiedad/img/utn-2026-sesgo-deseabilidad-social-lie.png" download="imbaquingo-2026-deseabilidad-social-lie.png" data-i18n="dlPng">Descargar PNG (CC BY 4.0) ↓</a>
                     </div>
                   </figcaption>
                 </figure>
@@ -432,18 +444,18 @@
           </details>
 
           <details class="doc-details" id="limitaciones-2026">
-            <summary>Limitaciones metodológicas y alcance (qué NO afirma este preprint)</summary>
+            <summary data-i18n="sumLim">Limitaciones metodológicas y alcance (qué NO afirma este preprint)</summary>
             <div class="details-body">
               <ul class="plain-list">
-                <li><strong>Varianza de método común:</strong> la variable <em>Reactividad Ansiosa Disposicional</em> deriva de la subescala invertida <em>Ce</em> del propio BFQ (12 ítems); no equivale a un diagnóstico clínico ni a la Escala de Hamilton (reportada en la Tesis UTN 2022). Futuras réplicas deben cruzar Perseverancia vs. Escrupulosidad contra GAD-7 o BAI.</li>
-                <li><strong>Diseño transversal:</strong> la mediación paralela <em>Bootstrap</em> demuestra consistencia estadística con la ruta <code>Edad → [Tesón, Energía] → Reactividad Ansiosa</code>, pero requiere diseños longitudinales para causalidad temporal estricta.</li>
-                <li><strong>Privacidad cualitativa:</strong> el archivo CSV público incluye exclusivamente las 155 variables estructuradas (0 PII); los temas cualitativos de las 7 preguntas abiertas permanecen sintetizados en el manuscrito para impedir reidentificación.</li>
+                <li data-i18n="lim1" data-i18n-html="1"><strong>Varianza de método común:</strong> la variable <em>Reactividad Ansiosa Disposicional</em> deriva de la subescala invertida <em>Ce</em> del propio BFQ (12 ítems); no equivale a un diagnóstico clínico ni a la Escala de Hamilton (reportada en la Tesis UTN 2022). Futuras réplicas deben cruzar Perseverancia vs. Escrupulosidad contra GAD-7 o BAI.</li>
+                <li data-i18n="lim2" data-i18n-html="1"><strong>Diseño transversal:</strong> la mediación paralela <em>Bootstrap</em> demuestra consistencia estadística con la ruta <code>Edad → [Tesón, Energía] → Reactividad Ansiosa</code>, pero requiere diseños longitudinales para causalidad temporal estricta.</li>
+                <li data-i18n="lim3" data-i18n-html="1"><strong>Privacidad cualitativa:</strong> el archivo CSV público incluye exclusivamente las 155 variables estructuradas (0 PII); los temas cualitativos de las 7 preguntas abiertas permanecen sintetizados en el manuscrito para impedir reidentificación.</li>
               </ul>
             </div>
           </details>
         </div>
 
-        <h2 id="citar">Cómo citar este preprint y dataset (Concept DOI)</h2>
+        <h2 id="citar" data-i18n="hCite">Cómo citar este preprint y dataset (Concept DOI)</h2>
         <div data-cite-group="zen26">
           <div class="cite-tabs" role="tablist">
             <button type="button" class="cite-tab active" data-cite-target="apa26">APA 7</button>
@@ -452,7 +464,7 @@
           </div>
           <div data-cite-panel="apa26">
             <div class="code-block"><pre id="txt-apa26">Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Preprint y conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24615508</pre></div>
-            <button type="button" class="btn-sober" data-copy-target="txt-apa26" data-copied-msg="Cita APA 7 (Zenodo 2026) copiada">Copiar APA 7</button>
+            <button type="button" class="btn-sober" data-copy-target="txt-apa26" data-copied-msg="APA 7 copiado" data-i18n="cpApa">Copiar APA 7</button>
           </div>
           <div class="hidden" data-cite-panel="bib26">
             <div class="code-block"><pre id="txt-bib26">@misc{imbaquingo2026zenodo,
@@ -462,7 +474,7 @@
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24615508}
 }</pre></div>
-            <button type="button" class="btn-sober" data-copy-target="txt-bib26" data-copied-msg="BibTeX (Zenodo 2026) copiado">Copiar BibTeX</button>
+            <button type="button" class="btn-sober" data-copy-target="txt-bib26" data-copied-msg="BibTeX copiado" data-i18n="cpBib">Copiar BibTeX</button>
           </div>
           <div class="hidden" data-cite-panel="ris26">
             <div class="code-block"><pre id="txt-ris26">TY  - DATA
@@ -473,21 +485,21 @@ PY  - 2026
 DO  - 10.5281/zenodo.24615508
 UR  - https://doi.org/10.5281/zenodo.24615508
 ER  -</pre></div>
-            <button type="button" class="btn-sober" data-copy-target="txt-ris26" data-copied-msg="RIS (Zenodo 2026) copiado">Copiar RIS</button>
+            <button type="button" class="btn-sober" data-copy-target="txt-ris26" data-copied-msg="RIS copiado" data-i18n="cpRis">Copiar RIS</button>
           </div>
         </div>
       </article>
 
       <aside class="toc-desktop" aria-label="Índice del estudio">
-        <p class="toc-title">Preprint 2026</p>
+        <p class="toc-title" data-i18n="tocTitle">Preprint 2026</p>
         <nav>
-          <a href="#resumen">Resumen y hallazgo</a>
-          <a href="#ficha-2026">Ficha técnica</a>
-          <a href="#hallazgos-2026">Hallazgos (01–05)</a>
-          <a href="#tablas-2026">Tablas α/ω y Facetas</a>
-          <a href="#figuras-2026">Figuras (4 gráficos)</a>
-          <a href="#limitaciones-2026">Limitaciones</a>
-          <a href="#citar">Cómo citar (DOI)</a>
+          <a href="#resumen" data-i18n="tocRes">Resumen y hallazgo</a>
+          <a href="#ficha-2026" data-i18n="tocSpec">Ficha técnica</a>
+          <a href="#hallazgos-2026" data-i18n="tocFind">Hallazgos (01–05)</a>
+          <a href="#tablas-2026" data-i18n="tocTab">Tablas α/ω y Facetas</a>
+          <a href="#figuras-2026" data-i18n="tocFig">Figuras (4 gráficos)</a>
+          <a href="#limitaciones-2026" data-i18n="tocLim">Limitaciones</a>
+          <a href="#citar" data-i18n="tocCite">Cómo citar (DOI)</a>
         </nav>
       </aside>
     </div>
@@ -497,11 +509,11 @@ ER  -</pre></div>
     <div class="container footer-inner">
       <span>© 2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a></span>
       <div class="footer-links">
-        <a href="/">Inicio</a>
-        <a href="/publicaciones/">Publicaciones</a>
-        <a href="/datos/">Datos FAIR</a>
-        <a href="/tesis-utn-personalidad-ansiedad/">Tesis UTN 2022</a>
-        <a href="/privacidad/">Privacidad</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
+        <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/datos/" data-i18n="navData">Datos y Código</a>
+        <a href="/tesis-utn-personalidad-ansiedad/" data-i18n="relTesis">Tesis UTN (2022)</a>
+        <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="./resumen.md">Markdown (IA)</a>
         <a href="./ro-crate-metadata.json">RO-Crate JSON</a>
       </div>
@@ -509,6 +521,142 @@ ER  -</pre></div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
-  <script src="/assets/js/site.js?v=20261206g"></script>
+  <script>
+    window.PAGE_I18N = {
+      es: {
+        bcCur: 'Preprint Zenodo (2026)', relLbl: 'Obra relacionada', relTesis: 'Tesis UTN (2022 · Hamilton)',
+        kicker: 'Preprint Open Science (v2 · 2026) · Concept DOI Zenodo · CC BY 4.0',
+        h1: 'Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)',
+        lead: 'Reanálisis psicométrico y computacional reproducible en Python de la matriz completa de 132 ítems del <em>Big Five Questionnaire</em> (BFQ) y escala de deseabilidad social <em>Lie</em> en estudiantes nativos de educación superior en línea (<em>N</em> = 277; 0 valores perdidos). Publicado en acceso abierto con código auditable y conjunto de datos anonimizado bajo licencia <strong>CC BY 4.0</strong>.',
+        bZen: 'Preprint Zenodo (Concept DOI) ↗', bCsv: 'Dataset CSV (155 cols · FAIR) →', bCode: 'Código Python (GitHub) ↗', bCite: 'Citar ↓',
+        bridgeTxt: '<strong>Separación de constructos y línea base (2022):</strong> este estudio modela la <strong>Reactividad Ansiosa Disposicional</strong> (<em>Ce</em> inv. del BFQ, α = 0,867) sobre la cohorte censal UTN. Si buscas las prevalencias clínicas de la <strong>Escala de Ansiedad de Hamilton (53,4 %; Tesón r = −0,508)</strong>, consulta la ficha independiente de la tesis congelada.',
+        bridgeBtn: 'Ver Tesis UTN 2022 (Hamilton) →',
+        abTitle: 'Resumen estructurado y qué se encontró',
+        ab1t: 'Objetivo', ab1d: 'Desagregar a nivel de facetas por qué el rasgo Tesón supera a Estabilidad Emocional en educación en línea, cuantificar la distorsión por deseabilidad social (<em>BFQ-Lie</em>) y poner a prueba si la madurez rasguística explica el efecto protector de la edad.',
+        ab2t: 'Datos y método', ab2d: 'Reanálisis reproducible en Python sobre la matriz censal anonimizada de <strong>277 estudiantes × 155 variables</strong> (132 ítems BFQ + <em>Lie</em>; 0 valores perdidos; KMO = 0,797): fiabilidad α/ω, regresión jerárquica y por facetas, mediación paralela <em>Bootstrap</em> (5.000 muestras) y segmentación <em>K-Means</em> (k = 3).',
+        ab3t: 'Qué se encontró', ab3d: 'La regresión por facetas explicó el <strong>44,7 % de la varianza</strong> (<em>R²</em> adj. = 42,4 %): <strong>Perseverancia</strong> (β = −0,416, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158) protegen, mientras <strong>Escrupulosidad/Orden resulta nula</strong> (<em>p</em> = 0,1603). Tesón y Energía median totalmente el <strong>59,9 %</strong> del efecto protector de la edad, y el sesgo <em>Lie</em> atenúa el autoinforme ansioso (β = −0,296).',
+        ab4t: 'Reutilización', ab4d: 'Identifica un <strong>26,0 % en alta vulnerabilidad</strong> (<em>n</em> = 72) y libera la matriz completa y scripts reproducibles en GitHub/Zenodo bajo <strong>CC BY 4.0</strong> y estándar <strong>MLCommons Croissant 1.0</strong>.',
+        tocTitle: 'Preprint 2026', tocMob: 'Contenido de este estudio',
+        tocRes: 'Resumen y hallazgo', tocSpec: 'Ficha técnica', tocFind: 'Hallazgos (01–05)', tocTab: 'Tablas α/ω y Facetas', tocFig: 'Figuras (4 gráficos)', tocLim: 'Limitaciones', tocCite: 'Cómo citar (DOI)',
+        hSpec: 'Ficha técnica del estudio (2026)', dtAut: 'Autor', dtId: 'Identificador oficial', dtVar: 'Variable criterio',
+        ddVar: '<strong>Reactividad Ansiosa Disposicional</strong> (subescala invertida de Control de Emociones <em>Ce</em> del BFQ, 12 ítems; α = 0,867, ω = 0,893). <em>Distinta de la Escala de Hamilton (2022).</em>',
+        dtBase: 'Base empírica', ddBase: 'Matriz censal UTN anonimizada: <strong>277 estudiantes × 155 columnas</strong> (132 ítems BFQ + <em>Lie</em>; 0 valores perdidos; 0 PII) + síntesis cualitativa de 7 preguntas abiertas en el manuscrito.',
+        dtStat: 'Diagnóstico estadístico', dtAi: 'Acceso máquina (IA)',
+        hFind: 'Hallazgos empíricos clave del reanálisis (01–05)',
+        f1: '<strong>Perseverancia protege; Escrupulosidad/Orden no protege:</strong> al desagregar las 8 facetas del BFQ (<em>R²</em> = 44,7 %, <em>R²</em> adj. = 42,4 %), solo <strong>Perseverancia</strong> (β = −0,416, <em>t</em> = −5,69, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158, <em>t</em> = −2,44, <em>p</em> = 0,0154) amortiguan la reactividad ansiosa, mientras <strong>Escrupulosidad/Orden</strong> no ejerce protección independiente (β = +0,081, <em>p</em> = 0,1603).',
+        f2: '<strong>Sesgo de deseabilidad social (<em>BFQ-Lie</em>):</strong> la distorsión por imagen positiva atenúa sistemáticamente el autoinforme emocional (<em>r</em> = −0,411; β = −0,296, <em>t</em> = −5,97, <em>p</em> &lt; 0,0001), elevando la varianza explicada del 31,7 % al <strong>39,7 %</strong>. El análisis de sensibilidad excluyendo casos con <em>Lie</em> ≥ 3,5 (<em>n</em> = 263) mantiene intacto el efecto protector de Tesón (<em>r</em> = −0,412).',
+        f3: '<strong>Mediación total del principio de madurez (<em>Bootstrap</em> 5.000):</strong> el <strong>59,9 %</strong> del efecto protector de la edad sobre la reactividad ansiosa es mediado totalmente por Tesón (<em>ab</em> = −0,0398) y Energía (<em>ab</em> = −0,0307), anulando el efecto directo de la edad cronológica (<em>c\'</em> = −0,0472, IC 95 % [−0,1088, +0,0154]).',
+        f4: '<strong>Brecha de género persistente tras controles multivariantes:</strong> las mujeres presentan mayor reactividad ansiosa disposicional con tamaño de efecto mediano (<em>d</em> = 0,504; β = +0,198, <em>t</em> = +4,28, <em>p</em> &lt; 0,0001) incluso tras controlar facetas del Big Five y deseabilidad social <em>Lie</em>.',
+        f5: '<strong>Tres perfiles psicológicos latentes (<em>K-Means</em>, k = 3):</strong> la segmentación no supervisada identifica un <strong>26,0 % en alta vulnerabilidad</strong> (<em>n</em> = 72; baja Perseverancia y alta reactividad), <strong>43,0 % moderado</strong> (<em>n</em> = 119) y <strong>31,0 % resiliente</strong> (<em>n</em> = 86), útil para alertas tempranas en tutorías virtuales.',
+        hTab: 'Tablas estadísticas reproducibles (2026)', sumTab: 'Tablas 1 y 2 — Fiabilidad psicométrica (α / ω) y regresión por facetas BFQ (R² = 44,7 %)',
+        tHint: '← Desliza las tablas horizontalmente →',
+        cap1: 'Tabla 1. Normas descriptivas y fiabilidad (α de Cronbach y ω de McDonald) del BFQ en educación en línea (N = 277) — Imbaquingo Castro (2026)',
+        thSc: 'Escala / Dimensión BFQ', thIt: 'Ítems', thMn: 'Media (1–5)',
+        cap2: 'Tabla 2. Regresión múltiple a nivel de facetas BFQ sobre Reactividad Ansiosa (R² = 44,7 %, R² adj. = 42,4 %, N = 277) — Imbaquingo Castro (2026)',
+        thPr: 'Predictor / Faceta BFQ',
+        sumFig: 'Figuras científicas interactivas (4 gráficos con zoom y descarga PNG · CC BY 4.0)',
+        figHint: 'Haz clic en cualquier figura para acercar, alejar o descargar en alta resolución con metadatos IPTC/XMP embebidos (CC BY 4.0).',
+        fg1: '<strong>Figura 1:</strong> Matriz de correlaciones psicométricas del BFQ, escala <em>Lie</em> y reactividad ansiosa disposicional (<em>Ce</em> inv., <em>N</em> = 277).',
+        fg2: '<strong>Figura 2:</strong> Diferencia por sexo (<em>d</em> = 0,504) y gradiente etario mediado en un 59,9 % por Tesón y Energía.',
+        fg3: '<strong>Figura 3:</strong> Segmentación no supervisada <em>K-Means</em> (k = 3) sobre los perfiles del Big Five.',
+        fg4: '<strong>Figura 4:</strong> Atenuación del autoinforme ansioso por deseabilidad social (<em>BFQ-Lie</em>; <em>r</em> = −0,411, β = −0,296).',
+        dlPng: 'Descargar PNG (CC BY 4.0) ↓',
+        sumLim: 'Limitaciones metodológicas y alcance (qué NO afirma este preprint)',
+        lim1: '<strong>Varianza de método común:</strong> la variable <em>Reactividad Ansiosa Disposicional</em> deriva de la subescala invertida <em>Ce</em> del propio BFQ (12 ítems); no equivale a un diagnóstico clínico ni a la Escala de Hamilton (reportada en la Tesis UTN 2022). Futuras réplicas deben cruzar Perseverancia vs. Escrupulosidad contra GAD-7 o BAI.',
+        lim2: '<strong>Diseño transversal:</strong> la mediación paralela <em>Bootstrap</em> demuestra consistencia estadística con la ruta <code>Edad → [Tesón, Energía] → Reactividad Ansiosa</code>, pero requiere diseños longitudinales para causalidad temporal estricta.',
+        lim3: '<strong>Privacidad cualitativa:</strong> el archivo CSV público incluye exclusivamente las 155 variables estructuradas (0 PII); los temas cualitativos de las 7 preguntas abiertas permanecen sintetizados en el manuscrito para impedir reidentificación.',
+        hCite: 'Cómo citar este preprint y dataset (Concept DOI)', cpApa: 'Copiar APA 7', cpBib: 'Copiar BibTeX', cpRis: 'Copiar RIS'
+      },
+      en: {
+        bcCur: 'Zenodo Preprint (2026)', relLbl: 'Related work', relTesis: 'UTN Thesis (2022 · Hamilton)',
+        kicker: 'Open Science Preprint (v2 · 2026) · Zenodo Concept DOI · CC BY 4.0',
+        h1: 'Big Five Traits and Facets, Social Desirability, and Anxious Reactivity in Native Online Higher Education Students: A Mixed-Methods Reanalysis (N = 277)',
+        lead: 'Reproducible Python psychometric reanalysis of the full 132-item <em>Big Five Questionnaire</em> (BFQ) and <em>Lie</em> social desirability matrix in native online undergraduates (<em>N</em> = 277; zero missing values). Published open access with auditable code and an anonymized FAIR dataset under <strong>CC BY 4.0</strong>.',
+        bZen: 'Zenodo Preprint (Concept DOI) ↗', bCsv: 'CSV Dataset (155 cols · FAIR) →', bCode: 'Python Code (GitHub) ↗', bCite: 'Cite ↓',
+        bridgeTxt: '<strong>Construct separation &amp; 2022 baseline:</strong> this study models <strong>Dispositional Anxious Reactivity</strong> (inverted BFQ <em>Ce</em>, α = 0.867) on the UTN census cohort. For clinical prevalence on the <strong>Hamilton Anxiety Scale (53.4%; Conscientiousness r = −0.508)</strong>, see the separate frozen 2022 thesis portal.',
+        bridgeBtn: 'View 2022 UTN Thesis (Hamilton) →',
+        abTitle: 'Structured Abstract & Key Findings',
+        ab1t: 'Objective', ab1d: 'Disaggregate at the facet level why Conscientiousness outperforms Emotional Stability in online higher education, quantify social desirability distortion (<em>BFQ-Lie</em>), and test whether trait maturity mediates the protective age gradient.',
+        ab2t: 'Data & Method', ab2d: 'Reproducible Python reanalysis of the anonymized census matrix (<strong>277 students × 155 variables</strong>; 132 BFQ items + <em>Lie</em>; 0 missing values; KMO = 0.797): α/ω reliability, hierarchical &amp; facet OLS regression, parallel <em>Bootstrap</em> mediation (5,000 resamples), and <em>K-Means</em> clustering (k = 3).',
+        ab3t: 'Key Findings', ab3d: 'Facet regression explained <strong>44.7% of variance</strong> (adj. <em>R²</em> = 42.4%): <strong>Perseverance</strong> (β = −0.416, <em>p</em> &lt; 0.0001) and <strong>Dynamism</strong> (β = −0.158) buffer anxious reactivity, whereas <strong>Scrupulousness/Orderliness is null</strong> (<em>p</em> = 0.1603). Conscientiousness and Energy fully mediate <strong>59.9%</strong> of the age effect, and <em>Lie</em> bias attenuates anxiety self-reports (β = −0.296).',
+        ab4t: 'Reusability', ab4d: 'Identifies a <strong>26.0% high-vulnerability profile</strong> (<em>n</em> = 72) and releases the complete anonymized matrix and Python code on GitHub/Zenodo under <strong>CC BY 4.0</strong> and <strong>MLCommons Croissant 1.0</strong>.',
+        tocTitle: 'On this page', tocMob: 'Table of contents',
+        tocRes: 'Abstract & findings', tocSpec: 'Technical record', tocFind: 'Key findings (01–05)', tocTab: 'Tables (α/ω & Facets)', tocFig: 'Figures (4 charts)', tocLim: 'Limitations', tocCite: 'How to cite (DOI)',
+        hSpec: 'Technical Record (2026 Preprint)', dtAut: 'Author', dtId: 'Persistent Identifier', dtVar: 'Criterion Variable',
+        ddVar: '<strong>Dispositional Anxious Reactivity</strong> (inverted BFQ Emotion Control subscale <em>Ce</em>, 12 items; α = 0.867, ω = 0.893). <em>Distinct from the 2022 Hamilton clinical scale.</em>',
+        dtBase: 'Empirical Matrix', ddBase: 'Anonymized UTN census dataset: <strong>277 students × 155 structured columns</strong> (132 BFQ items + <em>Lie</em>; 0 missing; 0 PII) plus qualitative synthesis of 7 open-ended prompts in the manuscript.',
+        dtStat: 'Statistical Diagnostics', dtAi: 'Machine-Readable (AI)',
+        hFind: 'Key Empirical Findings (01–05)',
+        f1: '<strong>Perseverance protects; Orderliness does not:</strong> across all 8 BFQ facets (<em>R²</em> = 44.7%, adj. <em>R²</em> = 42.4%), only <strong>Perseverance</strong> (β = −0.416, <em>t</em> = −5.69, <em>p</em> &lt; 0.0001) and <strong>Dynamism</strong> (β = −0.158, <em>t</em> = −2.44, <em>p</em> = 0.0154) buffer anxious reactivity, while <strong>Scrupulousness/Orderliness</strong> has no independent effect (β = +0.081, <em>p</em> = 0.1603).',
+        f2: '<strong>Social desirability bias (<em>BFQ-Lie</em>):</strong> positive self-presentation systematically attenuates emotional self-reports (<em>r</em> = −0.411; β = −0.296, <em>t</em> = −5.97, <em>p</em> &lt; 0.0001), raising explained variance from 31.7% to <strong>39.7%</strong>. Sensitivity checks excluding <em>Lie</em> ≥ 3.5 (<em>n</em> = 263) preserve Conscientiousness\'s protective association (<em>r</em> = −0.412).',
+        f3: '<strong>Full Bootstrap mediation of age (5,000 resamples):</strong> <strong>59.9%</strong> of the protective age gradient is fully mediated by Conscientiousness (<em>ab</em> = −0.0398) and Energy (<em>ab</em> = −0.0307), eliminating the direct chronological age effect (<em>c\'</em> = −0.0472, 95% CI [−0.1088, +0.0154]).',
+        f4: '<strong>Persistent gender gap under multivariate controls:</strong> women report higher dispositional anxious reactivity with a medium effect size (<em>d</em> = 0.504; β = +0.198, <em>t</em> = +4.28, <em>p</em> &lt; 0.0001) even after controlling for Big Five facets and <em>Lie</em> bias.',
+        f5: '<strong>Three latent psychological profiles (<em>K-Means</em>, k = 3):</strong> unsupervised clustering reveals <strong>26.0% high vulnerability</strong> (<em>n</em> = 72; low Perseverance, high reactivity), <strong>43.0% moderate</strong> (<em>n</em> = 119), and <strong>31.0% resilient</strong> (<em>n</em> = 86).',
+        hTab: 'Reproducible Statistical Tables (2026)', sumTab: 'Tables 1–2 — Psychometric reliability (α / ω) & BFQ facet regression (R² = 44.7%)',
+        tHint: '← Swipe tables horizontally →',
+        cap1: 'Table 1. Descriptive norms and reliability (Cronbach α & McDonald ω) of the BFQ in online higher education (N = 277) — Imbaquingo Castro (2026)',
+        thSc: 'BFQ Scale / Dimension', thIt: 'Items', thMn: 'Mean (1–5)',
+        cap2: 'Table 2. Facet-level multiple regression on Dispositional Anxious Reactivity (R² = 44.7%, adj. R² = 42.4%, N = 277) — Imbaquingo Castro (2026)',
+        thPr: 'Predictor / BFQ Facet',
+        sumFig: 'Interactive Scientific Figures (4 zoomable & downloadable PNG charts · CC BY 4.0)',
+        figHint: 'Click any chart to zoom in/out or download high-resolution PNG files with embedded IPTC/XMP metadata (CC BY 4.0).',
+        fg1: '<strong>Figure 1:</strong> Psychometric correlation matrix of BFQ traits, <em>Lie</em> scale, and dispositional anxious reactivity (<em>Ce</em> inv., <em>N</em> = 277).',
+        fg2: '<strong>Figure 2:</strong> Gender gap (<em>d</em> = 0.504) and age gradient mediated 59.9% by Conscientiousness and Energy.',
+        fg3: '<strong>Figure 3:</strong> Unsupervised <em>K-Means</em> (k = 3) Big Five latent profiles.',
+        fg4: '<strong>Figure 4:</strong> Attenuation of anxiety self-reports by social desirability bias (<em>BFQ-Lie</em>; <em>r</em> = −0.411, β = −0.296).',
+        dlPng: 'Download PNG (CC BY 4.0) ↓',
+        sumLim: 'Methodological Limitations & Scope (What this preprint does NOT claim)',
+        lim1: '<strong>Common-method variance:</strong> <em>Dispositional Anxious Reactivity</em> derives from the inverted BFQ <em>Ce</em> subscale (12 items); it is neither a clinical diagnosis nor equivalent to the Hamilton scale (2022 Thesis). Future replications should test Perseverance vs. Orderliness against GAD-7 or BAI.',
+        lim2: '<strong>Cross-sectional design:</strong> parallel <em>Bootstrap</em> mediation shows statistical consistency with <code>Age → [Conscientiousness, Energy] → Anxious Reactivity</code>, requiring longitudinal designs for strict temporal causality.',
+        lim3: '<strong>Qualitative privacy:</strong> the public CSV contains only the 155 structured variables (0 PII); qualitative themes from the 7 open-ended prompts remain summarized in the manuscript to prevent re-identification.',
+        hCite: 'How to Cite This Preprint & Dataset (Concept DOI)', cpApa: 'Copy APA 7', cpBib: 'Copy BibTeX', cpRis: 'Copy RIS'
+      },
+      pt: {
+        bcCur: 'Preprint Zenodo (2026)', relLbl: 'Obra relacionada', relTesis: 'Tese UTN (2022 · Hamilton)',
+        kicker: 'Preprint Ciência Aberta (v2 · 2026) · Concept DOI Zenodo · CC BY 4.0',
+        h1: 'Traços e facetas do Big Five, desejabilidade social e reatividade ansiosa em estudantes nativos do ensino superior on-line: uma reanálise empírica mista (N = 277)',
+        lead: 'Reanálise psicométrica e computacional reprodutível em Python da matriz completa de 132 itens do <em>Big Five Questionnaire</em> (BFQ) e escala de desejabilidade social <em>Lie</em> em universitários EAD nativos (<em>N</em> = 277; zero ausentes). Publicado em acesso aberto sob licença <strong>CC BY 4.0</strong>.',
+        bZen: 'Preprint Zenodo (Concept DOI) ↗', bCsv: 'Dataset CSV (155 cols · FAIR) →', bCode: 'Código Python (GitHub) ↗', bCite: 'Citar ↓',
+        bridgeTxt: '<strong>Separação de construtos e linha de base (2022):</strong> este estudo modela a <strong>Reatividade Ansiosa Disposicional</strong> (<em>Ce</em> inv. do BFQ, α = 0,867). Para prevalências clínicas da <strong>Escala de Hamilton (53,4%; Conscienciosidade r = −0,508)</strong>, consulte a ficha dedicada da tese de 2022.',
+        bridgeBtn: 'Ver Tese UTN 2022 (Hamilton) →',
+        abTitle: 'Resumo estruturado e o que foi encontrado',
+        ab1t: 'Objetivo', ab1d: 'Desagregar em nível de facetas por que Conscienciosidade supera Estabilidade Emocional no EAD, quantificar o viés de desejabilidade social (<em>BFQ-Lie</em>) e testar a mediação etária via maturidade de traços.',
+        ab2t: 'Dados e método', ab2d: 'Reanálise reprodutível em Python da matriz censitária anonimizada (<strong>277 estudantes × 155 variáveis</strong>; 132 itens BFQ + <em>Lie</em>; 0 ausentes; KMO = 0,797): fidedignidade α/ω, regressão por facetas, mediação <em>Bootstrap</em> (5.000) e <em>K-Means</em> (k = 3).',
+        ab3t: 'Principais achados', ab3d: 'A regressão por facetas explicou <strong>44,7% da variância</strong> (<em>R²</em> aj. = 42,4%): <strong>Perseverança</strong> (β = −0,416, <em>p</em> &lt; 0,0001) e <strong>Dinamismo</strong> (β = −0,158) protegem, enquanto <strong>Escrupulosidade/Ordem é nula</strong> (<em>p</em> = 0,1603). Conscienciosidade e Energia mediam <strong>59,9%</strong> do efeito da idade, e o viés <em>Lie</em> atenua o autorrelato ansioso (β = −0,296).',
+        ab4t: 'Reutilização', ab4d: 'Identifica <strong>26,0% em alta vulnerabilidade</strong> (<em>n</em> = 72) e disponibiliza a matriz completa e scripts no GitHub/Zenodo sob <strong>CC BY 4.0</strong> e <strong>MLCommons Croissant 1.0</strong>.',
+        tocTitle: 'Neste estudo', tocMob: 'Conteúdo deste estudo',
+        tocRes: 'Resumo e achados', tocSpec: 'Ficha técnica', tocFind: 'Achados (01–05)', tocTab: 'Tabelas α/ω e Facetas', tocFig: 'Figuras (4 gráficos)', tocLim: 'Limitações', tocCite: 'Como citar (DOI)',
+        hSpec: 'Ficha técnica do estudo (2026)', dtAut: 'Autor', dtId: 'Identificador oficial', dtVar: 'Variável critério',
+        ddVar: '<strong>Reatividade Ansiosa Disposicional</strong> (subescala invertida de Controle de Emoções <em>Ce</em> do BFQ, 12 itens; α = 0,867, ω = 0,893). <em>Distinta da Escala de Hamilton (2022).</em>',
+        dtBase: 'Base empírica', ddBase: 'Matriz censitária UTN anonimizada: <strong>277 estudantes × 155 colunas</strong> (132 itens BFQ + <em>Lie</em>; 0 ausentes; 0 PII) + síntese qualitativa no manuscrito.',
+        dtStat: 'Diagnóstico estatístico', dtAi: 'Acesso máquina (IA)',
+        hFind: 'Principais achados empíricos (01–05)',
+        f1: '<strong>Perseverança protege; Escrupulosidade/Ordem não:</strong> entre as 8 facetas do BFQ (<em>R²</em> = 44,7%, <em>R²</em> aj. = 42,4%), apenas <strong>Perseverança</strong> (β = −0,416, <em>p</em> &lt; 0,0001) e <strong>Dinamismo</strong> (β = −0,158, <em>p</em> = 0,0154) protegem, enquanto <strong>Escrupulosidade/Ordem</strong> é estatisticamente nula (β = +0,081, <em>p</em> = 0,1603).',
+        f2: '<strong>Viés de desejabilidade social (<em>BFQ-Lie</em>):</strong> atenua sistematicamente o autorrelato ansioso (<em>r</em> = −0,411; β = −0,296, <em>p</em> &lt; 0,0001), elevando a variância explicada de 31,7% para <strong>39,7%</strong>. Excluir <em>Lie</em> ≥ 3,5 (<em>n</em> = 263) preserva o efeito de Conscienciosidade (<em>r</em> = −0,412).',
+        f3: '<strong>Mediação total da idade (<em>Bootstrap</em> 5.000):</strong> <strong>59,9%</strong> do efeito protetor etário é totalmente mediado por Conscienciosidade (<em>ab</em> = −0,0398) e Energia (<em>ab</em> = −0,0307), anulando o efeito direto da idade cronológica (<em>c\'</em> = −0,0472).',
+        f4: '<strong>Desigualdade de gênero persistente:</strong> mulheres apresentam maior reatividade ansiosa disposicional (<em>d</em> = 0,504; β = +0,198, <em>p</em> &lt; 0,0001) mesmo controlando facetas Big Five e viés <em>Lie</em>.',
+        f5: '<strong>Três perfis psicológicos latentes (<em>K-Means</em>, k = 3):</strong> <strong>26,0% em alta vulnerabilidade</strong> (<em>n</em> = 72), <strong>43,0% moderado</strong> (<em>n</em> = 119) e <strong>31,0% resiliente</strong> (<em>n</em> = 86).',
+        hTab: 'Tabelas estatísticas reprodutíveis (2026)', sumTab: 'Tabelas 1 e 2 — Fidedignidade psicométrica (α / ω) e regressão por facetas (R² = 44,7%)',
+        tHint: '← Deslize as tabelas horizontalmente →',
+        cap1: 'Tabela 1. Normas descritivas e fidedignidade (α de Cronbach e ω de McDonald) do BFQ no EAD (N = 277) — Imbaquingo Castro (2026)',
+        thSc: 'Escala / Dimensão BFQ', thIt: 'Itens', thMn: 'Média (1–5)',
+        cap2: 'Tabela 2. Regressão múltipla por facetas BFQ sobre Reatividade Ansiosa (R² = 44,7%, R² aj. = 42,4%, N = 277) — Imbaquingo Castro (2026)',
+        thPr: 'Preditor / Faceta BFQ',
+        sumFig: 'Figuras científicas interativas (4 gráficos com zoom e download PNG · CC BY 4.0)',
+        figHint: 'Clique em qualquer gráfico para ampliar, reduzir ou baixar em alta resolução com metadados IPTC/XMP (CC BY 4.0).',
+        fg1: '<strong>Figura 1:</strong> Matriz de correlações psicométricas do BFQ, escala <em>Lie</em> e reatividade ansiosa disposicional (<em>Ce</em> inv., <em>N</em> = 277).',
+        fg2: '<strong>Figura 2:</strong> Diferença por sexo (<em>d</em> = 0,504) e gradiente etário mediado em 59,9% por Conscienciosidade e Energia.',
+        fg3: '<strong>Figura 3:</strong> Segmentação não supervisionada <em>K-Means</em> (k = 3) sobre os perfis Big Five.',
+        fg4: '<strong>Figura 4:</strong> Atenuação do autorrelato ansioso por desejabilidade social (<em>BFQ-Lie</em>; <em>r</em> = −0,411, β = −0,296).',
+        dlPng: 'Baixar PNG (CC BY 4.0) ↓',
+        sumLim: 'Limitações metodológicas e escopo (o que este preprint NÃO afirma)',
+        lim1: '<strong>Variância de método comum:</strong> <em>Reatividade Ansiosa Disposicional</em> deriva da subescala invertida <em>Ce</em> do BFQ; não equivale a diagnóstico clínico nem à Escala de Hamilton (Tese 2022).',
+        lim2: '<strong>Desenho transversal:</strong> a mediação <em>Bootstrap</em> indica consistência estatística, mas requer acompanhamento longitudinal para causalidade temporal estrita.',
+        lim3: '<strong>Privacidade qualitativa:</strong> o CSV público contém apenas as 155 variáveis estruturadas (0 PII); temas das respostas abertas permanecem sintetizados no manuscrito.',
+        hCite: 'Como citar este preprint e dataset (Concept DOI)', cpApa: 'Copiar APA 7', cpBib: 'Copiar BibTeX', cpRis: 'Copiar RIS'
+      }
+    };
+  </script>
+  <script src="/assets/js/site.js?v=20261206h"></script>
 </body>
 </html>

@@ -28,7 +28,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206g" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206h" />
 
   <script type="application/ld+json">
   {
@@ -42,6 +42,7 @@
   </script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
@@ -50,7 +51,7 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
@@ -63,9 +64,9 @@
           <button type="button" data-set-lang="en">EN</button>
           <button type="button" data-set-lang="pt">PT</button>
         </div>
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-          <span class="theme-lbl">Oscuro</span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar a tema oscuro" title="Cambiar a tema oscuro">
+          <svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
         <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
@@ -81,7 +82,7 @@
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/" data-i18n="navBio">Biografía</a>
+      <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
       <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio y CV</a>
@@ -94,12 +95,12 @@
     </div>
   </aside>
 
-  <main>
+  <main id="main-content">
     <!-- BAND 1: CABECERA PORTAFOLIO & CV -->
     <section class="band">
       <div class="container-narrow">
         <nav class="breadcrumb no-print" aria-label="Ruta">
-          <a href="/" data-i18n="navBio">Biografía</a>
+          <a href="/" data-i18n="navBio">Inicio</a>
           <span>/</span>
           <span data-i18n="navPort">Portafolio y CV</span>
         </nav>
@@ -306,7 +307,7 @@
     <div class="container-narrow footer-inner">
       <span>© 2022–2026 Alexander Imbaquingo · Ecuador</span>
       <div class="footer-links">
-        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
@@ -455,6 +456,6 @@
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206g"></script>
+  <script src="/assets/js/site.js?v=20261206h"></script>
 </body>
 </html>
