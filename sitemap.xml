@@ -12,6 +12,16 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://alexandericastro.github.io/publicaciones/publications.bib</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://alexandericastro.github.io/assets/data/publicaciones.json</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.95</priority>
@@ -20,6 +30,11 @@
     <loc>https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/resumen.md</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/ro-crate-metadata.json</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://alexandericastro.github.io/datos/</loc>
@@ -40,6 +55,11 @@
     <loc>https://alexandericastro.github.io/privacidad/</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.40</priority>
+  </url>
+  <url>
+    <loc>https://alexandericastro.github.io/llms.txt</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/</loc>
@@ -72,5 +92,10 @@
     <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.75</priority>
   </url>
 </urlset>

@@ -21,4 +21,4 @@ This 2026 study models **Dispositional Anxious Reactivity** (inverted BFQ Emotio
 6. **Psychometric reliability & diagnostics:** KMO = 0.797; α = 0.700–0.913, ω = 0.773–0.925; Shapiro-Wilk residuals W = 0.9960 (p = 0.7005); VIF = 1.02–1.93.
 
 ## APA 7 Citation
-Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Preprint y conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24615508
+Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277). Zenodo. https://doi.org/10.5281/zenodo.24615508

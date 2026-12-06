@@ -13,3 +13,5 @@ Personal academic and professional site of **Jaime Alexander Imbaquingo Castro**
 - **Open Data & Code (`/datos/`):** FAIR catalog for anonymized datasets (`0 PII`) and reproducible Python scripts (`utn-bfq-anxiety-study`, `N = 277`, CC BY 4.0).
 - **UX Portfolio (`/portafolio/`):** Applied UX Research and Civic Tech case studies (Oppia Foundation, TerritoryOps PWA / Children International / MIES, Qhatu POS).
 - **UTN Thesis Data Portal (`/tesis-utn-personalidad-ansiedad/`):** Multilingual (ES / PT-BR / EN) verified tables, Booktabs formatting, Markdown mirror (`resumen.md`), and RO-Crate 1.2 metadata.
+- `/privacidad/` — Zero-cookie privacy notice (LOPDP Ecuador & EU GDPR/ePrivacy Art. 5.3)
+- `/llms.txt` — Structured agent-first profile & publication summary

@@ -4,21 +4,37 @@
     {
       "@type": "CreativeWork",
       "@id": "ro-crate-metadata.json",
-      "conformsTo": { "@id": "https://w3id.org/ro/crate/1.2" },
-      "about": { "@id": "./" }
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.2"
+      },
+      "about": {
+        "@id": "./"
+      }
     },
     {
       "@type": "Dataset",
       "@id": "./",
-      "name": "Rasgos de personalidad (Big Five / BFQ) y síntomas ansiosos en estudiantes de Psicología en Línea (UTN Ecuador, N = 277): Tesis 2022 y Reanálisis Open Science 2026",
+      "name": "Big Five (BFQ) y Escala Clínica de Ansiedad de Hamilton en estudiantes de Psicología en Línea (Tesis UTN Ecuador, 2022, N = 277)",
       "description": "Paquete FAIR de documentación académica, tablas empíricas verificadas, figuras con atribución y acceso al dataset abierto anonimizado (N = 277, cobertura censal 97,2 %) derivado de la tesis de licenciatura en Psicología de la Universidad Técnica del Norte (Imbaquingo Castro, 2022; BFQ + Escala de Ansiedad de Hamilton) y su reanálisis psicométrico reproducible (Imbaquingo Castro, 2026; facetas BFQ, escala Lie de deseabilidad social, mediación Bootstrap 5.000 y K-Means).",
       "datePublished": "2022-07-27",
       "dateModified": "2026-12-06",
-      "inLanguage": ["es", "pt-BR", "en"],
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" },
-      "author": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-      "creator": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-      "publisher": { "@id": "https://ror.org/03f0t8b71" },
+      "inLanguage": [
+        "es",
+        "pt-BR",
+        "en"
+      ],
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "author": {
+        "@id": "https://orcid.org/0009-0001-3526-946X"
+      },
+      "creator": {
+        "@id": "https://orcid.org/0009-0001-3526-946X"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03f0t8b71"
+      },
       "keywords": [
         "Big Five Questionnaire",
         "BFQ",
@@ -36,25 +52,33 @@
         "FAIR Dataset"
       ],
       "hasPart": [
-        { "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800" },
-        { "@id": "https://doi.org/10.5281/zenodo.24615508" },
-        { "@id": "https://github.com/alexandericastro/utn-bfq-anxiety-study" },
-        { "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md" },
-        { "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png" },
-        { "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" },
-        { "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-reactividad-ansiosa-sexo-edad.png" },
-        { "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-perfiles-latentes-kmeans-bigfive.png" },
-        { "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-sesgo-deseabilidad-social-lie.png" }
-      ]
+        {
+          "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800"
+        },
+        {
+          "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md"
+        },
+        {
+          "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/"
+      }
     },
     {
       "@type": "Person",
       "@id": "https://orcid.org/0009-0001-3526-946X",
       "name": "Jaime Alexander Imbaquingo Castro",
-      "alternateName": ["Alexander Imbaquingo", "J. A. Imbaquingo Castro"],
+      "alternateName": [
+        "Alexander Imbaquingo",
+        "J. A. Imbaquingo Castro"
+      ],
       "email": "mailto:alex.imba95@gmail.com",
       "url": "https://alexandericastro.github.io/",
-      "affiliation": { "@id": "https://ror.org/03f0t8b71" },
+      "affiliation": {
+        "@id": "https://ror.org/03f0t8b71"
+      },
       "sameAs": [
         "https://scholar.google.com/citations?user=mNEt-mgAAAAJ",
         "https://github.com/alexandericastro",
@@ -79,8 +103,12 @@
       "@type": "Thesis",
       "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800",
       "name": "Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte",
-      "author": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-      "sourceOrganization": { "@id": "https://ror.org/03f0t8b71" },
+      "author": {
+        "@id": "https://orcid.org/0009-0001-3526-946X"
+      },
+      "sourceOrganization": {
+        "@id": "https://ror.org/03f0t8b71"
+      },
       "inSupportOf": "Licenciatura en Psicología",
       "datePublished": "2022-07-27",
       "inLanguage": "es",
@@ -91,23 +119,33 @@
       "@type": "ScholarlyArticle",
       "@id": "https://doi.org/10.5281/zenodo.24615508",
       "name": "Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)",
-      "author": { "@id": "https://orcid.org/0009-0001-3526-946X" },
+      "author": {
+        "@id": "https://orcid.org/0009-0001-3526-946X"
+      },
       "datePublished": "2026-11-27",
       "inLanguage": "es",
       "identifier": "https://doi.org/10.5281/zenodo.24615508",
       "url": "https://doi.org/10.5281/zenodo.24615508",
-      "isBasedOn": { "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800" },
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" },
+      "isBasedOn": {
+        "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800"
+      },
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
       "description": "Reanálisis psicométrico FAIR sobre los 132 ítems del BFQ, escala Lie y 7 preguntas abiertas (N = 277). Variable criterio: reactividad ansiosa disposicional (Ce invertido; alpha = 0,867, omega = 0,893). Regresión jerárquica R^2 = 39,7 %; facetas R^2 = 44,7 % (Perseverancia beta = -0,416, p < 0,0001; Dinamismo beta = -0,158; Escrupulosidad/Orden p = 0,160 ns); mediación total Bootstrap de la edad (59,9 % vía Tesón y Energía); sesgo Lie beta = -0,296."
     },
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
       "name": "utn-bfq-anxiety-study: Open Dataset (N = 277) and Python Replication Code",
-      "author": { "@id": "https://orcid.org/0009-0001-3526-946X" },
+      "author": {
+        "@id": "https://orcid.org/0009-0001-3526-946X"
+      },
       "codeRepository": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
       "programmingLanguage": "Python",
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" }
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     {
       "@type": "CreativeWork",
@@ -115,42 +153,18 @@
       "name": "Resumen estructurado en Markdown (Agent-First)",
       "encodingFormat": "text/markdown",
       "inLanguage": "es",
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" }
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     {
       "@type": "ImageObject",
       "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png",
       "name": "Prevalencia de Ansiedad de Hamilton por sexo y correlaciones BFQ x Hamilton (Tesis UTN 2022, N = 277)",
       "encodingFormat": "image/png",
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" }
-    },
-    {
-      "@type": "ImageObject",
-      "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png",
-      "name": "Matriz de correlaciones psicométricas del BFQ, escala Lie y reactividad ansiosa (N = 277)",
-      "encodingFormat": "image/png",
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" }
-    },
-    {
-      "@type": "ImageObject",
-      "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-reactividad-ansiosa-sexo-edad.png",
-      "name": "Vulnerabilidad ansiosa por sexo y gradiente etario con IC 95 % (N = 277)",
-      "encodingFormat": "image/png",
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" }
-    },
-    {
-      "@type": "ImageObject",
-      "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-perfiles-latentes-kmeans-bigfive.png",
-      "name": "Perfiles psicológicos empíricos K-Means del Big Five en estudiantes en línea (N = 277)",
-      "encodingFormat": "image/png",
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" }
-    },
-    {
-      "@type": "ImageObject",
-      "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-sesgo-deseabilidad-social-lie.png",
-      "name": "Efecto de la deseabilidad social (BFQ-Lie) sobre el autoinforme de reactividad ansiosa (N = 277)",
-      "encodingFormat": "image/png",
-      "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" }
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     {
       "@type": "CreativeWork",

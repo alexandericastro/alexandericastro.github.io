@@ -1,0 +1,13 @@
+/* AUTHOR */
+Name: Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo)
+Role: Psychologist (UTN), M.S. Clinical Psychology (UNEMI, 2026), Co-Lead UX Research & Behavioral Data Analyst
+Location: Ecuador (UTC-5)
+ORCID: https://orcid.org/0009-0001-3526-946X
+Site: https://alexandericastro.github.io/
+GitHub: https://github.com/alexandericastro
+
+/* SITE */
+Standards: HTML5, CSS3, Vanilla ES5/ES6, WCAG 2.2 AAA, Schema.org JSON-LD, MLCommons Croissant 1.0, RO-Crate 1.2, FAIR Open Data
+Privacy: Zero cookies, zero tracking scripts, LOPDP (Ecuador) & GDPR/ePrivacy Art. 5.3 compliant
+License: CC BY 4.0 (scientific texts, tables, figures & datasets)
+Updated: 2026-12-06

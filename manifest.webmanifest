@@ -1,0 +1,24 @@
+{
+  "name": "Alexander Imbaquingo — UX Research, Psicometría y Ciencia Abierta",
+  "short_name": "A. Imbaquingo",
+  "description": "Sitio oficial de Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo): publicaciones, datos abiertos FAIR (CC BY 4.0) y portafolio UX / MEAL.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "minimal-ui",
+  "background_color": "#FAF9F6",
+  "theme_color": "#1B4353",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

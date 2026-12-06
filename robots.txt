@@ -4,6 +4,12 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -32,4 +38,5 @@ Disallow: /
 User-agent: *
 Allow: /
 
+# LLMs: https://alexandericastro.github.io/llms.txt
 Sitemap: https://alexandericastro.github.io/sitemap.xml

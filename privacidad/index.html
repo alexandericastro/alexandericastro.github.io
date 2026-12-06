@@ -11,11 +11,26 @@
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="author" href="/humans.txt" />
   <link rel="canonical" href="https://alexandericastro.github.io/privacidad/" />
+  <link rel="alternate" type="text/plain" href="https://alexandericastro.github.io/llms.txt" title="LLM Profile Summary" />
 
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Alexander Imbaquingo" />
+  <meta property="og:locale" content="es_EC" />
+  <meta property="og:title" content="Privacidad, Cero Cookies y Aviso Legal — Alexander Imbaquingo" />
+  <meta property="og:description" content="Sitio estático sin cookies de rastreo ni analítica publicitaria; cumplimiento LOPDP Ecuador y GDPR/ePrivacy Art. 5.3, ética 0 PII y CC BY 4.0." />
+  <meta property="og:url" content="https://alexandericastro.github.io/privacidad/" />
+  <meta property="og:image" content="https://alexandericastro.github.io/alexander-imbaquingo.jpg" />
+  <meta property="og:image:alt" content="Alexander Imbaquingo — Aviso de privacidad y cero cookies" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
   <script>
     (function () {
       var s = null;
@@ -28,7 +43,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206h" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206i" />
 
   <script type="application/ld+json">
   {
@@ -41,15 +56,15 @@
   </script>
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
-        <img src="/alexander-imbaquingo.jpg" width="30" height="30" alt="" class="brand-photo" />
+        <img src="/alexander-imbaquingo.jpg" width="30" height="30" decoding="async" alt="" class="brand-photo" />
         <span class="notranslate" translate="no">Alexander Imbaquingo</span>
       </a>
 
-      <nav class="nav-desktop" aria-label="Navegación principal">
+      <nav class="nav-desktop" aria-label="Navegación principal" data-i18n-aria="ariaNavMain">
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
@@ -58,27 +73,27 @@
       </nav>
 
       <div class="header-controls">
-        <div class="lang-switch notranslate" translate="no" role="group" aria-label="Idioma">
-          <button type="button" class="active" data-set-lang="es">ES</button>
-          <button type="button" data-set-lang="en">EN</button>
-          <button type="button" data-set-lang="pt">PT</button>
+        <div class="lang-switch notranslate" translate="no" role="group" aria-label="Idioma" data-i18n-aria="ariaLangGroup">
+          <button type="button" class="active" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
         </div>
         <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar a tema oscuro" title="Cambiar a tema oscuro">
           <svg class="svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <svg class="svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
-        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación" data-i18n-aria="ariaMenuOpen">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
-  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menú móvil">
+  <aside class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Menú móvil" data-i18n-aria="ariaMobileDrawer">
     <div class="drawer-head">
       <span class="drawer-title" data-i18n="drawerTitle">Navegación</span>
-      <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú" data-i18n-aria="ariaMenuClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
     </div>
     <nav class="drawer-nav">
       <a href="/" data-i18n="navBio">Inicio</a>
@@ -97,10 +112,11 @@
   <main id="main-content">
     <section class="band">
       <div class="container-narrow">
-        <nav class="breadcrumb" aria-label="Ruta">
-          <a href="/" data-i18n="navBio">Inicio</a>
-          <span>/</span>
-          <span data-i18n="navPriv">Privacidad y aviso</span>
+        <nav class="breadcrumb" aria-label="Ruta" data-i18n-aria="ariaBreadcrumb">
+          <ol class="breadcrumb-list">
+            <li><a href="/" data-i18n="navBio">Inicio</a></li>
+            <li><span aria-current="page" data-i18n="navPriv">Privacidad y aviso</span></li>
+          </ol>
         </nav>
         <p class="kicker" style="color:var(--accent-data);" data-i18n="prKicker">Privacidad por Diseño · Cero Cookies de Rastreo · LOPDP &amp; GDPR</p>
         <h1 data-i18n="prTitle">Privacidad, transparencia técnica y aviso legal</h1>
@@ -112,21 +128,22 @@
 
     <section class="band band-alt band-last">
       <div class="container-narrow">
+        <div class="section-heading"><h2 id="cumplimiento" data-i18n="prH2">Declaración técnica y cumplimiento</h2></div>
         <dl class="meta-grid">
           <dt data-i18n="pr1t">1. Cero cookies de rastreo</dt>
-          <dd data-i18n="pr1d">No se instalan cookies de seguimiento, perfiles publicitarios, píxeles de redes sociales ni Google Analytics. El navegador únicamente guarda de forma local (<code>localStorage</code>) tus preferencias estrictamente funcionales de tema visual (<code>site-theme</code>) e idioma (<code>site-lang</code>), exentas de banners bajo el Art. 5.3 de la Directiva ePrivacy (UE) y la LOPDP de Ecuador.</dd>
+          <dd data-i18n="pr1d" data-i18n-html="1">No se instalan cookies de seguimiento, perfiles publicitarios, píxeles de redes sociales ni Google Analytics. El navegador únicamente guarda de forma local (<code>localStorage</code>) tus preferencias estrictamente funcionales de tema visual (<code>site-theme</code>) e idioma (<code>site-lang</code>), exentas de banners bajo el Art. 5.3 de la Directiva ePrivacy (UE) y la LOPDP de Ecuador.</dd>
 
           <dt data-i18n="pr2t">2. Infraestructura y terceros</dt>
-          <dd data-i18n="pr2d">El sitio se aloja en <strong>GitHub Pages</strong> (GitHub, Inc.), que puede procesar registros técnicos estándar de IP por seguridad y entrega de red según su propia política de privacidad. Además se cargan tipografías desde Google Fonts y, en la página de Publicaciones, una consulta de solo lectura a la API pública de DataCite para contar citas de DOI sin enviar datos personales.</dd>
+          <dd data-i18n="pr2d" data-i18n-html="1">El sitio se aloja en <strong>GitHub Pages</strong> (GitHub, Inc.), que puede procesar registros técnicos estándar de IP por seguridad y entrega de red según su propia política de privacidad. Además se cargan tipografías desde Google Fonts y, en la página de Publicaciones, una consulta de solo lectura a la API pública de DataCite para contar citas de DOI sin enviar datos personales.</dd>
 
           <dt data-i18n="pr3t">3. Ética de datos abiertos</dt>
-          <dd data-i18n="pr3d">Los conjuntos de datos publicados en <code>/datos/</code> pasan por anonimización irreversible (<code>0 PII</code>: sin nombres, correos ni marcas temporales) antes de su publicación académica.</dd>
+          <dd data-i18n="pr3d" data-i18n-html="1">Los conjuntos de datos publicados en <code>/datos/</code> pasan por anonimización irreversible (<code>0 PII</code>: sin nombres, correos ni marcas temporales) antes de su publicación académica.</dd>
 
           <dt data-i18n="pr4t">4. Propiedad intelectual</dt>
-          <dd data-i18n="pr4d">Salvo indicación contraria (como el retrato personal con derechos reservados), las fichas verificadas, tablas, gráficos científicos y datasets se distribuyen bajo licencia <strong>Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</strong>.</dd>
+          <dd data-i18n="pr4d" data-i18n-html="1">Salvo indicación contraria (como el retrato personal con derechos reservados), las fichas verificadas, tablas, gráficos científicos y datasets se distribuyen bajo licencia <strong>Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</strong>.</dd>
 
           <dt data-i18n="pr5t">5. Responsable y derechos</dt>
-          <dd data-i18n="pr5d">Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.</dd>
+          <dd data-i18n="pr5d" data-i18n-html="1">Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.</dd>
         </dl>
       </div>
     </section>
@@ -140,19 +157,22 @@
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/llms.txt">llms.txt</a>
       </div>
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   <script>
     window.PAGE_I18N = {
       es: {
+        pageTitle: 'Privacidad, Cero Cookies y Aviso Legal — Alexander Imbaquingo',
+        prH2: 'Declaración técnica y cumplimiento',
         prKicker: 'Privacidad por Diseño · Cero Cookies de Rastreo · LOPDP & GDPR',
         prTitle: 'Privacidad, transparencia técnica y aviso legal',
         prLead: 'Este sitio académico y profesional funciona como página estática sin rastreadores publicitarios, sin analítica invasiva y sin formularios que almacenen datos personales. Por esta razón no muestra ventanas emergentes de consentimiento de cookies.',
         pr1t: '1. Cero cookies de rastreo',
-        pr1d: 'No se instalan cookies de seguimiento, perfiles publicitarios, píxeles de redes sociales ni Google Analytics. El navegador únicamente guarda de forma local (localStorage) tus preferencias estrictamente funcionales de tema visual (site-theme) e idioma (site-lang), exentas de banners bajo el Art. 5.3 de la Directiva ePrivacy (UE) y la LOPDP de Ecuador.',
+        pr1d: 'No se instalan cookies de seguimiento, perfiles publicitarios, píxeles de redes sociales ni Google Analytics. El navegador únicamente guarda de forma local (<code>localStorage</code>) tus preferencias estrictamente funcionales de tema visual (<code>site-theme</code>) e idioma (<code>site-lang</code>), exentas de banners bajo el Art. 5.3 de la Directiva ePrivacy (UE) y la LOPDP de Ecuador.',
         pr2t: '2. Infraestructura y terceros',
         pr2d: 'El sitio se aloja en GitHub Pages (GitHub, Inc.), que puede procesar registros técnicos estándar de IP por seguridad y entrega de red según su propia política de privacidad. Además se cargan tipografías desde Google Fonts y, en la página de Publicaciones, una consulta de solo lectura a la API pública de DataCite para contar citas de DOI sin enviar datos personales.',
         pr3t: '3. Ética de datos abiertos',
@@ -160,14 +180,16 @@
         pr4t: '4. Propiedad intelectual',
         pr4d: 'Salvo indicación contraria (como el retrato personal con derechos reservados), las fichas verificadas, tablas, gráficos científicos y datasets se distribuyen bajo licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).',
         pr5t: '5. Responsable y derechos',
-        pr5d: 'Titular: Jaime Alexander Imbaquingo Castro (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a alex.imba95@gmail.com.'
+        pr5d: 'Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). Para ejercer derechos de acceso, rectificación o consultas sobre privacidad y licencias, escribe directamente a <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.'
       },
       en: {
+        pageTitle: 'Privacy, Zero Cookies & Legal Notice — Alexander Imbaquingo',
+        prH2: 'Technical Disclosure & Compliance',
         prKicker: 'Privacy by Design · Zero Tracking Cookies · LOPDP & GDPR',
         prTitle: 'Privacy, Technical Transparency & Legal Notice',
         prLead: 'This academic and professional website runs as a static site with zero ad trackers, zero behavioral analytics, and zero data-collecting forms. Therefore, no cookie consent popup is required.',
         pr1t: '1. Zero Tracking Cookies',
-        pr1d: 'No tracking cookies, ad profiles, social pixels, or Google Analytics are installed. Your browser only stores two strictly functional local preferences (site-theme and site-lang in localStorage), exempt from consent banners under EU ePrivacy Art. 5(3), GDPR, and Ecuador LOPDP.',
+        pr1d: 'No tracking cookies, ad profiles, social pixels, or Google Analytics are installed. Your browser only stores two strictly functional local preferences (<code>site-theme</code> and <code>site-lang</code> in <code>localStorage</code>), exempt from consent banners under EU ePrivacy Art. 5(3), GDPR, and Ecuador LOPDP.',
         pr2t: '2. Hosting & Third Parties',
         pr2d: 'Hosted on GitHub Pages (GitHub, Inc.), which may log standard network IP requests for security and delivery. Web fonts are served via Google Fonts, and the Publications page performs a read-only call to DataCite public REST API for DOI citation counts without transmitting personal data.',
         pr3t: '3. Open Data Ethics',
@@ -175,14 +197,16 @@
         pr4t: '4. Licensing',
         pr4d: 'Unless noted otherwise (such as the personal portrait photo, all rights reserved), research summaries, tables, figures, and datasets are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).',
         pr5t: '5. Controller & Contact',
-        pr5d: 'Owner: Jaime Alexander Imbaquingo Castro (Ecuador). For any privacy, data-rights, or licensing inquiries, contact alex.imba95@gmail.com.'
+        pr5d: 'Owner: <strong>Jaime Alexander Imbaquingo Castro</strong> (Ecuador). For any privacy, data-rights, or licensing inquiries, contact <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.'
       },
       pt: {
+        pageTitle: 'Privacidade, Zero Cookies e Aviso Legal — Alexander Imbaquingo',
+        prH2: 'Declaração técnica e conformidade',
         prKicker: 'Privacidade por Design · Zero Cookies de Rastreamento · LOPDP & GDPR',
         prTitle: 'Privacidade, transparência técnica e aviso legal',
         prLead: 'Este site acadêmico e profissional opera como página estática sem rastreadores publicitários, sem analytics invasivo e sem formulários que coletem dados pessoais. Por isso não exibe pop-ups de cookies.',
         pr1t: '1. Zero cookies de rastreamento',
-        pr1d: 'Nenhum cookie de rastreamento, anúncio ou Google Analytics é instalado. O navegador salva apenas preferências funcionais locais (site-theme e site-lang em localStorage), isentas de banner sob a Diretiva ePrivacy (UE), GDPR e LOPDP do Equador.',
+        pr1d: 'Nenhum cookie de rastreamento, anúncio ou Google Analytics é instalado. O navegador salva apenas preferências funcionais locais (<code>site-theme</code> e <code>site-lang</code> em <code>localStorage</code>), isentas de banner sob a Diretiva ePrivacy (UE), GDPR e LOPDP do Equador.',
         pr2t: '2. Infraestrutura e terceiros',
         pr2d: 'Hospedado no GitHub Pages (GitHub, Inc.), que pode processar logs técnicos padrão de IP por segurança de rede. Fontes são carregadas via Google Fonts e a página Publicações faz leitura anônima da API pública DataCite para contagem de citações.',
         pr3t: '3. Ética em dados abertos',
@@ -190,10 +214,10 @@
         pr4t: '4. Licença',
         pr4d: 'Salvo indicação em contrário (como o retrato pessoal com direitos reservados), fichas, tabelas, gráficos e datasets seguem licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0).',
         pr5t: '5. Contato e direitos',
-        pr5d: 'Titular: Jaime Alexander Imbaquingo Castro (Equador). Para solicitações sobre privacidade ou licenciamento, escreva para alex.imba95@gmail.com.'
+        pr5d: 'Titular: <strong>Jaime Alexander Imbaquingo Castro</strong> (Equador). Para solicitações sobre privacidade ou licenciamento, escreva para <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>.'
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206h"></script>
+  <script src="/assets/js/site.js?v=20261206i" defer></script>
 </body>
 </html>

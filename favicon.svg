@@ -1,5 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="#111110"/>
-  <path d="M18 47 L30.5 16 H35.5 L48 47 H41.4 L38.6 39.6 H27.4 L24.6 47 Z M29.5 34.2 H36.5 L33 24.4 Z" fill="#FFFFFF"/>
-  <circle cx="49" cy="17" r="5.5" fill="#2563EB"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect { fill: #161614; }
+    text { fill: #FAF9F6; }
+    circle { fill: #7EC3DE; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #1B1F25; stroke: #444A54; stroke-width: 2; }
+      text { fill: #ECECE8; }
+      circle { fill: #7EC3DE; }
+    }
+  </style>
+  <rect width="64" height="64" rx="14"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="600" font-size="29" letter-spacing="-1">AI</text>
+  <circle cx="51" cy="49" r="3.8"/>
 </svg>

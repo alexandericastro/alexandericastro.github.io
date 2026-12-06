@@ -137,7 +137,7 @@ Para garantizar rigor psicométrico y evitar mezclas de variables en citas, revi
 ### 2. Reanálisis Psicométrico Open Science y Dataset Abierto `N = 277` (2026) — Para citar facetas, mediación Bootstrap, escala Lie o el CSV abierto
 
 **APA 7.ª edición:**
-> Imbaquingo Castro, J. A. (2026). *Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)* [Preprint y dataset abierto]. Zenodo. https://doi.org/10.5281/zenodo.24615508
+> Imbaquingo Castro, J. A. (2026). *Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)*. Zenodo. https://doi.org/10.5281/zenodo.24615508
 
 **BibTeX:**
 ```bibtex
@@ -155,6 +155,6 @@ Para garantizar rigor psicométrico y evitar mezclas de variables en citas, revi
 
 ## Dataset Abierto y Reproducibilidad (FAIR / CC BY 4.0)
 
-- **Archivo CSV anonimizado (`N = 277`, 132 ítems BFQ + escala Lie + 7 preguntas abiertas):** https://github.com/alexandericastro/utn-bfq-anxiety-study/blob/main/data/utn_bfq_anxiety_anonymized_N277.csv
+- **Archivo CSV anonimizado (`N = 277`, 155 columnas estrictamente numéricas/categóricas: 132 ítems BFQ + escala Lie; 0 PII, las 7 preguntas abiertas se sintetizan en el preprint fuera del CSV):** https://github.com/alexandericastro/utn-bfq-anxiety-study/blob/main/data/utn_bfq_anxiety_anonymized_N277.csv
 - **Script de modelado psicométrico en Python ($\alpha$, $\omega$, KMO, OLS, Facetas, Bootstrap 5.000, K-Means):** https://github.com/alexandericastro/utn-bfq-anxiety-study/blob/main/scripts/advanced_criteria_utn.py
 - **Licencia:** Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/) — libre para reanálisis, metaanálisis, docencia en psicometría/estadística y minería de texto/datos con atribución al autor.

@@ -5,6 +5,7 @@
     "orcid": "https://orcid.org/0009-0001-3526-946X",
     "scholar": "https://scholar.google.com/citations?user=mNEt-mgAAAAJ"
   },
+  "updated": "2026-12-06",
   "publications": [
     {
       "id": "zenodo-2026-bfq-reanalysis",
@@ -13,12 +14,24 @@
       "status": "Preprint vivo · v2",
       "title": "Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)",
       "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24615508",
       "canonical_url": "https://doi.org/10.5281/zenodo.24615508",
       "portal_path": "/big-five-ansiedad-educacion-en-linea-2026/",
       "dataset_path": "/datos/#utn-bfq-277",
-      "topics": ["psicometria", "educacion-en-linea", "ciencia-abierta"],
+      "code_url": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
+      "apa7": "Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277). Zenodo. https://doi.org/10.5281/zenodo.24615508",
+      "topics": [
+        "psicometria",
+        "educacion-en-linea",
+        "ciencia-abierta"
+      ],
       "license": "CC BY 4.0",
-      "featured": true
+      "featured": true,
+      "abstract": {
+        "es": "Reanálisis reproducible en Python (N = 277) sobre la matriz BFQ-132 y la escala Lie modelando reactividad ansiosa disposicional (Ce inv.): Perseverancia (β = −0,416) protege frente a Escrupulosidad nula (p = 0,160), mediación Bootstrap de la edad (59,9 %) y sesgo de deseabilidad social (β = −0,296).",
+        "en": "Reproducible Python reanalysis (N = 277) of the 132-item BFQ + Lie matrix modeling dispositional anxious reactivity (inverted Ce): Perseverance (β = −0.416) protects while Scrupulousness is null (p = 0.160), Bootstrap age mediation (59.9%), and Lie bias (β = −0.296).",
+        "pt": "Reanálise reproduzível em Python (N = 277) da matriz BFQ-132 + escala Lie modelando reatividade ansiosa disposicional (Ce inv.): Perseverança (β = −0,416) protege frente a Escrupulosidade nula (p = 0,160), mediação Bootstrap da idade (59,9%) e viés Lie (β = −0,296)."
+      }
     },
     {
       "id": "utn-2022-personalidad-ansiedad",
@@ -27,12 +40,22 @@
       "status": "Tesis institucional · Texto congelado",
       "title": "Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte",
       "venue": "Universidad Técnica del Norte (UTN)",
+      "handle": "123456789/12800",
       "canonical_url": "https://repositorio.utn.edu.ec/handle/123456789/12800",
       "portal_path": "/tesis-utn-personalidad-ansiedad/",
       "dataset_path": "/datos/#utn-bfq-277",
-      "topics": ["psicometria", "educacion-en-linea"],
+      "apa7": "Imbaquingo Castro, J. A. (2022). Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte [Tesis de licenciatura, Universidad Técnica del Norte]. Repositorio Digital UTN. https://repositorio.utn.edu.ec/handle/123456789/12800",
+      "topics": [
+        "psicometria",
+        "educacion-en-linea"
+      ],
       "license": "CC BY 4.0",
-      "featured": true
+      "featured": true,
+      "abstract": {
+        "es": "Censo del 97,2 % (277/285) de estudiantes nativos de Psicología en Línea (UTN Ecuador) evaluados con BFQ y Escala de Ansiedad de Hamilton: 53,4 % prevalencia (19,1 % grave), brecha femenina 2:1 y Tesón (r = −0,508) casi triplicando a Estabilidad Emocional (r = −0,177).",
+        "en": "Near-census study (97.2%, 277/285) of native online psychology undergraduates (UTN Ecuador) using BFQ and Hamilton Anxiety Scale: 53.4% prevalence (19.1% severe), 2:1 female severe gap, and Conscientiousness (r = −0.508) nearly tripling Emotional Stability (r = −0.177).",
+        "pt": "Estudo censitário (97,2%, 277/285) de estudantes nativos de Psicologia on-line (UTN Equador) com BFQ e Escala de Hamilton: 53,4% de prevalência (19,1% grave), razão feminina 2:1 e Conscienciosidade (r = −0,508) quase triplicando Estabilidade Emocional (r = −0,177)."
+      }
     }
   ]
 }
