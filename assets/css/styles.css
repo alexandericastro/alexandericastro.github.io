@@ -843,7 +843,7 @@ table.booktabs td.num { text-align: right; font-variant-numeric: tabular-nums; }
 }
 .editorial-note strong { color: var(--text-primary); }
 
-/* Figures */
+/* Figures & Lightbox Trigger */
 .fig-stack { display: grid; gap: 1.5rem; margin-top: 0.75rem; }
 figure.academic-fig {
   margin: 0;
@@ -852,8 +852,149 @@ figure.academic-fig {
   border: 1px solid var(--border-hairline);
   border-radius: 8px;
 }
+.lightbox-trigger {
+  display: block;
+  position: relative;
+  cursor: zoom-in;
+  text-decoration: none;
+}
+.lightbox-trigger::after {
+  content: '⤢ Ampliar';
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  background: rgba(17, 19, 21, 0.82);
+  color: #FFFFFF;
+  padding: 3px 8px;
+  border-radius: 4px;
+  opacity: 0.88;
+  transition: opacity 0.15s ease;
+}
+.lightbox-trigger:hover::after { opacity: 1; }
 figure.academic-fig img { background: #FFFFFF; border: 1px solid var(--border-hairline); border-radius: 4px; }
 figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color: var(--text-muted); }
+.fig-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 0.45rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+}
+
+/* Sober Lightbox Modal */
+.lb-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(11, 13, 15, 0.92);
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease;
+}
+.lb-modal.open { opacity: 1; pointer-events: auto; }
+.lb-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: rgba(17, 19, 21, 0.95);
+  border-bottom: 1px solid #2A2E36;
+  color: #EAEAE6;
+}
+.lb-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+.lb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 34px;
+  padding: 0 0.65rem;
+  border-radius: 5px;
+  border: 1px solid #3A404B;
+  background: #1B1F25;
+  color: #EAEAE6;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+.lb-btn:hover { background: #2A303A; color: #FFFFFF; text-decoration: none; }
+.lb-stage {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  -webkit-overflow-scrolling: touch;
+}
+.lb-stage img {
+  max-width: 94%;
+  max-height: 78vh;
+  background: #FFFFFF;
+  border-radius: 4px;
+  transform-origin: center center;
+  transition: transform 0.15s ease;
+}
+.lb-caption {
+  padding: 0.65rem 1.25rem;
+  background: rgba(17, 19, 21, 0.95);
+  border-top: 1px solid #2A2E36;
+  color: #C7C7C1;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+/* Impact Metrics Strip (Harvard/MEAL causal rigor) */
+.impact-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+.impact-cell {
+  background: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+}
+.impact-val {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.2;
+}
+.impact-lbl {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  margin-top: 0.3rem;
+  line-height: 1.45;
+}
+.cite-pill {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--accent-data);
+  background: var(--accent-data-soft);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+@media (max-width: 767px) {
+  .impact-strip { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* Citation Tabs & Code Blocks */
 .cite-tabs {

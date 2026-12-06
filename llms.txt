@@ -38,8 +38,12 @@
 - M.S. in Clinical Psychology (Emergencies & Disasters) — Universidad Estatal de Milagro (UNEMI, graduated via comprehensive exam)
 - B.S. in Psychology — Universidad Técnica del Norte (UTN, 2022)
 
-## Applied UX Research & Civic Tech
-- **Oppia Foundation (2026–Present):** Co-Lead, UX Research (Remote · English).
-- **Children International & MIES Ecuador (2024–2026):** TerritoryOps PWA self-service routing and offline-first EXIF/PDF reporting across 17 sectors (600+ families; compliance 30% → 65%).
+## Applied UX Research, MEAL & Civic Tech
+- **Oppia Foundation (2026–Present):** Co-Lead, UX Research & Knowledge Management (Remote · English).
+- **Scale AI (Outlier) & Generous Brands / Health-Ade (2026):** Bilingual (ES/EN) LLM reasoning & psychological safety evaluation (RLHF) and AI-assisted Gen Z consumer insights.
+- **Children International (2025–2026):** Field Officer, MEAL & Information Management — Dynamics 365 & KoboToolbox for 610 families across 17 sectors; shipped TerritoryOps PWA & Microsoft Loop lifting compliance from 30% to 65% in 5 months.
+- **UNICEF Bolivia (UNV, 2025):** "Familia Segura" Protection Cluster confidential case matrices & SitReps (UN/IASC standards).
+- **MIES & GAD Municipal Sucumbíos (2024–2025):** Longitudinal monitoring of 40 high-vulnerability older adults + offline-first HTML/JS EXIF/PDF reporting pipeline.
+- **GAD El Playón / Sucumbíos & MINTEL (2023–2024):** M&E systems for 450+ direct beneficiaries (350 children/youth, 110 adults across 5 northern border communities) and provincial coordination of 19 rural Digital Hubs serving 130+ youth across 7 cantons.
 - **Qhatu POS:** 43-slide B2B offline-first heuristic audit and informal credit UX rules.
-- **UNICEF Bolivia (UNV) & MINTEL (2023–2025):** Humanitarian monitoring matrices and 19 rural Digital Points.
+- **Certifications:** MEAL DPro (PM4NGOs), UX Research (University of Michigan), Computational Social Science (UC Davis), Humanitarian IM & Power BI (UNICEF), Washington Group Questions (Kaya).

@@ -223,8 +223,114 @@
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') setDrawer(false);
+    if (e.key === 'Escape') {
+      setDrawer(false);
+      closeLightbox();
+    }
   });
+
+  /* Sober Image Lightbox (Zoom +/-/Reset + Download PNG, 100% Googlebot-safe) */
+  var lbScale = 1;
+  function ensureLightbox() {
+    var el = document.getElementById('site-lightbox');
+    if (el) return el;
+    el = document.createElement('div');
+    el.id = 'site-lightbox';
+    el.className = 'lb-modal';
+    el.setAttribute('role', 'dialog');
+    el.setAttribute('aria-modal', 'true');
+    el.setAttribute('aria-label', 'Visor de imagen científica');
+    el.innerHTML =
+      '<div class="lb-bar">' +
+        '<span class="mono" id="lb-zoom-lbl" style="font-size:0.78rem;">100%</span>' +
+        '<div class="lb-controls">' +
+          '<button type="button" class="lb-btn" id="lb-out" aria-label="Alejar">−</button>' +
+          '<button type="button" class="lb-btn" id="lb-reset">100%</button>' +
+          '<button type="button" class="lb-btn" id="lb-in" aria-label="Acercar">+</button>' +
+          '<a class="lb-btn" id="lb-dl" href="#" download>Descargar PNG ↓</a>' +
+          '<button type="button" class="lb-btn" id="lb-close" aria-label="Cerrar">× Cerrar</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="lb-stage" id="lb-stage"><img id="lb-img" src="" alt="" /></div>' +
+      '<div class="lb-caption" id="lb-cap"></div>';
+    document.body.appendChild(el);
+
+    function setZoom(z) {
+      lbScale = Math.max(0.5, Math.min(3, Math.round(z * 100) / 100));
+      var img = document.getElementById('lb-img');
+      if (img) img.style.transform = 'scale(' + lbScale + ')';
+      var lbl = document.getElementById('lb-zoom-lbl');
+      if (lbl) lbl.textContent = Math.round(lbScale * 100) + '%';
+    }
+    el.querySelector('#lb-in').addEventListener('click', function () { setZoom(lbScale + 0.35); });
+    el.querySelector('#lb-out').addEventListener('click', function () { setZoom(lbScale - 0.35); });
+    el.querySelector('#lb-reset').addEventListener('click', function () { setZoom(1); });
+    el.querySelector('#lb-close').addEventListener('click', closeLightbox);
+    el.querySelector('#lb-stage').addEventListener('click', function (ev) {
+      if (ev.target.id === 'lb-stage') closeLightbox();
+    });
+    el.querySelector('#lb-stage').addEventListener('wheel', function (ev) {
+      if (!el.classList.contains('open')) return;
+      ev.preventDefault();
+      setZoom(lbScale + (ev.deltaY < 0 ? 0.2 : -0.2));
+    }, { passive: false });
+    el._setZoom = setZoom;
+    return el;
+  }
+
+  function openLightbox(href, alt, caption) {
+    var lb = ensureLightbox();
+    var img = lb.querySelector('#lb-img');
+    var dl = lb.querySelector('#lb-dl');
+    var cap = lb.querySelector('#lb-cap');
+    img.src = href;
+    img.alt = alt || '';
+    dl.href = href;
+    dl.setAttribute('download', href.split('/').pop() || 'figura.png');
+    cap.textContent = caption || alt || '';
+    lb._setZoom(1);
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    var lb = document.getElementById('site-lightbox');
+    if (lb && lb.classList.contains('open')) {
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var trigger = e.target.closest('a.lightbox-trigger');
+    if (trigger) {
+      e.preventDefault();
+      var img = trigger.querySelector('img');
+      openLightbox(
+        trigger.getAttribute('href'),
+        img ? img.getAttribute('alt') : '',
+        trigger.getAttribute('data-caption') || ''
+      );
+    }
+  });
+
+  /* Silent DataCite Citation Counter (>= 3 threshold — zero negative social proof) */
+  function hydrateCitations() {
+    document.querySelectorAll('[data-datacite-doi]').forEach(function (slot) {
+      var doi = slot.getAttribute('data-datacite-doi');
+      if (!doi || !window.fetch) return;
+      fetch('https://api.datacite.org/dois/' + encodeURIComponent(doi))
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) {
+          var n = j && j.data && j.data.attributes ? Number(j.data.attributes.citationCount || 0) : 0;
+          if (n >= 3) {
+            slot.textContent = n + ' citas · DataCite';
+            slot.classList.remove('hidden');
+          }
+        })
+        .catch(function () {});
+    });
+  }
 
   if (window.matchMedia) {
     var mq = window.matchMedia('(min-width: 768px)');
@@ -250,6 +356,7 @@
     } else {
       applyLang(getLang(), false);
     }
+    hydrateCitations();
 
     var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc-desktop a[href^="#"]'));
     if (tocLinks.length && 'IntersectionObserver' in window) {
