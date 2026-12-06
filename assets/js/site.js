@@ -20,6 +20,27 @@
     return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
   }
 
+  function detectDeviceLang() {
+    try {
+      if (navigator.userAgent && /bot|crawl|spider|slurp|bingpreview|mediapartners/i.test(navigator.userAgent)) {
+        return 'es';
+      }
+    } catch (e) {}
+    var list = [];
+    try {
+      if (Array.isArray(navigator.languages) && navigator.languages.length) list = navigator.languages;
+      else if (navigator.language) list = [navigator.language];
+      else if (navigator.userLanguage) list = [navigator.userLanguage];
+    } catch (e) {}
+    for (var i = 0; i < list.length; i++) {
+      var code = String(list[i] || '').toLowerCase();
+      if (code.indexOf('es') === 0) return 'es';
+      if (code.indexOf('pt') === 0) return 'pt';
+      if (code.indexOf('en') === 0) return 'en';
+    }
+    return list.length ? 'en' : 'es';
+  }
+
   function getLang() {
     if (!document.documentElement.hasAttribute('data-fixed-lang')) {
       try {
@@ -33,7 +54,7 @@
       var saved = localStorage.getItem(LANG_KEY);
       if (saved === 'es' || saved === 'en' || saved === 'pt') return saved;
     } catch (e) {}
-    return 'es';
+    return detectDeviceLang();
   }
 
   var THEME_ICONS_SVG =
