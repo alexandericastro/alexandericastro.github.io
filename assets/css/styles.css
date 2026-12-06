@@ -1036,6 +1036,10 @@ html[data-theme="dark"] .btn-sober-primary:hover { color: #0D1114; }
   .table-hint { display: block; }
 }
 
+@media (max-width: 520px) {
+  .header-controls .lang-switch { display: none; }
+}
+
 @media (max-width: 380px) {
   .site-brand span { font-size: 0.9rem; }
   .header-inner { gap: 0.4rem; }
