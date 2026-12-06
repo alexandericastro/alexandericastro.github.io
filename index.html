@@ -60,7 +60,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206r" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206s" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -184,13 +184,6 @@
       <button type="button" class="drawer-lang-btn" data-set-lang="en">English (EN)</button>
       <button type="button" class="drawer-lang-btn" data-set-lang="pt">Português (PT-BR)</button>
     </div>
-    <span class="drawer-section-lbl" data-i18n="drawerQuick">Acceso directo</span>
-    <nav class="drawer-nav">
-      <a href="/big-five-ansiedad-educacion-en-linea-2026/" data-i18n="drawerQuickPre">Preprint Zenodo (2026)</a>
-      <a href="/tesis-utn-personalidad-ansiedad/" data-i18n="drawerQuickTes">Tesis UTN (2022)</a>
-      <a href="/contacto/" data-i18n="drawerQuickContact">Contacto directo</a>
-      <a href="https://orcid.org/0009-0001-3526-946X" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
-    </nav>
   </aside>
 
   <main id="main-content">
@@ -261,14 +254,14 @@
           <div class="impact-cell">
             <div class="impact-head">
               <span class="impact-val">97,2 %</span>
-              <span class="impact-delta mono" data-i18n="imp3d">277 / 285 · FAIR</span>
+              <span class="impact-delta mono" data-i18n="imp3d">277 / 285 · Datos abiertos</span>
             </div>
             <svg class="micro-viz" viewBox="0 0 220 22" width="220" height="22" aria-hidden="true" focusable="false">
               <rect x="0" y="7" width="220" height="8" rx="4" fill="var(--bg-subtle)" stroke="var(--border-hairline)" stroke-width="0.75" />
               <rect x="0" y="7" width="213.8" height="8" rx="4" fill="var(--accent)" />
               <line x1="219" y1="3" x2="219" y2="19" stroke="var(--border-strong)" stroke-width="1.2" />
             </svg>
-            <div class="impact-lbl" data-i18n="imp3">Logré cobertura casi censal en investigación publicada como estudio y datos abiertos.</div>
+            <div class="impact-lbl" data-i18n="imp3">Recogí respuestas del 97 % de una carrera online y publiqué el estudio en abierto.</div>
           </div>
         </div>
 
@@ -276,32 +269,41 @@
         <div class="route-section">
           <h2 class="route-section-lbl" data-i18n="routeLbl">Elige un área para ver cómo trabajo</h2>
           <div class="route-grid" aria-label="Áreas principales de trabajo">
-            <a href="/ux-research/" class="route-card">
+            <div class="route-card">
               <div>
                 <div class="route-kicker" data-i18n="r1k">Producto Digital · UX / IA</div>
-                <h3 data-i18n="r1t">UX Research en Tecnología</h3>
+                <h3><a href="/ux-research/" data-i18n="r1t">UX Research en Tecnología</a></h3>
                 <p data-i18n="r1d">Detecto fricciones reales en apps, software e IA y las convierto en mejoras accionables.</p>
               </div>
-              <span class="route-cta" data-i18n="r1c">Ver UX y casos →</span>
-            </a>
+              <div class="route-actions">
+                <a href="/ux-research/" class="route-cta" data-i18n="r1c">Cómo trabajo →</a>
+                <a href="/portafolio/#h-casos" class="route-sub-cta" data-i18n="r1sub">Ver casos</a>
+              </div>
+            </div>
 
-            <a href="/meal/" class="route-card route-meal">
+            <div class="route-card route-meal">
               <div>
                 <div class="route-kicker" data-i18n="r2k">ONG · ONU · Consultoría</div>
-                <h3 data-i18n="r2t">MEAL y Sistemas de Campo</h3>
+                <h3><a href="/meal/" data-i18n="r2t">MEAL y Sistemas de Campo</a></h3>
                 <p data-i18n="r2d">Ordeno indicadores, trazabilidad en terreno y utilidades offline-first para elevar el cumplimiento.</p>
               </div>
-              <span class="route-cta" data-i18n="r2c">Ver MEAL y alcance →</span>
-            </a>
+              <div class="route-actions">
+                <a href="/meal/" class="route-cta" data-i18n="r2c">Cómo trabajo →</a>
+                <a href="/portafolio/sistemas-campo-offline/" class="route-sub-cta" data-i18n="r2sub">Caso offline</a>
+              </div>
+            </div>
 
-            <a href="/investigacion/" class="route-card route-data">
+            <div class="route-card route-data">
               <div>
                 <div class="route-kicker" data-i18n="r3k">Ciencia Abierta · Psicometría</div>
-                <h3 data-i18n="r3t">Investigación y Datos Abiertos</h3>
+                <h3><a href="/investigacion/" data-i18n="r3t">Investigación y Datos Abiertos</a></h3>
                 <p data-i18n="r3d">Investigo personalidad, sesgos de medición y ansiedad con psicometría reproducible y datos FAIR.</p>
               </div>
-              <span class="route-cta" data-i18n="r3c">Ver investigación →</span>
-            </a>
+              <div class="route-actions">
+                <a href="/investigacion/" class="route-cta" data-i18n="r3c">Cómo investigo →</a>
+                <a href="/publicaciones/" class="route-sub-cta" data-i18n="r3sub">Publicaciones</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -414,21 +416,21 @@
     "heroCtaContact": "Correo →",
     "imp1": "Dupliqué el seguimiento semanal de 610 familias simplificando registros en campo.",
     "imp2": "Automaticé reportes mensuales con evidencia GPS procesados localmente en el navegador.",
-    "imp3d": "277 / 285 · FAIR",
-    "imp3": "Logré cobertura casi censal en investigación publicada como estudio y datos abiertos.",
+    "imp3d": "277 / 285 · Datos abiertos",
+    "imp3": "Recogí respuestas del 97 % de una carrera online y publiqué el estudio en abierto.",
     "routeLbl": "Elige un área para ver cómo trabajo",
     "r1k": "Producto Digital · UX / IA",
     "r1t": "UX Research en Tecnología",
     "r1d": "Detecto fricciones reales en apps, software e IA y las convierto en mejoras accionables.",
-    "r1c": "Ver UX y casos →",
+    "r1c": "Cómo trabajo →",
     "r2k": "ONG · ONU · Consultoría",
     "r2t": "MEAL y Sistemas de Campo",
     "r2d": "Ordeno indicadores, trazabilidad en terreno y utilidades offline-first para elevar el cumplimiento.",
-    "r2c": "Ver MEAL y alcance →",
+    "r2c": "Cómo trabajo →",
     "r3k": "Ciencia Abierta · Psicometría",
     "r3t": "Investigación y Datos Abiertos",
     "r3d": "Investigo personalidad, sesgos de medición y ansiedad con psicometría reproducible y datos FAIR.",
-    "r3c": "Ver investigación →",
+    "r3c": "Cómo investigo →",
     "hBio": "Sobre mi enfoque",
     "hEdu": "Formación académica y títulos",
     "e1t": "Especialización en Política, Análisis de Redes y Big Data",
@@ -447,7 +449,10 @@
     "heroMailHref": "mailto:alex.imba95@gmail.com?subject=Consulta%20profesional%20(UX%20%2F%20MEAL%20%2F%20Investigaci%C3%B3n)&body=Hola%20Alexander%2C%0A%0AOrganizaci%C3%B3n%20o%20proyecto%3A%20%0AMotivo%20breve%3A%20",
     "imp1d": "+35 pp · 5 meses",
     "ctaGoContact": "Ir a Contacto →",
-    "imp2v": "Días → horas"
+    "imp2v": "Días → horas",
+    "r1sub": "Ver casos",
+    "r2sub": "Caso offline",
+    "r3sub": "Publicaciones"
   },
   "en": {
     "pageTitle": "Alexander Imbaquingo — Tech UX Research, MEAL & Psychometrics",
@@ -459,21 +464,21 @@
     "heroCtaContact": "Email →",
     "imp1": "Doubled weekly follow-up across 610 families by simplifying field tracking.",
     "imp2": "Automated monthly GPS photo reports processed locally in the browser (0 cloud upload).",
-    "imp3d": "277 / 285 · FAIR",
-    "imp3": "Achieved near-census response coverage in published open-science research and data.",
+    "imp3d": "277 / 285 · Open Data",
+    "imp3": "Surveyed 97% of an entire online degree cohort and published the study openly.",
     "routeLbl": "Pick an area to see how I work",
     "r1k": "Digital Products · UX / AI",
     "r1t": "UX Research in Technology",
     "r1d": "I spot real friction in apps, software, and AI and turn it into prioritized product fixes.",
-    "r1c": "View UX & cases →",
+    "r1c": "How I work →",
     "r2k": "NGOs · UN · Consulting",
     "r2t": "MEAL & Field Systems",
     "r2d": "I structure field indicators, traceability, and offline-first utilities that lift compliance.",
-    "r2c": "View MEAL & scope →",
+    "r2c": "How I work →",
     "r3k": "Open Science · Psychometrics",
     "r3t": "Research & Open Data",
     "r3d": "I study personality, measurement bias, and anxiety using reproducible psychometrics & FAIR data.",
-    "r3c": "View research →",
+    "r3c": "How I research →",
     "hBio": "My Approach",
     "hEdu": "Education & Degrees",
     "e1t": "Specialization in Politics, Network Analysis & Big Data",
@@ -492,7 +497,10 @@
     "heroMailHref": "mailto:alex.imba95@gmail.com?subject=Professional%20Inquiry%20(UX%20%2F%20MEAL%20%2F%20Research)&body=Hi%20Alexander%2C%0A%0AOrganization%20or%20project%3A%20%0ABrief%20context%3A%20",
     "imp1d": "+35 pp · 5 mos",
     "ctaGoContact": "Go to Contact →",
-    "imp2v": "Days → hours"
+    "imp2v": "Days → hours",
+    "r1sub": "Case studies",
+    "r2sub": "Offline case",
+    "r3sub": "Publications"
   },
   "pt": {
     "pageTitle": "Alexander Imbaquingo — UX Research em Tecnologia, MEAL e Psicometria",
@@ -504,21 +512,21 @@
     "heroCtaContact": "E-mail →",
     "imp1": "Dobrei o acompanhamento semanal de 610 famílias simplificando registros em campo.",
     "imp2": "Automatizei relatórios mensais com evidência GPS processados localmente no navegador.",
-    "imp3d": "277 / 285 · FAIR",
-    "imp3": "Alcancei cobertura quase censitária em pesquisa publicada com estudo e dados abertos.",
+    "imp3d": "277 / 285 · Dados abertos",
+    "imp3": "Coletei respostas de 97% de uma graduação EAD e publiquei o estudo em aberto.",
     "routeLbl": "Escolha uma área para ver como trabalho",
     "r1k": "Produto Digital · UX / IA",
     "r1t": "UX Research em Tecnologia",
     "r1d": "Identifico fricções reais em apps, software e IA para gerar melhorias acionáveis.",
-    "r1c": "Ver UX e casos →",
+    "r1c": "Como trabalho →",
     "r2k": "ONGs · ONU · Consultoria",
     "r2t": "MEAL e Sistemas de Campo",
     "r2d": "Organizo indicadores, rastreabilidade em campo e utilidades offline-first que elevam conformidade.",
-    "r2c": "Ver MEAL e escopo →",
+    "r2c": "Como trabalho →",
     "r3k": "Ciência Aberta · Psicometria",
     "r3t": "Pesquisa e Dados Abertos",
     "r3d": "Pesquiso personalidade, vieses de medição e ansiedade com psicometria reprodutível e dados FAIR.",
-    "r3c": "Ver pesquisa →",
+    "r3c": "Como pesquiso →",
     "hBio": "Minha abordagem",
     "hEdu": "Formação acadêmica e títulos",
     "e1t": "Especialização em Política, Análise de Redes e Big Data",
@@ -537,10 +545,13 @@
     "heroMailHref": "mailto:alex.imba95@gmail.com?subject=Consulta%20Profissional%20(UX%20%2F%20MEAL%20%2F%20Pesquisa)&body=Ol%C3%A1%20Alexander%2C%0A%0AOrganiza%C3%A7%C3%A3o%20ou%20projeto%3A%20%0AContexto%20breve%3A%20",
     "imp1d": "+35 pp · 5 meses",
     "ctaGoContact": "Ir para Contato →",
-    "imp2v": "Dias → horas"
+    "imp2v": "Dias → horas",
+    "r1sub": "Ver casos",
+    "r2sub": "Caso offline",
+    "r3sub": "Publicações"
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206r" defer></script>
+  <script src="/assets/js/site.js?v=20261206s" defer></script>
 </body>
 </html>

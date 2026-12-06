@@ -1372,9 +1372,45 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   font-size: 0.76rem;
   font-weight: 500;
   color: var(--accent);
+  text-decoration: none;
 }
+.route-cta:hover { text-decoration: underline; }
 .route-card.route-meal .route-cta { color: var(--accent-meal); }
 .route-card.route-data .route-cta { color: var(--accent-data); }
+.route-card h3 a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.route-card h3 a:hover { text-decoration: underline; }
+.route-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  padding-top: 0.55rem;
+  margin-top: 0.2rem;
+  border-top: 1px solid color-mix(in srgb, var(--border-hairline) 75%, transparent);
+}
+.route-sub-cta {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 0.22rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-card);
+  transition: border-color 150ms ease, color 150ms ease;
+}
+.route-sub-cta:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+  text-decoration: none;
+}
+@media (pointer: coarse) {
+  .route-cta, .route-sub-cta { min-height: 36px; display: inline-flex; align-items: center; }
+}
 
 /* Calm, Box-Free Editorial Step List ("Sobre mi enfoque" — breaks card fatigue) */
 .editorial-steps {
