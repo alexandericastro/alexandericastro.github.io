@@ -5,16 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>404 — Página no encontrada | Alexander Imbaquingo</title>
   <meta name="robots" content="noindex, follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="author" content="Jaime Alexander Imbaquingo Castro" />
   <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="alternate" type="text/plain" href="https://alexandericastro.github.io/llms.txt" title="LLM Profile Summary" />
+  <link rel="alternate" type="text/plain" href="https://alexandericastro.github.io/llms-full.txt" title="Full LLM Knowledge Base" />
+  <link rel="alternate" type="application/atom+xml" href="https://alexandericastro.github.io/feed.xml" title="Atom Feed" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
   <script>
     (function () {
       var s = null;
@@ -27,20 +30,25 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206i" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206j" />
+  <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link" data-i18n="skipLink">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
-        <img src="/alexander-imbaquingo.jpg" width="30" height="30" decoding="async" alt="" class="brand-photo" />
+        <picture>
+          <source srcset="/assets/img/avatar-60.webp" type="image/webp" />
+          <img src="/assets/img/avatar-60.jpg" width="30" height="30" decoding="async" alt="" class="brand-photo" />
+        </picture>
         <span class="notranslate" translate="no">Alexander Imbaquingo</span>
       </a>
       <nav class="nav-desktop" aria-label="Navegación principal" data-i18n-aria="ariaNavMain">
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
+        <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
       </nav>
@@ -73,6 +81,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
+      <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
       <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -89,12 +98,13 @@
         <p class="kicker">Error 404</p>
         <h1 data-i18n="eTitle">Página no encontrada</h1>
         <p data-i18n="eLead">La dirección solicitada no existe o cambió de ruta tras la separación canónica de publicaciones y datos abiertos. Puedes continuar desde cualquiera de las secciones verificadas:</p>
+        <div id="smart-404-hint" class="editorial-note hidden" role="status"></div>
 
         <div class="route-grid" style="margin-top: 1.5rem;">
           <a href="/" class="route-card">
             <div>
               <span class="route-kicker" data-i18n="navBio">Inicio</span>
-              <h3 data-i18n="r1t">Biografía y síntesis</h3>
+              <h2 data-i18n="r1t">Biografía y síntesis</h2>
               <p data-i18n="r1d">Perfil, métricas verificadas e identidad académica (ORCID).</p>
             </div>
             <span class="route-cta" data-i18n="rGo">Abrir →</span>
@@ -102,7 +112,7 @@
           <a href="/publicaciones/" class="route-card">
             <div>
               <span class="route-kicker" data-i18n="navPub">Publicaciones</span>
-              <h3 data-i18n="r2t">Preprint 2026 y Tesis 2022</h3>
+              <h2 data-i18n="r2t">Preprint 2026 y Tesis 2022</h2>
               <p data-i18n="r2d">Archivo bibliográfico con citas APA 7, BibTeX, RIS y ABNT.</p>
             </div>
             <span class="route-cta" data-i18n="rGo">Abrir →</span>
@@ -110,7 +120,7 @@
           <a href="/datos/" class="route-card route-data">
             <div>
               <span class="route-kicker" data-i18n="navData">Datos y Código</span>
-              <h3 data-i18n="r3t">Dataset FAIR y Croissant 1.0</h3>
+              <h2 data-i18n="r3t">Dataset FAIR y Croissant 1.0</h2>
               <p data-i18n="r3d">Matriz BFQ-132 (N = 277, 0 PII, CC BY 4.0) y scripts Python/R.</p>
             </div>
             <span class="route-cta" data-i18n="rGo">Abrir →</span>
@@ -120,19 +130,22 @@
         <div class="inline-links" style="margin-top: 1.75rem;">
           <a href="/big-five-ansiedad-educacion-en-linea-2026/" class="btn-sober" data-i18n="bPre">Preprint Zenodo 2026 →</a>
           <a href="/tesis-utn-personalidad-ansiedad/" class="btn-sober" data-i18n="bTes">Tesis UTN 2022 →</a>
+          <a href="/herramientas/" class="btn-sober" data-i18n="bTools">Calculadoras MEAL / SUS →</a>
           <a href="/portafolio/" class="btn-sober" data-i18n="navPort">Portafolio y CV</a>
+          <a href="/portafolio/#contacto" class="btn-sober" data-i18n="bContact">Contacto directo →</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container-narrow footer-inner">
       <span class="mono">© 2022–2026 Jaime Alexander Imbaquingo Castro · CC BY 4.0</span>
       <div class="footer-links">
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
+        <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="/llms.txt">llms.txt</a>
@@ -150,7 +163,7 @@
         r1t: 'Biografía y síntesis', r1d: 'Perfil, métricas verificadas e identidad académica (ORCID).',
         r2t: 'Preprint 2026 y Tesis 2022', r2d: 'Archivo bibliográfico con citas APA 7, BibTeX, RIS y ABNT.',
         r3t: 'Dataset FAIR y Croissant 1.0', r3d: 'Matriz BFQ-132 (N = 277, 0 PII, CC BY 4.0) y scripts Python/R.',
-        rGo: 'Abrir →', bPre: 'Preprint Zenodo 2026 →', bTes: 'Tesis UTN 2022 →'
+        rGo: 'Abrir →', bPre: 'Preprint Zenodo 2026 →', bTes: 'Tesis UTN 2022 →', bTools: 'Calculadoras MEAL / SUS →', bContact: 'Contacto directo →'
       },
       en: {
         pageTitle: '404 — Page not found | Alexander Imbaquingo',
@@ -159,7 +172,7 @@
         r1t: 'Biography & overview', r1d: 'Profile, verified metrics, and academic identity (ORCID).',
         r2t: '2026 Preprint & 2022 Thesis', r2d: 'Bibliography archive with APA 7, BibTeX, RIS, and ABNT citations.',
         r3t: 'FAIR Dataset & Croissant 1.0', r3d: 'BFQ-132 matrix (N = 277, 0 PII, CC BY 4.0) and Python/R scripts.',
-        rGo: 'Open →', bPre: '2026 Zenodo Preprint →', bTes: '2022 UTN Thesis →'
+        rGo: 'Open →', bPre: '2026 Zenodo Preprint →', bTes: '2022 UTN Thesis →', bTools: 'MEAL / SUS Calculators →', bContact: 'Direct contact →'
       },
       pt: {
         pageTitle: '404 — Página não encontrada | Alexander Imbaquingo',
@@ -168,10 +181,32 @@
         r1t: 'Biografia e síntese', r1d: 'Perfil, métricas verificadas e identidade acadêmica (ORCID).',
         r2t: 'Preprint 2026 e Tese 2022', r2d: 'Arquivo bibliográfico com citações APA 7, BibTeX, RIS e ABNT.',
         r3t: 'Dataset FAIR e Croissant 1.0', r3d: 'Matriz BFQ-132 (N = 277, 0 PII, CC BY 4.0) e scripts Python/R.',
-        rGo: 'Abrir →', bPre: 'Preprint Zenodo 2026 →', bTes: 'Tese UTN 2022 →'
+        rGo: 'Abrir →', bPre: 'Preprint Zenodo 2026 →', bTes: 'Tese UTN 2022 →', bTools: 'Calculadoras MEAL / SUS →', bContact: 'Contato direto →'
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206i" defer></script>
+  <script src="/assets/js/site.js?v=20261206j" defer></script>
+  <script>
+    (function () {
+      var box = document.getElementById('smart-404-hint');
+      if (!box) return;
+      var p = (window.location.pathname || '').toLowerCase();
+      var map = [
+        { re: /(cv|resume|hoja|portf|contact|mail)/, url: '/portafolio/', lbl: 'Portafolio UX, MEAL y CV (/portafolio/)' },
+        { re: /(tool|herram|calc|sus|meal|muestr|sample)/, url: '/herramientas/', lbl: 'Calculadoras MEAL y SUS (/herramientas/)' },
+        { re: /(data|dato|csv|croissant|code|codig)/, url: '/datos/', lbl: 'Datos Abiertos FAIR y Código (/datos/)' },
+        { re: /(preprint|2026|big-five|lie|faceta)/, url: '/big-five-ansiedad-educacion-en-linea-2026/', lbl: 'Preprint Big Five & Lie 2026' },
+        { re: /(tesis|thesis|tese|utn|hamilton|2022)/, url: '/tesis-utn-personalidad-ansiedad/', lbl: 'Tesis UTN 2022 (Hamilton + BFQ)' },
+        { re: /(pub|paper|art|cit|bib)/, url: '/publicaciones/', lbl: 'Archivo de Publicaciones (/publicaciones/)' }
+      ];
+      for (var i = 0; i < map.length; i++) {
+        if (map[i].re.test(p)) {
+          box.innerHTML = '<strong>Ruta sugerida / Suggested route:</strong> <a href="' + map[i].url + '">' + map[i].lbl + ' →</a>';
+          box.classList.remove('hidden');
+          break;
+        }
+      }
+    })();
+  </script>
 </body>
 </html>

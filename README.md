@@ -1,17 +1,15 @@
-# Jaime Alexander Imbaquingo Castro (`alexandericastro.github.io`)
+# alexandericastro.github.io
 
-[![Website](https://img.shields.io/badge/Live_Site-alexandericastro.github.io-1B4353?style=flat-square)](https://alexandericastro.github.io/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3526--946X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-3526-946X)
-[![Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=mNEt-mgAAAAJ)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24615508-024dad?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24615508)
+Official academic, UX Research, MEAL, and Open Science portal of **Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo)**.
 
-Personal academic and professional site of **Jaime Alexander Imbaquingo Castro** (**Alexander Imbaquingo**) — Psychologist (UTN), M.S. in Clinical Psychology (UNEMI), Mixed-Methods UX Researcher (Oppia Foundation), and Behavioral Data Analyst in Ecuador.
-
-### Site Architecture
-- **Biography & Entity Home (`/`):** Editorial academic profile, research lines, education, and persistent identifiers.
-- **Publications (`/publicaciones/`):** Sober bibliographic archive separating living preprints (Zenodo Concept DOI) and frozen institutional theses (UTN 2022), plus `publications.bib`.
-- **Open Data & Code (`/datos/`):** FAIR catalog for anonymized datasets (`0 PII`) and reproducible Python scripts (`utn-bfq-anxiety-study`, `N = 277`, CC BY 4.0).
-- **UX Portfolio (`/portafolio/`):** Applied UX Research and Civic Tech case studies (Oppia Foundation, TerritoryOps PWA / Children International / MIES, Qhatu POS).
-- **UTN Thesis Data Portal (`/tesis-utn-personalidad-ansiedad/`):** Multilingual (ES / PT-BR / EN) verified tables, Booktabs formatting, Markdown mirror (`resumen.md`), and RO-Crate 1.2 metadata.
+## Site Architecture
+- `/` — Executive profile, verified impact metrics, UX/MEAL/Psychometrics pillars, and academic credentials
+- `/publicaciones/` — Curated bibliographic archive with persistent identifiers (Zenodo Concept DOI & UTN Handle), APA 7 / ABNT / RIS / BibTeX
+- `/big-five-ansiedad-educacion-en-linea-2026/` — Dedicated portal for the 2026 Zenodo open-science preprint (BFQ facets, Lie bias, Bootstrap mediation, RO-Crate 1.2 & Markdown mirror)
+- `/tesis-utn-personalidad-ansiedad/` — Dedicated trilingual portal (`ES` / `EN` / `PT-BR`) for the frozen 2022 UTN thesis (Hamilton Anxiety & BFQ census, `N = 277/285`)
+- `/datos/` — Interactive FAIR Data Card (`0 PII`, `CC BY 4.0`, SHA-256, same-origin CSV mirror, Python/R/Croissant 1.0)
+- `/herramientas/` — 100% browser-local trilingual calculators: MEAL Sample Size (Cochran + FPC + DEFF + Stratification + Pre/Post Power) and SUS Usability + Psychometric Audit (Cronbach α + straight-lining detector)
+- `/portafolio/` — Applied UX Research in technology (Oppia Foundation, Qhatu POS, Scale AI RLHF), MEAL field systems (Children International, UNICEF Bolivia, MIES, MINTEL), grouped certifications, printable CV, and direct contact routes
 - `/privacidad/` — Zero-cookie privacy notice (LOPDP Ecuador & EU GDPR/ePrivacy Art. 5.3)
-- `/llms.txt` — Structured agent-first profile & publication summary
+- `/llms.txt` & `/llms-full.txt` — Structured agent-first profile & full verified knowledge base
+- `/.well-known/agent-card.json`, `/feed.xml`, `/feed.json`, `/portafolio/resume.json` — Machine-readable discovery and syndication endpoints

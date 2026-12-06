@@ -1,70 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://alexandericastro.github.io/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://alexandericastro.github.io/alexander-imbaquingo.jpg</image:loc>
+      <image:title>Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://alexandericastro.github.io/publicaciones/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/publicaciones/publications.bib</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/assets/data/publicaciones.json</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/resumen.md</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/big-five-ansiedad-educacion-en-linea-2026/ro-crate-metadata.json</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/datos/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/datos/utn-bfq-277-croissant.json</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/portafolio/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/privacidad/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.40</priority>
-  </url>
-  <url>
-    <loc>https://alexandericastro.github.io/llms.txt</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png</image:loc>
+      <image:title>Matriz de correlaciones psicométricas del BFQ, escala Lie y reactividad ansiosa (N = 277)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-reactividad-ansiosa-sexo-edad.png</image:loc>
+      <image:title>Reactividad ansiosa por sexo y gradiente etario mediado por Tesón y Energía (N = 277)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-perfiles-latentes-kmeans-bigfive.png</image:loc>
+      <image:title>Perfiles psicológicos K-Means (k = 3) del Big Five en educación en línea (N = 277)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-sesgo-deseabilidad-social-lie.png</image:loc>
+      <image:title>Efecto del sesgo de deseabilidad social BFQ-Lie sobre el autoinforme ansioso (N = 277)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/pt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
+    <image:image>
+      <image:loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png</image:loc>
+      <image:title>Prevalencia de ansiedad de Hamilton por sexo y correlaciones BFQ (Tesis UTN 2022, N = 277)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/en/</loc>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/pt/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/en/" />
@@ -73,29 +57,25 @@
   <url>
     <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/pt/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/pt/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
   </url>
   <url>
-    <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/en/</loc>
+    <loc>https://alexandericastro.github.io/datos/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/pt/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
   </url>
   <url>
-    <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md</loc>
+    <loc>https://alexandericastro.github.io/herramientas/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json</loc>
+    <loc>https://alexandericastro.github.io/portafolio/</loc>
     <lastmod>2026-12-06</lastmod>
-    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://alexandericastro.github.io/privacidad/</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
 </urlset>

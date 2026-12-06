@@ -5,19 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Datos Abiertos FAIR y Código Reproducible — Alexander Imbaquingo</title>
   <meta name="description" content="Data Card FAIR (0 PII, CC BY 4.0) y manifiesto MLCommons Croissant 1.0: matriz BFQ de 132 ítems + escala Lie en universitarios en línea (277 filas × 155 columnas), vista previa real y código Python/R." />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="author" content="Jaime Alexander Imbaquingo Castro" />
   <meta name="tdm-reservation" content="0" />
   <meta name="tdm-policy" content="https://creativecommons.org/licenses/by/4.0/" />
   <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="author" href="/humans.txt" />
   <link rel="canonical" href="https://alexandericastro.github.io/datos/" />
   <link rel="alternate" type="text/plain" href="https://alexandericastro.github.io/llms.txt" title="LLM Profile Summary" />
+  <link rel="alternate" type="text/plain" href="https://alexandericastro.github.io/llms-full.txt" title="Full LLM Knowledge Base" />
+  <link rel="alternate" type="application/atom+xml" href="https://alexandericastro.github.io/feed.xml" title="Atom Feed" />
   <link rel="describedby" type="application/ld+json" href="https://alexandericastro.github.io/datos/utn-bfq-277-croissant.json" title="MLCommons Croissant 1.0 Metadata" />
   <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
 
@@ -28,6 +31,9 @@
   <meta property="og:description" content="Data Card FAIR (0 PII, CC BY 4.0) y manifiesto MLCommons Croissant 1.0: matriz BFQ-132 + escala Lie (277 filas × 155 columnas) y código Python/R." />
   <meta property="og:url" content="https://alexandericastro.github.io/datos/" />
   <meta property="og:image" content="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" />
+  <meta property="og:image:width" content="1400" />
+  <meta property="og:image:height" content="1210" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:alt" content="Matriz de correlaciones del dataset abierto BFQ-132 (N = 277, CC BY 4.0)" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Datos Abiertos FAIR y Código — Alexander Imbaquingo" />
@@ -37,7 +43,7 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
   <script>
     (function () {
       var s = null;
@@ -50,17 +56,42 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206i" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206j" />
+  <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
+  
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Person",
+        "@id": "https://alexandericastro.github.io/#person",
+        "name": "Jaime Alexander Imbaquingo Castro",
+        "alternateName": [
+          "Alexander Imbaquingo",
+          "J. A. Imbaquingo Castro"
+        ],
+        "url": "https://alexandericastro.github.io/",
+        "sameAs": [
+          "https://orcid.org/0009-0001-3526-946X"
+        ]
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://alexandericastro.github.io/" },
-          { "@type": "ListItem", "position": 2, "name": "Datos y Código", "item": "https://alexandericastro.github.io/datos/" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://alexandericastro.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Datos y Código",
+            "item": "https://alexandericastro.github.io/datos/"
+          }
         ]
       },
       {
@@ -70,33 +101,89 @@
         "description": "Matriz psicométrica estructurada y anonimizada (277 filas x 155 columnas, 120.914 bytes, 0 valores perdidos, 0 PII) con los 132 ítems Likert del BFQ, 5 dimensiones, 10 facetas, escala de deseabilidad social Lie, reactividad ansiosa disposicional (Ce inv.), perfil K-Means y variables sociodemográficas. Las 7 narrativas cualitativas permanecen sintetizadas en el preprint para preservar 0 PII.",
         "version": "2.0.0",
         "datePublished": "2026-11-27",
-        "creator": { "@id": "https://alexandericastro.github.io/#person" },
+        "creator": {
+          "@id": "https://alexandericastro.github.io/#person"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "isAccessibleForFree": true,
         "identifier": "https://doi.org/10.5281/zenodo.24615508",
         "citation": "https://doi.org/10.5281/zenodo.24615508",
-        "isBasedOn": { "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800" },
+        "isBasedOn": {
+          "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800"
+        },
         "measurementTechnique": "Big Five Questionnaire (BFQ, 132 items, 5-point Likert scale) including Lie social desirability scale",
         "url": "https://alexandericastro.github.io/datos/#utn-bfq-277",
         "sameAs": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
         "variableMeasured": [
-          { "@type": "PropertyValue", "name": "ID_Estudiante", "description": "Anonymous participant identifier (EST_001 to EST_277)" },
-          { "@type": "PropertyValue", "name": "Sexo", "description": "Gender category" },
-          { "@type": "PropertyValue", "name": "Rango_Edad", "description": "Age bracket" },
-          { "@type": "PropertyValue", "name": "Perfil_Ocupacional", "description": "Work or caregiving status alongside online university study" },
-          { "@type": "PropertyValue", "name": "Teson", "description": "Big Five Conscientiousness mean (24 items, alpha = 0.842)" },
-          { "@type": "PropertyValue", "name": "Pe_mean", "description": "Perseverance facet mean (Conscientiousness)" },
-          { "@type": "PropertyValue", "name": "Es_mean", "description": "Scrupulousness / Orderliness facet mean (Conscientiousness)" },
-          { "@type": "PropertyValue", "name": "Sintomatologia_Ansiosa", "description": "Dispositional Anxious Reactivity (inverted Ce subscale, 12 items, alpha = 0.867)" },
-          { "@type": "PropertyValue", "name": "Distorsion_Lie", "description": "Social desirability bias scale (12 items, alpha = 0.713)" },
-          { "@type": "PropertyValue", "name": "Cluster_Perfil", "description": "Unsupervised K-Means (k=3) latent Big Five profile" },
-          { "@type": "PropertyValue", "name": "BFQ_001–BFQ_132", "description": "132 raw BFQ Likert items (1–5 integer responses, 0 missing values)" }
+          {
+            "@type": "PropertyValue",
+            "name": "ID_Estudiante",
+            "description": "Anonymous participant identifier (EST_001 to EST_277)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Sexo",
+            "description": "Gender category"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Rango_Edad",
+            "description": "Age bracket"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Perfil_Ocupacional",
+            "description": "Work or caregiving status alongside online university study"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Teson",
+            "description": "Big Five Conscientiousness mean (24 items, alpha = 0.842)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Pe_mean",
+            "description": "Perseverance facet mean (Conscientiousness)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Es_mean",
+            "description": "Scrupulousness / Orderliness facet mean (Conscientiousness)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Sintomatologia_Ansiosa",
+            "description": "Dispositional Anxious Reactivity (inverted Ce subscale, 12 items, alpha = 0.867)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Distorsion_Lie",
+            "description": "Social desirability bias scale (12 items, alpha = 0.713)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Cluster_Perfil",
+            "description": "Unsupervised K-Means (k=3) latent Big Five profile"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "BFQ_001–BFQ_132",
+            "description": "132 raw BFQ Likert items (1–5 integer responses, 0 missing values)"
+          }
         ],
         "distribution": [
           {
             "@type": "DataDownload",
             "encodingFormat": "text/csv",
             "contentSize": "120914 B",
+            "name": "Same-origin CSV Mirror (UTN BFQ N=277)",
+            "contentUrl": "https://alexandericastro.github.io/datos/utn_bfq_anxiety_anonymized_N277.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentSize": "120914 B",
+            "name": "GitHub Raw CSV (UTN BFQ N=277)",
             "contentUrl": "https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv"
           },
           {
@@ -118,7 +205,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
-        <img src="/alexander-imbaquingo.jpg" width="30" height="30" decoding="async" alt="" class="brand-photo" />
+        <picture>
+          <source srcset="/assets/img/avatar-60.webp" type="image/webp" />
+          <img src="/assets/img/avatar-60.jpg" width="30" height="30" decoding="async" alt="" class="brand-photo" />
+        </picture>
         <span class="notranslate" translate="no">Alexander Imbaquingo</span>
       </a>
 
@@ -126,6 +216,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
+        <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
       </nav>
@@ -157,6 +248,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
+      <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
       <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -203,7 +295,7 @@
           </p>
 
           <div class="inline-links" style="margin-top:0.25rem;margin-bottom:0;">
-            <a class="btn-sober btn-sober-primary" href="https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv" download="utn_bfq_anxiety_anonymized_N277.csv" target="_blank" rel="noopener noreferrer" data-i18n="btnDlCsv">Descargar CSV (118 KB) ↓</a>
+            <a class="btn-sober btn-sober-primary" href="./utn_bfq_anxiety_anonymized_N277.csv" download="utn_bfq_anxiety_anonymized_N277.csv" data-i18n="btnDlCsv">Descargar CSV (118 KB) ↓</a>
             <a class="btn-sober" href="./utn-bfq-277-croissant.json" target="_blank" rel="noopener noreferrer">Croissant 1.0 JSON-LD ↗</a>
             <a class="btn-sober" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer" data-i18n="btnGh">Código Python (GitHub) ↗</a>
             <a class="btn-sober" href="/big-five-ansiedad-educacion-en-linea-2026/" data-i18n="btnPre">Ver Preprint 2026 →</a>
@@ -263,7 +355,7 @@
           </div>
 
           <div data-cite-panel="tab-rows" role="tabpanel" id="panel-tab-rows" aria-labelledby="tab-tab-rows">
-            <p class="table-hint">← Desliza la tabla horizontalmente →</p>
+            <p class="table-hint" data-i18n="tHint">← Desliza la tabla horizontalmente →</p>
             <div class="table-wrap" role="region" aria-label="Primeras 5 filas verificadas del CSV" tabindex="0">
               <table class="booktabs table-wide">
                 <caption data-i18n="capRows">Tabla 1. Primeros 5 registros reales de utn_bfq_anxiety_anonymized_N277.csv (9 columnas clave + 146 columnas adicionales en el archivo completo)</caption>
@@ -431,6 +523,10 @@ ER  -</pre></div>
             </div>
           </div>
         </details>
+        <nav class="study-next-bar no-print" aria-label="Continuar navegando">
+          <a href="/herramientas/" data-i18n="nextToolsDs">Probar calculadoras MEAL y SUS →</a>
+          <a href="/portafolio/#contacto" data-i18n="nextPortDs">Portafolio UX, MEAL y contacto →</a>
+        </nav>
       </div>
     </section>
   </main>
@@ -441,6 +537,7 @@ ER  -</pre></div>
       <div class="footer-links">
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="./utn-bfq-277-croissant.json">Croissant JSON</a>
@@ -484,7 +581,7 @@ ER  -</pre></div>
         ds5t: '5. Usos NO recomendados', ds5d: 'NO usar para diagnóstico psiquiátrico clínico, NO equiparar Sintomatologia_Ansiosa (subescala Ce inv. del BFQ) con la Escala de Hamilton (Tesis 2022), ni extrapolar enero 2022 como tasa actual sin réplica.',
         ds6t: '6. Distribución y licencia', ds6d: 'Zenodo Concept DOI (10.5281/zenodo.24615508) + GitHub + Croissant 1.0 bajo licencia CC BY 4.0 con política tdm-reservation: 0 (abierto a minería de texto/datos e IA).',
         ds7t: '7. Mantenimiento', ds7d: 'Versión 2.0.0 mantenida por Jaime Alexander Imbaquingo Castro (ORCID 0009-0001-3526-946X · alex.imba95@gmail.com).',
-        sumDsCite: 'Cómo citar este conjunto de datos (APA 7 / BibTeX / RIS)', btnCopy: 'Copiar cita APA 7'
+        tHint: '← Desliza la tabla horizontalmente →', nextToolsDs: 'Probar calculadoras MEAL y SUS →', nextPortDs: 'Portafolio UX, MEAL y contacto →', sumDsCite: 'Cómo citar este conjunto de datos (APA 7 / BibTeX / RIS)', btnCopy: 'Copiar cita APA 7'
       },
       en: {
         pageTitle: 'FAIR Open Data & Reproducible Code — Alexander Imbaquingo',
@@ -519,7 +616,7 @@ ER  -</pre></div>
         ds5t: '5. Out-of-Scope Uses', ds5d: 'Do NOT use for clinical psychiatric diagnosis, do NOT equate Sintomatologia_Ansiosa (BFQ Ce inv.) with the Hamilton clinical score (2022 Thesis), and do NOT extrapolate Jan 2022 prevalence as current rates without replication.',
         ds6t: '6. Distribution & License', ds6d: 'Zenodo Concept DOI (10.5281/zenodo.24615508) + GitHub + Croissant 1.0 under CC BY 4.0 with tdm-reservation: 0 (open to text/data mining & AI).',
         ds7t: '7. Maintenance', ds7d: 'Version 2.0.0 maintained by Jaime Alexander Imbaquingo Castro (ORCID 0009-0001-3526-946X · alex.imba95@gmail.com).',
-        sumDsCite: 'How to cite this dataset (APA 7 / BibTeX / RIS)', btnCopy: 'Copy APA 7 citation'
+        tHint: '← Swipe table horizontally →', nextToolsDs: 'Try MEAL & SUS calculators →', nextPortDs: 'UX Portfolio, MEAL & contact →', sumDsCite: 'How to cite this dataset (APA 7 / BibTeX / RIS)', btnCopy: 'Copy APA 7 citation'
       },
       pt: {
         pageTitle: 'Dados Abertos FAIR e Código Reprodutível — Alexander Imbaquingo',
@@ -554,10 +651,10 @@ ER  -</pre></div>
         ds5t: '5. Usos NÃO recomendados', ds5d: 'NÃO usar para diagnóstico psiquiátrico clínico, NÃO equiparar Sintomatologia_Ansiosa (BFQ Ce inv.) à Escala de Hamilton (Tese 2022), nem extrapolar janeiro de 2022 como taxa atual sem réplica.',
         ds6t: '6. Distribuição e licença', ds6d: 'Zenodo Concept DOI (10.5281/zenodo.24615508) + GitHub + Croissant 1.0 sob CC BY 4.0 com tdm-reservation: 0.',
         ds7t: '7. Manutenção', ds7d: 'Versão 2.0.0 mantida por Jaime Alexander Imbaquingo Castro (ORCID 0009-0001-3526-946X · alex.imba95@gmail.com).',
-        sumDsCite: 'Como citar este conjunto de dados (APA 7 / BibTeX / RIS)', btnCopy: 'Copiar citação APA 7'
+        tHint: '← Deslize a tabela horizontalmente →', nextToolsDs: 'Testar calculadoras MEAL e SUS →', nextPortDs: 'Portfólio UX, MEAL e contato →', sumDsCite: 'Como citar este conjunto de dados (APA 7 / BibTeX / RIS)', btnCopy: 'Copiar citação APA 7'
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206i" defer></script>
+  <script src="/assets/js/site.js?v=20261206j" defer></script>
 </body>
 </html>

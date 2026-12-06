@@ -1,0 +1,148 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Jaime Alexander Imbaquingo Castro",
+    "label": "Co-Lead UX Research in Technology · MEAL & Behavioral Data Analyst",
+    "image": "https://alexandericastro.github.io/alexander-imbaquingo.jpg",
+    "email": "alex.imba95@gmail.com",
+    "url": "https://alexandericastro.github.io/",
+    "summary": "Psychologist (UTN), M.S. in Clinical Psychology (UNEMI, 2026), and graduate student in Network Analysis & Big Data (FLACSO Ecuador). Bridges UX Research for digital products (EdTech, B2B SaaS/POS, offline-first PWAs, AI/RLHF evaluation) with Monitoring, Evaluation, Accountability and Learning (MEAL) systems and FAIR open psychometrics.",
+    "location": {
+      "countryCode": "EC",
+      "region": "Ecuador (UTC-5)"
+    },
+    "profiles": [
+      {
+        "network": "ORCID",
+        "username": "0009-0001-3526-946X",
+        "url": "https://orcid.org/0009-0001-3526-946X"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "jaimealexanderimbaquingocastro",
+        "url": "https://www.linkedin.com/in/jaimealexanderimbaquingocastro/"
+      },
+      {
+        "network": "GitHub",
+        "username": "alexandericastro",
+        "url": "https://github.com/alexandericastro"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "mNEt-mgAAAAJ",
+        "url": "https://scholar.google.com/citations?user=mNEt-mgAAAAJ"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Oppia Foundation",
+      "position": "Co-Lead, UX Research & Knowledge Management",
+      "startDate": "2026-09",
+      "summary": "Mixed-methods usability testing, cognitive-load studies for low-connectivity EdTech learners, and ResearchOps playbooks in English."
+    },
+    {
+      "name": "Scale AI (Outlier)",
+      "position": "Bilingual AI Evaluation Specialist (RLHF)",
+      "startDate": "2026-01",
+      "summary": "Bilingual (ES/EN) LLM reasoning, hallucination, empathy, and psychological safety auditing."
+    },
+    {
+      "name": "Generous Brands / Health-Ade",
+      "position": "AI-Assisted Consumer & UX Insights Researcher",
+      "startDate": "2026-01",
+      "summary": "AI-assisted Gen Z consumer insights and product positioning research."
+    },
+    {
+      "name": "Children International",
+      "position": "Field Officer, Monitoring, Evaluation, Accountability & Learning (MEAL)",
+      "startDate": "2025-12",
+      "endDate": "2026-05",
+      "summary": "Managed Dynamics 365 & KoboToolbox data for 610 families across 17 sectors; shipped TerritoryOps PWA & Microsoft Loop lifting compliance from 30% to 65% in 5 months."
+    },
+    {
+      "name": "UNICEF Bolivia (UN Volunteer)",
+      "position": "Information Management & Protection Cluster Volunteer",
+      "startDate": "2025-10",
+      "endDate": "2025-12",
+      "summary": "Confidential case matrices and SitReps for the Familia Segura helpline under UN/IASC standards."
+    },
+    {
+      "name": "MIES & GAD Municipal Sucumbíos",
+      "position": "Field & Data Coordinator (Envejeciendo Juntos)",
+      "startDate": "2024-06",
+      "endDate": "2025-10",
+      "summary": "Longitudinal tracking of 40 vulnerable older adults (SIIMIES, SARA) and offline-first HTML/JS EXIF/PDF reporting automation."
+    },
+    {
+      "name": "GAD El Playón / GAD Sucumbíos & MINTEL",
+      "position": "M&E & Digital Inclusion Coordinator",
+      "startDate": "2023-03",
+      "endDate": "2024-03",
+      "summary": "M&E systems for 450+ direct beneficiaries across 5 border communities and provincial coordination of 19 rural Digital Hubs serving 130+ youth."
+    }
+  ],
+  "education": [
+    {
+      "institution": "FLACSO Ecuador",
+      "area": "Politics, Network Analysis & Big Data",
+      "studyType": "Specialization (In progress)"
+    },
+    {
+      "institution": "Universidad Estatal de Milagro (UNEMI)",
+      "area": "Clinical Psychology (Emergencies & Disasters)",
+      "studyType": "M.S.",
+      "endDate": "2026"
+    },
+    {
+      "institution": "Universidad Técnica del Norte (UTN)",
+      "area": "Psychology",
+      "studyType": "B.S.",
+      "endDate": "2022"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "UX Research",
+      "issuer": "University of Michigan"
+    },
+    {
+      "name": "Computational Social Science",
+      "issuer": "University of California, Davis"
+    },
+    {
+      "name": "MEAL DPro (Monitoring, Evaluation, Accountability & Learning)",
+      "issuer": "PM4NGOs"
+    },
+    {
+      "name": "Humanitarian Information Management & Power BI",
+      "issuer": "UNICEF & Global Cluster"
+    },
+    {
+      "name": "Washington Group Questions (Disability Inclusion)",
+      "issuer": "Kaya / Humanitarian Leadership Academy"
+    },
+    {
+      "name": "Gender Equality & Human Rights",
+      "issuer": "Ombudsman of Ecuador"
+    },
+    {
+      "name": "Ecuadorian Sign Language & Braille",
+      "issuer": "GADM Ibarra"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Daily Professional Working Proficiency"
+    },
+    {
+      "language": "Portuguese",
+      "fluency": "Academic Reading & Documentation"
+    }
+  ]
+}

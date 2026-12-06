@@ -15,7 +15,7 @@
       "@type": "Dataset",
       "@id": "./",
       "name": "Big Five (BFQ) y Escala Clínica de Ansiedad de Hamilton en estudiantes de Psicología en Línea (Tesis UTN Ecuador, 2022, N = 277)",
-      "description": "Paquete FAIR de documentación académica, tablas empíricas verificadas, figuras con atribución y acceso al dataset abierto anonimizado (N = 277, cobertura censal 97,2 %) derivado de la tesis de licenciatura en Psicología de la Universidad Técnica del Norte (Imbaquingo Castro, 2022; BFQ + Escala de Ansiedad de Hamilton) y su reanálisis psicométrico reproducible (Imbaquingo Castro, 2026; facetas BFQ, escala Lie de deseabilidad social, mediación Bootstrap 5.000 y K-Means).",
+      "description": "Paquete FAIR verificado de la tesis de licenciatura en Psicología de la Universidad Técnica del Norte (Imbaquingo Castro, 2022; BFQ + Escala Clínica de Ansiedad de Hamilton; censo 97,2 %, N = 277/285).",
       "datePublished": "2022-07-27",
       "dateModified": "2026-12-06",
       "inLanguage": [
@@ -52,6 +52,15 @@
         "FAIR Dataset"
       ],
       "hasPart": [
+        {
+          "@id": "./index.html"
+        },
+        {
+          "@id": "./en/index.html"
+        },
+        {
+          "@id": "./pt/index.html"
+        },
         {
           "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800"
         },
@@ -114,38 +123,6 @@
       "inLanguage": "es",
       "url": "https://repositorio.utn.edu.ec/handle/123456789/12800",
       "description": "Estudio cuantitativo correlacional censal (N = 277 de 285 matriculados, 97,2 %) que aplica el Big Five Questionnaire (BFQ) y la Escala de Ansiedad de Hamilton. Hallazgos: 53,4 % presenta síntomas ansiosos (19,1 % grave); brecha femenina (60,2 % vs 37,0 %, 22,4 % grave vs 11,1 %); Tesón es la correlación inversa más fuerte con Hamilton (r = -0,508, p < 0,001), seguido de Energía (r = -0,261), Afabilidad (r = -0,215), Apertura Mental (r = -0,193) y Estabilidad Emocional (r = -0,177)."
-    },
-    {
-      "@type": "ScholarlyArticle",
-      "@id": "https://doi.org/10.5281/zenodo.24615508",
-      "name": "Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)",
-      "author": {
-        "@id": "https://orcid.org/0009-0001-3526-946X"
-      },
-      "datePublished": "2026-11-27",
-      "inLanguage": "es",
-      "identifier": "https://doi.org/10.5281/zenodo.24615508",
-      "url": "https://doi.org/10.5281/zenodo.24615508",
-      "isBasedOn": {
-        "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800"
-      },
-      "license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "description": "Reanálisis psicométrico FAIR sobre los 132 ítems del BFQ, escala Lie y 7 preguntas abiertas (N = 277). Variable criterio: reactividad ansiosa disposicional (Ce invertido; alpha = 0,867, omega = 0,893). Regresión jerárquica R^2 = 39,7 %; facetas R^2 = 44,7 % (Perseverancia beta = -0,416, p < 0,0001; Dinamismo beta = -0,158; Escrupulosidad/Orden p = 0,160 ns); mediación total Bootstrap de la edad (59,9 % vía Tesón y Energía); sesgo Lie beta = -0,296."
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
-      "name": "utn-bfq-anxiety-study: Open Dataset (N = 277) and Python Replication Code",
-      "author": {
-        "@id": "https://orcid.org/0009-0001-3526-946X"
-      },
-      "codeRepository": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
-      "programmingLanguage": "Python",
-      "license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      }
     },
     {
       "@type": "CreativeWork",

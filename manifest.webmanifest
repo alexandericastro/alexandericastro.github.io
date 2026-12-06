@@ -1,13 +1,20 @@
 {
-  "name": "Alexander Imbaquingo — UX Research, Psicometría y Ciencia Abierta",
+  "id": "/",
+  "name": "Alexander Imbaquingo — UX en Tecnología, MEAL, Psicometría y Ciencia Abierta",
   "short_name": "A. Imbaquingo",
-  "description": "Sitio oficial de Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo): publicaciones, datos abiertos FAIR (CC BY 4.0) y portafolio UX / MEAL.",
+  "description": "Sitio oficial de Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo): UX Research en tecnología, Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL), datos abiertos FAIR y herramientas gratuitas.",
   "start_url": "/",
   "scope": "/",
+  "dir": "ltr",
   "display": "minimal-ui",
   "background_color": "#FAF9F6",
-  "theme_color": "#1B4353",
+  "theme_color": "#183E56",
   "lang": "es",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
   "icons": [
     {
       "src": "/favicon.svg",
@@ -19,6 +26,23 @@
       "src": "/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Herramientas MEAL & SUS",
+      "short_name": "Herramientas",
+      "url": "/herramientas/"
+    },
+    {
+      "name": "Portafolio y CV",
+      "short_name": "Portafolio",
+      "url": "/portafolio/"
+    },
+    {
+      "name": "Publicaciones",
+      "short_name": "Publicaciones",
+      "url": "/publicaciones/"
     }
   ]
 }
