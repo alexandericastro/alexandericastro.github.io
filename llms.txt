@@ -34,6 +34,7 @@ Full self-contained knowledge base for LLMs and agents: [llms-full.txt](https://
 
 ## Specialty Pillars & Dedicated Case Studies
 - [UX Research in Technology & AI](https://alexandericastro.github.io/ux-research/): How I execute mixed-methods UX research, usability/cognitive-load testing, ResearchOps, and AI evaluation (RLHF).
+- [Research & Open Science (Since 2022)](https://alexandericastro.github.io/investigacion/): Why I research, methodological progression (2022 UTN -> 2026 Zenodo -> FLACSO in progress), bias control, and FAIR 0-PII standards.
 - [MEAL: Monitoring, Evaluation, Accountability & Learning](https://alexandericastro.github.io/meal/): Field M&E methodology, Dynamics 365/KoboToolbox/Power BI, verified track record (+1,230 beneficiaries), and offline-first patterns.
 - [Case Study — Oppia Foundation](https://alexandericastro.github.io/portafolio/oppia-ux-research/): Scaling UX Research & ResearchOps in global EdTech.
 - [Case Study — Qhatu POS](https://alexandericastro.github.io/portafolio/qhatu-pos-ux/): 43-slide B2B Tablet POS heuristic audit, offline sync, and informal credit ('fiado') UX.

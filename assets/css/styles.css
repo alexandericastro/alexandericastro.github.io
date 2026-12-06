@@ -35,6 +35,8 @@ html[data-theme="light"] {
   --accent: #183E56;
   --accent-hover: #0F2A36;
   --accent-subtle: #EAF1F4;
+  --accent-meal: #7C3A16;
+  --accent-meal-soft: #F7EFEA;
   --accent-data: #1B5E44;
   --accent-data-soft: #EAF4F0;
   --code-bg: #161719;
@@ -61,6 +63,8 @@ html[data-theme="dark"] {
   --accent: #88CBE4;
   --accent-hover: #A6D7EA;
   --accent-subtle: rgba(136, 203, 228, 0.11);
+  --accent-meal: #E5A875;
+  --accent-meal-soft: rgba(229, 168, 117, 0.12);
   --accent-data: #63CBA6;
   --accent-data-soft: rgba(99, 203, 166, 0.11);
   --code-bg: #0B0D0F;
@@ -168,6 +172,9 @@ code {
 
 .surface-accent {
   border-left: 3px solid var(--accent);
+}
+.surface-meal {
+  border-left: 3px solid var(--accent-meal);
 }
 .surface-data {
   border-left: 3px solid var(--accent-data);
@@ -1272,6 +1279,9 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
+.route-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 .route-card {
   display: flex;
   flex-direction: column;
@@ -1285,6 +1295,7 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   color: inherit;
   transition: border-color 160ms ease, transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 160ms ease, box-shadow 180ms ease;
 }
+.route-card.route-meal { border-top-color: var(--accent-meal); }
 .route-card.route-data { border-top-color: var(--accent-data); }
 .route-card:hover {
   border-color: var(--accent);
@@ -1292,6 +1303,7 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   box-shadow: var(--shadow-card-hover);
   text-decoration: none;
 }
+.route-card.route-meal:hover { border-color: var(--accent-meal); }
 .route-card.route-data:hover { border-color: var(--accent-data); }
 .route-card:focus-visible {
   outline: 2px solid var(--accent);
@@ -1305,6 +1317,7 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   color: var(--accent);
   margin-bottom: 0.3rem;
 }
+.route-card.route-meal .route-kicker { color: var(--accent-meal); }
 .route-card.route-data .route-kicker { color: var(--accent-data); }
 .route-card h3 {
   font-size: 0.96rem;
@@ -1323,7 +1336,50 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
   font-weight: 500;
   color: var(--accent);
 }
+.route-card.route-meal .route-cta { color: var(--accent-meal); }
 .route-card.route-data .route-cta { color: var(--accent-data); }
+
+/* 3-Step Visual Approach Strip ("Sobre mi enfoque" — scannable, non-wall-of-text) */
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.05rem;
+}
+.approach-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-top: 2.5px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.05rem 1.1rem;
+}
+.approach-card.step-data { border-top-color: var(--accent-data); }
+.approach-card.step-meal { border-top-color: var(--accent-meal); }
+.approach-num {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+.approach-card.step-data .approach-num { color: var(--accent-data); }
+.approach-card.step-meal .approach-num { color: var(--accent-meal); }
+.approach-card h3 {
+  font-size: 0.96rem;
+  margin: 0 0 0.35rem;
+  color: var(--text-primary);
+}
+.approach-card p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+@media (max-width: 720px) {
+  .approach-grid, .route-grid-2 { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* Bidirectional Study Bridge Banner */
 .study-bridge {

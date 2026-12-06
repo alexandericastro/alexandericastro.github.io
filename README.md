@@ -2,10 +2,11 @@
 
 Official academic, UX Research, MEAL, and Open Science portal of **Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo)**.
 
-## Site Architecture (Topic Cluster · 15 Canonical Indexable Pages + 404)
+## Site Architecture (Topic Cluster · 16 Canonical Indexable Pages + 404)
 - `/` — Executive profile, verified impact strip, role-based routes, and academic credentials
 - `/ux-research/` — Specialty pillar: UX Research in Technology & AI (4-stage methodology, deliverables, ResearchOps, RLHF, FAQ)
 - `/meal/` — Specialty pillar: Monitoring, Evaluation, Accountability & Learning (MEAL DPro methodology, verified field table across +1,230 beneficiaries, 0-PII ethics, FAQ)
+- `/investigacion/` — Specialty pillar: Research & Open Science since 2022 (why I research, 2022–2026 evolution, 4 rigor principles, FAIR 0-PII, FAQ)
 - `/publicaciones/` — Curated bibliographic archive with persistent identifiers (Zenodo Concept DOI & UTN Handle), APA 7 / ABNT / RIS / BibTeX
 - `/big-five-ansiedad-educacion-en-linea-2026/` — Dedicated portal for the 2026 Zenodo open-science preprint (BFQ facets, Lie bias, Bootstrap mediation, RO-Crate 1.2 & Markdown mirror)
 - `/tesis-utn-personalidad-ansiedad/` — Dedicated trilingual portal (`ES` / `EN` / `PT-BR`) for the frozen 2022 UTN thesis (Hamilton Anxiety & BFQ census, `N = 277/285`)
