@@ -4,7 +4,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexander_Imbaquingo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaimealexanderimbaquingocastro/)
 [![Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=mNEt-mgAAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3526--946X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-3526-946X)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24615509-024dad?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24615509)
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24615508-024dad?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24615508)
 
 Official portfolio and digital entity hub of **Alexander Imbaquingo** (**Jaime Alexander Imbaquingo Castro**) — **Mixed-Methods UX Researcher & Behavioral Data Analyst** in Ecuador (Oppia Foundation · FLACSO Ecuador · UNEMI · UTN).
 
@@ -23,7 +23,7 @@ Explore interactive case studies in **Network Analysis & Big Data (FLACSO Ecuado
 
 ### 📚 Open Science & Replication Repositories
 
-* **Big Five Personality, Social Desirability & Anxiety ($N = 277$):** [Zenodo Preprint (DOI: 10.5281/zenodo.24615509)](https://doi.org/10.5281/zenodo.24615509) · [GitHub Replication Suite](https://github.com/alexandericastro/utn-bfq-anxiety-study)
+* **UTN Thesis (2022) & Big Five / Anxiety Open-Science Reanalysis ($N = 277$):** [Verified Data Portal (ES / PT-BR / EN)](https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/) · [UTN Repository Handle](http://repositorio.utn.edu.ec/handle/123456789/12800) · [Zenodo Concept DOI (10.5281/zenodo.24615508)](https://doi.org/10.5281/zenodo.24615508) · [GitHub Replication Suite](https://github.com/alexandericastro/utn-bfq-anxiety-study)
 * **Longitudinal Discord Peer-Support Network Analysis (216,206 messages, FLACSO Ecuador):** [GitHub Replication Repo](https://github.com/alexandericastro/flacso-discord-network-analysis)
 
 ---
