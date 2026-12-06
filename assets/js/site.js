@@ -220,6 +220,7 @@
   function cancelFlashes() {
     document.querySelectorAll('[data-flashing="1"]').forEach(function (btn) {
       if (btn._flashTimer) { clearTimeout(btn._flashTimer); btn._flashTimer = null; }
+      if (btn._origHtml !== undefined) { btn.innerHTML = btn._origHtml; delete btn._origHtml; }
       btn.classList.remove('is-copied');
       btn.style.minWidth = '';
       btn.dataset.flashing = '0';
@@ -291,17 +292,22 @@
 
   function flashButton(btn, isDownload) {
     if (!btn || btn.dataset.flashing === '1') return;
-    var orig = btn.textContent;
+    var isIcon = btn.hasAttribute('data-copy-icon');
+    var orig = isIcon ? btn.innerHTML : btn.textContent;
+    if (isIcon) btn._origHtml = orig;
     var lang = getLang();
     btn.dataset.flashing = '1';
     btn.classList.add('is-copied');
-    if (isDownload) {
+    if (isIcon) {
+      btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+    } else if (isDownload) {
       btn.textContent = lang === 'en' ? '✓ Downloaded' : (lang === 'pt' ? '✓ Baixado' : '✓ Descargado');
     } else {
       btn.textContent = lang === 'en' ? '✓ Copied' : '✓ Copiado';
     }
     btn._flashTimer = setTimeout(function () {
-      btn.textContent = orig;
+      if (isIcon) { btn.innerHTML = orig; delete btn._origHtml; }
+      else btn.textContent = orig;
       btn.classList.remove('is-copied');
       btn.dataset.flashing = '0';
       btn._flashTimer = null;
