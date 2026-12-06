@@ -1,12 +1,24 @@
-/* Shared zero-dependency interactions:
+/* Shared zero-dependency site engine:
    - Bulletproof Dark/Light theme toggle via event delegation + storage sync
+   - Global ES / EN / PT language engine (persisted via localStorage)
    - Accessible Mobile Drawer (button, backdrop, Escape, resize auto-close)
-   - Citation tabs, 1-click Copy, Expand/Collapse all <details>, Sticky TOC scroll-spy */
+   - Citation tabs, 1-click Copy, Expand/Collapse all <details>, Print CV, Sticky TOC scroll-spy */
 (function () {
   var THEME_KEY = 'site-theme';
+  var LANG_KEY = 'site-lang';
 
   function getTheme() {
     return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  }
+
+  function getLang() {
+    var attr = document.documentElement.dataset.siteLang;
+    if (attr === 'es' || attr === 'en' || attr === 'pt') return attr;
+    try {
+      var saved = localStorage.getItem(LANG_KEY);
+      if (saved === 'es' || saved === 'en' || saved === 'pt') return saved;
+    } catch (e) {}
+    return 'es';
   }
 
   function syncThemeUI(theme) {
@@ -14,15 +26,18 @@
     document.documentElement.dataset.theme = theme;
     document.documentElement.style.colorScheme = theme;
     var meta = document.getElementById('meta-theme-color') || document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', isDark ? '#121314' : '#FAF9F6');
+    if (meta) meta.setAttribute('content', isDark ? '#111315' : '#FAF9F6');
+
+    var lang = getLang();
+    var lblDark = lang === 'en' ? 'Dark' : (lang === 'pt' ? 'Escuro' : 'Oscuro');
+    var lblLight = lang === 'en' ? 'Light' : (lang === 'pt' ? 'Claro' : 'Claro');
 
     document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
       btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
-      btn.setAttribute('title', isDark ? 'Cambiar a tema claro / Light mode' : 'Cambiar a tema oscuro / Dark mode');
       var icon = btn.querySelector('.theme-icon');
       var lbl = btn.querySelector('.theme-lbl');
       if (icon) icon.textContent = isDark ? '☀' : '☾';
-      if (lbl) lbl.textContent = isDark ? 'Claro' : 'Oscuro';
+      if (lbl) lbl.textContent = isDark ? lblLight : lblDark;
     });
   }
 
@@ -32,22 +47,80 @@
     syncThemeUI(next);
   }
 
+  /* Global shared nav & common labels in ES / EN / PT */
+  var COMMON_I18N = {
+    es: {
+      navBio: 'Biografía', navPub: 'Publicaciones', navData: 'Datos y Código', navPort: 'Portafolio y CV',
+      drawerTitle: 'Navegación', drawerLang: 'Idioma', drawerQuick: 'Acceso directo',
+      copyEmail: 'Copiar correo', copiedEmail: 'Correo copiado: alex.imba95@gmail.com',
+      printCv: 'Imprimir / Guardar CV (PDF)'
+    },
+    en: {
+      navBio: 'Biography', navPub: 'Publications', navData: 'Data & Code', navPort: 'Portfolio & CV',
+      drawerTitle: 'Navigation', drawerLang: 'Language', drawerQuick: 'Quick links',
+      copyEmail: 'Copy email', copiedEmail: 'Email copied: alex.imba95@gmail.com',
+      printCv: 'Print / Save CV (PDF)'
+    },
+    pt: {
+      navBio: 'Biografia', navPub: 'Publicações', navData: 'Dados e Código', navPort: 'Portfólio e CV',
+      drawerTitle: 'Navegação', drawerLang: 'Idioma', drawerQuick: 'Acesso direto',
+      copyEmail: 'Copiar e-mail', copiedEmail: 'E-mail copiado: alex.imba95@gmail.com',
+      printCv: 'Imprimir / Salvar CV (PDF)'
+    }
+  };
+
+  function applyLang(lang, save) {
+    if (lang !== 'es' && lang !== 'en' && lang !== 'pt') lang = 'es';
+    document.documentElement.dataset.siteLang = lang;
+    if (!document.documentElement.hasAttribute('data-fixed-lang')) {
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+    }
+    if (save) {
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+    }
+
+    /* Update button active states */
+    document.querySelectorAll('[data-set-lang]').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-set-lang') === lang);
+    });
+
+    /* Apply common dictionary + optional per-page window.PAGE_I18N */
+    var common = COMMON_I18N[lang] || COMMON_I18N.es;
+    var pageDict = (window.PAGE_I18N && window.PAGE_I18N[lang]) ? window.PAGE_I18N[lang] : null;
+
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var val = (pageDict && pageDict[key] !== undefined) ? pageDict[key] : common[key];
+      if (val !== undefined) {
+        if (el.hasAttribute('data-i18n-html')) el.innerHTML = val;
+        else el.textContent = val;
+      }
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n-placeholder');
+      var val = (pageDict && pageDict[key] !== undefined) ? pageDict[key] : common[key];
+      if (val !== undefined) el.setAttribute('placeholder', val);
+    });
+
+    syncThemeUI(getTheme());
+    if (typeof window.onSiteLangChange === 'function') {
+      window.onSiteLangChange(lang);
+    }
+  }
+
   function showToast(msg) {
     var el = document.getElementById('toast');
     if (!el) return;
     el.textContent = msg;
     el.classList.add('show');
     clearTimeout(window.__siteToastTimer);
-    window.__siteToastTimer = setTimeout(function () {
-      el.classList.remove('show');
-    }, 2000);
+    window.__siteToastTimer = setTimeout(function () { el.classList.remove('show'); }, 2000);
   }
 
   function copyString(text, msg) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () {
-        showToast(msg);
-      }).catch(function () { fallbackCopy(text, msg); });
+      navigator.clipboard.writeText(text).then(function () { showToast(msg); }).catch(function () { fallbackCopy(text, msg); });
     } else {
       fallbackCopy(text, msg);
     }
@@ -65,7 +138,6 @@
     showToast(msg);
   }
 
-  /* Mobile Drawer Helpers */
   function setDrawer(open) {
     var drawer = document.getElementById('mobile-drawer');
     var backdrop = document.getElementById('drawer-backdrop');
@@ -78,12 +150,16 @@
     document.body.style.overflow = open ? 'hidden' : '';
   }
 
-  /* Global Event Delegation — impossible to miss bindings */
+  /* Global Event Delegation */
   document.addEventListener('click', function (e) {
     var themeBtn = e.target.closest('[data-theme-toggle]');
-    if (themeBtn) {
+    if (themeBtn) { e.preventDefault(); toggleTheme(); return; }
+
+    var langBtn = e.target.closest('[data-set-lang]');
+    if (langBtn) {
       e.preventDefault();
-      toggleTheme();
+      applyLang(langBtn.getAttribute('data-set-lang'), true);
+      if (langBtn.classList.contains('drawer-lang-btn')) setDrawer(false);
       return;
     }
 
@@ -100,6 +176,9 @@
       setDrawer(false);
       return;
     }
+
+    var printBtn = e.target.closest('[data-print-page]');
+    if (printBtn) { e.preventDefault(); window.print(); return; }
 
     var citeTab = e.target.closest('[data-cite-target]');
     if (citeTab) {
@@ -118,18 +197,16 @@
 
     var copyBtn = e.target.closest('[data-copy-target]');
     if (copyBtn) {
-      var id = copyBtn.getAttribute('data-copy-target');
-      var src = document.getElementById(id);
-      if (src) {
-        var msg = copyBtn.getAttribute('data-copied-msg') || 'Copiado';
-        copyString(src.textContent.trim(), msg);
-      }
+      var src = document.getElementById(copyBtn.getAttribute('data-copy-target'));
+      if (src) copyString(src.textContent.trim(), copyBtn.getAttribute('data-copied-msg') || 'Copiado');
       return;
     }
 
     var copyLit = e.target.closest('[data-copy-text]');
     if (copyLit) {
-      copyString(copyLit.getAttribute('data-copy-text'), copyLit.getAttribute('data-copied-msg') || 'Copiado');
+      var lang = getLang();
+      var fallbackMsg = COMMON_I18N[lang].copiedEmail;
+      copyString(copyLit.getAttribute('data-copy-text'), copyLit.getAttribute('data-copied-msg') || fallbackMsg);
       return;
     }
 
@@ -157,8 +234,9 @@
   }
 
   window.addEventListener('storage', function (e) {
-    if (e.key === THEME_KEY && (e.newValue === 'dark' || e.newValue === 'light')) {
-      syncThemeUI(e.newValue);
+    if (e.key === THEME_KEY && (e.newValue === 'dark' || e.newValue === 'light')) syncThemeUI(e.newValue);
+    if (e.key === LANG_KEY && (e.newValue === 'es' || e.newValue === 'en' || e.newValue === 'pt')) {
+      if (!document.documentElement.hasAttribute('data-fixed-lang')) applyLang(e.newValue, false);
     }
   });
 
@@ -167,16 +245,18 @@
   });
 
   function init() {
-    syncThemeUI(getTheme());
+    if (document.documentElement.hasAttribute('data-fixed-lang')) {
+      syncThemeUI(getTheme());
+    } else {
+      applyLang(getLang(), false);
+    }
 
-    /* Sticky TOC Scroll-Spy */
     var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc-desktop a[href^="#"]'));
     if (tocLinks.length && 'IntersectionObserver' in window) {
       var map = {};
       tocLinks.forEach(function (a) {
-        var id = a.getAttribute('href').slice(1);
-        var sec = document.getElementById(id);
-        if (sec) map[id] = { link: a, el: sec };
+        var sec = document.getElementById(a.getAttribute('href').slice(1));
+        if (sec) map[sec.id] = { link: a, el: sec };
       });
       var obs = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {

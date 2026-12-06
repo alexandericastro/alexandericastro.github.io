@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portafolio UX Research &amp; Civic Tech — Alexander Imbaquingo</title>
-  <meta name="description" content="Casos de estudio aplicados en UX Research de métodos mixtos, operaciones EdTech y tecnología cívica (Oppia Foundation, Children International, MIES Ecuador y Qhatu POS)." />
+  <title>Portafolio UX, Experiencia y CV — Alexander Imbaquingo</title>
+  <meta name="description" content="Portafolio aplicado, experiencia laboral y CV de Alexander Imbaquingo: UX Research de métodos mixtos (Oppia Foundation), tecnología cívica offline-first (Children International, MIES) y auditoría UX B2B (Qhatu POS)." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Alexander Imbaquingo" />
   <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
@@ -25,10 +25,10 @@
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
       var m = document.getElementById('meta-theme-color');
-      if (m) m.setAttribute('content', d ? '#121314' : '#FAF9F6');
+      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206b" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206c" />
 
   <script type="application/ld+json">
   {
@@ -36,7 +36,7 @@
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Biografía", "item": "https://alexandericastro.github.io/" },
-      { "@type": "ListItem", "position": 2, "name": "Portafolio UX", "item": "https://alexandericastro.github.io/portafolio/" }
+      { "@type": "ListItem", "position": 2, "name": "Portafolio y CV", "item": "https://alexandericastro.github.io/portafolio/" }
     ]
   }
   </script>
@@ -45,19 +45,24 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
-        <img src="/alexander-imbaquingo.jpg" width="28" height="28" alt="" class="brand-photo" />
-        <span class="notranslate" translate="no">Alexander I. Castro</span>
+        <img src="/alexander-imbaquingo.jpg" width="30" height="30" alt="" class="brand-photo" />
+        <span class="notranslate" translate="no">Alexander Imbaquingo</span>
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/">Biografía</a>
-        <a href="/publicaciones/">Publicaciones</a>
-        <a href="/datos/">Datos y Código</a>
+        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
-        <a href="/portafolio/" aria-current="page">Portafolio UX</a>
+        <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio y CV</a>
       </nav>
 
       <div class="header-controls">
+        <div class="lang-switch notranslate" translate="no" role="group" aria-label="Idioma">
+          <button type="button" class="active" data-set-lang="es">ES</button>
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="pt">PT</button>
+        </div>
         <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
           <span class="theme-icon" aria-hidden="true">☾</span>
           <span class="theme-lbl">Oscuro</span>
@@ -72,149 +77,329 @@
   <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menú móvil">
     <div class="drawer-head">
-      <span class="drawer-title">Navegación</span>
+      <span class="drawer-title" data-i18n="drawerTitle">Navegación</span>
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/">Biografía</a>
-      <a href="/publicaciones/">Publicaciones</a>
-      <a href="/datos/">Datos y Código</a>
-      <a href="/portafolio/" aria-current="page">Portafolio UX</a>
+      <a href="/" data-i18n="navBio">Biografía</a>
+      <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+      <a href="/datos/" data-i18n="navData">Datos y Código</a>
+      <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio y CV</a>
     </nav>
+    <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
+    <div class="drawer-nav">
+      <button type="button" class="drawer-lang-btn active" data-set-lang="es">Español (ES)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="en">English (EN)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="pt">Português (PT-BR)</button>
+    </div>
   </aside>
 
-  <main class="container-narrow">
-    <nav class="breadcrumb" aria-label="Ruta">
-      <a href="/">Biografía</a>
-      <span>/</span>
-      <span>Portafolio UX</span>
-    </nav>
+  <main>
+    <!-- BAND 1: CABECERA PORTAFOLIO & CV -->
+    <section class="band">
+      <div class="container-narrow">
+        <nav class="breadcrumb no-print" aria-label="Ruta">
+          <a href="/" data-i18n="navBio">Biografía</a>
+          <span>/</span>
+          <span data-i18n="navPort">Portafolio y CV</span>
+        </nav>
 
-    <p class="kicker">UX Research · Datos Conductuales · Civic Tech</p>
-    <h1>Portafolio profesional</h1>
-    <p>
-      Selección de proyectos aplicados en investigación UX de métodos mixtos, producto EdTech y automatización operativa en campo. Trabajo de forma nativa en español y a diario en inglés con equipos remotos distribuidos.
-    </p>
+        <p class="kicker" data-i18n="pKicker">UX Research · Datos Conductuales · Civic Tech · CV</p>
+        <h1 data-i18n="pTitle">Portafolio profesional y CV</h1>
+        <p data-i18n="pLead">
+          Casos de estudio aplicados en investigación UX de métodos mixtos, operaciones EdTech y automatización de campo, junto a mi experiencia laboral, stack técnico y currículo imprimible. Trabajo de forma nativa en español y a diario en inglés con equipos remotos distribuidos.
+        </p>
 
-    <div class="inline-links" style="margin-top:0.5rem;">
-      <button type="button" class="btn-sober btn-sober-primary" data-copy-text="alex.imba95@gmail.com" data-copied-msg="Correo copiado: alex.imba95@gmail.com">Copiar alex.imba95@gmail.com</button>
-      <a href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-      <a href="https://github.com/alexandericastro" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    </div>
-
-    <h2>Casos de estudio</h2>
-
-    <article class="case-row">
-      <span class="mono-tag">EdTech Global · 2026–Presente</span>
-      <h3 style="margin-top:0.35rem;">Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional</h3>
-      <div class="case-metrics">
-        <span>Rol: Co-Lead UX Research</span>
-        <span>Idioma: Inglés (remoto global)</span>
-        <span>Foco: Usabilidad y carga cognitiva</span>
-      </div>
-      <p>
-        Coliderazgo de operaciones de investigación UX para una plataforma educativa abierta: evaluación de usabilidad y carga cognitiva para estudiantes con conectividad limitada, junto a guías rápidas de incorporación para investigadores voluntarios.
-      </p>
-      <div class="case-grid-3">
-        <div class="case-col">
-          <h4>Restricción</h4>
-          <p>Alta rotación en equipos voluntarios y husos horarios asíncronos donde los hallazgos extensos no llegan a producto.</p>
-        </div>
-        <div class="case-col">
-          <h4>Decisión</h4>
-          <p>Guías rápidas de onboarding, documentación estructurada y síntesis ejecutivas breves alineadas con PM y Diseño UX.</p>
-        </div>
-        <div class="case-col">
-          <h4>Alternativa descartada</h4>
-          <p>Informes académicos largos que tardaban semanas en revisarse y quedaban sin acción en ingeniería.</p>
+        <div class="inline-links no-print">
+          <button type="button" class="btn-sober btn-sober-primary" data-print-page data-i18n="printCv">Imprimir / Guardar CV (PDF)</button>
+          <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-i18n="copyEmail">Copiar correo</button>
+          <a href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/alexandericastro" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
       </div>
-    </article>
+    </section>
 
-    <article class="case-row">
-      <span class="mono-tag">Civic Tech &amp; MEAL · 2024–2026</span>
-      <h3 style="margin-top:0.35rem;">Children International &amp; MIES Ecuador — Web App autogestionada y ETL offline-first</h3>
-      <div class="case-metrics">
-        <span>Cumplimiento: 30 % → 65 % (5 meses)</span>
-        <span>Alcance: +600 familias · 17 sectores</span>
-        <span>Stack: PWA · Loop/Sheets · EXIF/PDF</span>
-      </div>
-      <p>
-        Sustitución de cuellos de botella manuales en hojas de cálculo y mensajería mediante una aplicación web progresiva de enrutamiento por sectores, seguimiento centralizado y extracción automatizada de metadatos EXIF/GPS para reportes rurales.
-      </p>
-      <div class="pub-actions">
-        <a href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer">Demo PWA en vivo (TerritoryOps) ↗</a>
-        <a href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer">Código en GitHub ↗</a>
-      </div>
-      <div class="case-grid-3">
-        <div class="case-col">
-          <h4>Restricción</h4>
-          <p>Registro manual de más de 600 familias en 17 grupos y reportes fotográficos rurales desconectados sin señal estable.</p>
+    <!-- BAND 2 (TINTED): CASOS DE ESTUDIO -->
+    <section class="band band-alt" aria-labelledby="h-casos">
+      <div class="container-narrow">
+        <div class="section-heading">
+          <h2 id="h-casos" data-i18n="hCases">Casos de estudio seleccionados</h2>
         </div>
-        <div class="case-col">
-          <h4>Decisión</h4>
-          <p>Herramienta web ligera de autogestión por sector, tablero auditable unificado y pipeline EXIF/PDF offline-first.</p>
-        </div>
-        <div class="case-col">
-          <h4>Alternativa descartada</h4>
-          <p>Esperar contrataciones TI de varios meses desconectadas de la operación rural sin conectividad.</p>
-        </div>
-      </div>
-    </article>
 
-    <article class="case-row">
-      <span class="mono-tag">B2B Retail UX · Quito</span>
-      <h3 style="margin-top:0.35rem;">Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal offline-first</h3>
-      <div class="case-metrics">
-        <span>Entregable: Auditoría de 43 láminas</span>
-        <span>Dispositivo: Tablet POS B2B</span>
-        <span>Foco: Sincronización y «fiado»</span>
-      </div>
-      <p>
-        Evaluación heurística integral de flujos de cobro en tablet para microcomercios latinoamericanos: diagnóstico de caídas de sincronización offline/online y definición de reglas de negocio para un módulo de crédito informal.
-      </p>
-      <div class="case-grid-3">
-        <div class="case-col">
-          <h4>Restricción</h4>
-          <p>Internet inestable en tiendas de barrio y dependencia del crédito informal que el software POS tradicional omite.</p>
-        </div>
-        <div class="case-col">
-          <h4>Decisión</h4>
-          <p>Aislamiento de puntos de fallo de sincronización y diseño de flujos rápidos de pocos toques con trazabilidad de saldos.</p>
-        </div>
-        <div class="case-col">
-          <h4>Alternativa descartada</h4>
-          <p>Flujos rígidos 100 % en la nube que devolvían a los comerciantes al cuaderno de papel ante cualquier corte.</p>
-        </div>
-      </div>
-    </article>
+        <article class="surface-block surface-accent">
+          <span class="mono-tag">EdTech Global · 2026–Presente</span>
+          <h3 style="margin-top:0.35rem;" data-i18n="c1t">Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional</h3>
+          <div class="case-metrics">
+            <span>Co-Lead UX Research</span>
+            <span data-i18n="c1m2">Remoto global (Inglés)</span>
+            <span data-i18n="c1m3">Usabilidad y carga cognitiva</span>
+          </div>
+          <p data-i18n="c1d">
+            Coliderazgo de operaciones de investigación UX para una plataforma educativa abierta: evaluación de usabilidad y carga cognitiva para estudiantes con conectividad limitada, junto a guías rápidas de incorporación para investigadores voluntarios.
+          </p>
+          <div class="case-grid-3">
+            <div class="case-col">
+              <h4 data-i18n="lblC">Restricción</h4>
+              <p data-i18n="c1r1">Alta rotación en equipos voluntarios y husos horarios asíncronos donde los reportes extensos no llegan a producto.</p>
+            </div>
+            <div class="case-col">
+              <h4 data-i18n="lblD">Decisión</h4>
+              <p data-i18n="c1r2">Guías rápidas de onboarding, documentación estructurada y síntesis ejecutivas breves alineadas con PM y Diseño UX.</p>
+            </div>
+            <div class="case-col">
+              <h4 data-i18n="lblX">Descartado</h4>
+              <p data-i18n="c1r3">Informes académicos largos que tardaban semanas en revisarse y quedaban sin acción en ingeniería.</p>
+            </div>
+          </div>
+        </article>
 
-    <h2>Trayectoria operativa</h2>
-    <ul class="plain-list">
-      <li><strong>Oppia Foundation</strong> <span class="mono" style="font-size:0.8rem;color:var(--text-muted);">(2026–Presente)</span> — Co-Lead, UX Research (remoto, inglés).</li>
-      <li><strong>Children International</strong> <span class="mono" style="font-size:0.8rem;color:var(--text-muted);">(Dic. 2025–May. 2026)</span> — Oficial de Campo y Monitoreo Operativo MEAL (Dynamics 365, KoboToolbox, +600 familias).</li>
-      <li><strong>MIES Ecuador</strong> <span class="mono" style="font-size:0.8rem;color:var(--text-muted);">(Jun. 2024–Oct. 2025)</span> — Monitoreo territorial y automatización ETL / EXIF.</li>
-      <li><strong>UNICEF Bolivia (UNV) &amp; MINTEL</strong> <span class="mono" style="font-size:0.8rem;color:var(--text-muted);">(2023–2025)</span> — Gestión de información humanitaria y coordinación de 19 Puntos Digitales rurales.</li>
-    </ul>
+        <article class="surface-block">
+          <span class="mono-tag">Civic Tech &amp; MEAL · 2024–2026</span>
+          <h3 style="margin-top:0.35rem;" data-i18n="c2t">Children International &amp; MIES Ecuador — Web App autogestionada y ETL offline-first</h3>
+          <div class="case-metrics">
+            <span data-i18n="c2m1">Cumplimiento: 30 % → 65 % (5 meses)</span>
+            <span data-i18n="c2m2">+600 familias · 17 sectores</span>
+            <span>PWA · Loop/Sheets · EXIF/PDF</span>
+          </div>
+          <p data-i18n="c2d">
+            Sustitución de cuellos de botella manuales en hojas de cálculo y mensajería mediante una aplicación web progresiva de enrutamiento por sectores, seguimiento centralizado y extracción automatizada de metadatos EXIF/GPS para reportes rurales.
+          </p>
+          <div class="pub-actions no-print">
+            <a href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" data-i18n="c2l1">Demo PWA en vivo (TerritoryOps) ↗</a>
+            <a href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer" data-i18n="c2l2">Código en GitHub ↗</a>
+          </div>
+          <div class="case-grid-3">
+            <div class="case-col">
+              <h4 data-i18n="lblC">Restricción</h4>
+              <p data-i18n="c2r1">Registro manual de más de 600 familias en 17 grupos y reportes fotográficos rurales sin señal estable.</p>
+            </div>
+            <div class="case-col">
+              <h4 data-i18n="lblD">Decisión</h4>
+              <p data-i18n="c2r2">Web app de autogestión por sector, tablero auditable unificado y pipeline EXIF/PDF offline-first.</p>
+            </div>
+            <div class="case-col">
+              <h4 data-i18n="lblX">Descartado</h4>
+              <p data-i18n="c2r3">Esperar contrataciones TI de varios meses desconectadas de la operación rural sin conectividad.</p>
+            </div>
+          </div>
+        </article>
 
-    <div class="editorial-note">
-      <strong>Rigor metodológico y producción científica:</strong> consulta mis tesis, preprints abiertos y datasets reproducibles en <a href="/publicaciones/">Publicaciones →</a> y <a href="/datos/">Datos y Código →</a>.
-    </div>
+        <article class="surface-block">
+          <span class="mono-tag">B2B Retail UX · Quito</span>
+          <h3 style="margin-top:0.35rem;" data-i18n="c3t">Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal</h3>
+          <div class="case-metrics">
+            <span data-i18n="c3m1">Auditoría de 43 láminas</span>
+            <span>Tablet POS B2B</span>
+            <span data-i18n="c3m3">Sincronización y «fiado»</span>
+          </div>
+          <p data-i18n="c3d">
+            Evaluación heurística integral de flujos de cobro en tablet para microcomercios latinoamericanos: diagnóstico de caídas de sincronización offline/online y definición de reglas de negocio para un módulo de crédito informal.
+          </p>
+          <div class="case-grid-3">
+            <div class="case-col">
+              <h4 data-i18n="lblC">Restricción</h4>
+              <p data-i18n="c3r1">Internet inestable en tiendas de barrio y dependencia del crédito informal que el software POS tradicional ignora.</p>
+            </div>
+            <div class="case-col">
+              <h4 data-i18n="lblD">Decisión</h4>
+              <p data-i18n="c3r2">Aislamiento de puntos de fallo de sincronización y flujos rápidos de pocos toques con trazabilidad de saldos.</p>
+            </div>
+            <div class="case-col">
+              <h4 data-i18n="lblX">Descartado</h4>
+              <p data-i18n="c3r3">Flujos rígidos 100 % en la nube que devolvían a los comerciantes al cuaderno de papel ante cortes de red.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BAND 3: EXPERIENCIA LABORAL (CV) -->
+    <section class="band" aria-labelledby="h-exp">
+      <div class="container-narrow">
+        <div class="section-heading">
+          <h2 id="h-exp" data-i18n="hExp">Experiencia profesional (CV)</h2>
+        </div>
+
+        <ul class="edu-list">
+          <li class="edu-item">
+            <div>
+              <div class="edu-deg">Oppia Foundation — Co-Lead, UX Research</div>
+              <div class="edu-inst" data-i18n="ex1">Pruebas de usabilidad, operaciones de investigación (ResearchOps) y onboarding en inglés para plataforma EdTech global.</div>
+            </div>
+            <span class="edu-meta">2026 – Presente</span>
+          </li>
+          <li class="edu-item">
+            <div>
+              <div class="edu-deg">Children International — Field Officer &amp; MEAL Operations</div>
+              <div class="edu-inst" data-i18n="ex2">Gestión de datos en Dynamics 365 y KoboToolbox (+600 familias, 17 sectores); despliegue de app autogestionada y mejora de cumplimiento del 30 % al 65 %.</div>
+            </div>
+            <span class="edu-meta">Dic. 2025 – May. 2026</span>
+          </li>
+          <li class="edu-item">
+            <div>
+              <div class="edu-deg">MIES Ecuador — Monitoreo de Campo y Datos Operativos</div>
+              <div class="edu-inst" data-i18n="ex3">Observación en territorio rural combinada con flujos ETL automatizados y extracción EXIF/GPS para reducir carga manual de reportes.</div>
+            </div>
+            <span class="edu-meta">Jun. 2024 – Oct. 2025</span>
+          </li>
+          <li class="edu-item">
+            <div>
+              <div class="edu-deg">UNICEF Bolivia (UNV) &amp; MINTEL Ecuador</div>
+              <div class="edu-inst" data-i18n="ex4">Matrices de gestión de información humanitaria (UNICEF) y coordinación de 19 Puntos Digitales rurales para más de 130 estudiantes (MINTEL).</div>
+            </div>
+            <span class="edu-meta">2023 – 2025</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BAND 4 (TINTED): STACK TÉCNICO, MÉTODOS E IDIOMAS -->
+    <section class="band band-alt band-last" aria-labelledby="h-skills">
+      <div class="container-narrow">
+        <div class="section-heading">
+          <h2 id="h-skills" data-i18n="hSkills">Herramientas, métodos e idiomas</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="surface-block">
+            <h3 data-i18n="sk1t">Datos y analítica</h3>
+            <p style="font-size:0.9rem;">Python (Pandas, SciPy, scikit-learn, Matplotlib), R, SQL, SPSS, Power BI, Dynamics 365, KoboToolbox, Git/GitHub, ETL offline-first.</p>
+          </div>
+          <div class="surface-block">
+            <h3 data-i18n="sk2t">UX Research y ciencia conductual</h3>
+            <p style="font-size:0.9rem;" data-i18n="sk2d">Pruebas de usabilidad, descubrimiento mixto, investigación contextual en campo, evaluación heurística, psicometría (α/ω, regresión, Bootstrap) y diseño experimental.</p>
+          </div>
+        </div>
+
+        <div class="editorial-note no-print" style="margin-top:1.5rem;">
+          <strong data-i18n="ctaAcadT">Producción científica y datos abiertos:</strong>
+          <span data-i18n="ctaAcadB" data-i18n-html="1"> consulta mis tesis, preprints y datasets FAIR en <a href="/publicaciones/">Publicaciones →</a> y <a href="/datos/">Datos y Código →</a>.</span>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer no-print">
     <div class="container-narrow footer-inner">
       <span>© 2022–2026 Alexander Imbaquingo · Ecuador</span>
       <div class="footer-links">
-        <a href="/">Biografía</a>
-        <a href="/publicaciones/">Publicaciones</a>
-        <a href="/datos/">Datos</a>
+        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>
       </div>
     </div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
-  <script src="/assets/js/site.js?v=20261206"></script>
+  <script>
+    window.PAGE_I18N = {
+      es: {
+        pKicker: 'UX Research · Datos Conductuales · Civic Tech · CV',
+        pTitle: 'Portafolio profesional y CV',
+        pLead: 'Casos de estudio aplicados en investigación UX de métodos mixtos, operaciones EdTech y automatización de campo, junto a mi experiencia laboral, stack técnico y currículo imprimible. Trabajo de forma nativa en español y a diario en inglés con equipos remotos distribuidos.',
+        hCases: 'Casos de estudio seleccionados',
+        lblC: 'Restricción', lblD: 'Decisión', lblX: 'Descartado',
+        c1t: 'Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional',
+        c1m2: 'Remoto global (Inglés)', c1m3: 'Usabilidad y carga cognitiva',
+        c1d: 'Coliderazgo de operaciones de investigación UX para una plataforma educativa abierta: evaluación de usabilidad y carga cognitiva para estudiantes con conectividad limitada, junto a guías rápidas de incorporación para investigadores voluntarios.',
+        c1r1: 'Alta rotación en equipos voluntarios y husos horarios asíncronos donde los reportes extensos no llegan a producto.',
+        c1r2: 'Guías rápidas de onboarding, documentación estructurada y síntesis ejecutivas breves alineadas con PM y Diseño UX.',
+        c1r3: 'Informes académicos largos que tardaban semanas en revisarse y quedaban sin acción en ingeniería.',
+        c2t: 'Children International & MIES Ecuador — Web App autogestionada y ETL offline-first',
+        c2m1: 'Cumplimiento: 30 % → 65 % (5 meses)', c2m2: '+600 familias · 17 sectores',
+        c2d: 'Sustitución de cuellos de botella manuales en hojas de cálculo y mensajería mediante una aplicación web progresiva de enrutamiento por sectores, seguimiento centralizado y extracción automatizada de metadatos EXIF/GPS para reportes rurales.',
+        c2l1: 'Demo PWA en vivo (TerritoryOps) ↗', c2l2: 'Código en GitHub ↗',
+        c2r1: 'Registro manual de más de 600 familias en 17 grupos y reportes fotográficos rurales sin señal estable.',
+        c2r2: 'Web app de autogestión por sector, tablero auditable unificado y pipeline EXIF/PDF offline-first.',
+        c2r3: 'Esperar contrataciones TI de varios meses desconectadas de la operación rural sin conectividad.',
+        c3t: 'Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal',
+        c3m1: 'Auditoría de 43 láminas', c3m3: 'Sincronización y «fiado»',
+        c3d: 'Evaluación heurística integral de flujos de cobro en tablet para microcomercios latinoamericanos: diagnóstico de caídas de sincronización offline/online y definición de reglas de negocio para un módulo de crédito informal.',
+        c3r1: 'Internet inestable en tiendas de barrio y dependencia del crédito informal que el software POS tradicional ignora.',
+        c3r2: 'Aislamiento de puntos de fallo de sincronización y flujos rápidos de pocos toques con trazabilidad de saldos.',
+        c3r3: 'Flujos rígidos 100 % en la nube que devolvían a los comerciantes al cuaderno de papel ante cortes de red.',
+        hExp: 'Experiencia profesional (CV)',
+        ex1: 'Pruebas de usabilidad, operaciones de investigación (ResearchOps) y onboarding en inglés para plataforma EdTech global.',
+        ex2: 'Gestión de datos en Dynamics 365 y KoboToolbox (+600 familias, 17 sectores); despliegue de app autogestionada y mejora de cumplimiento del 30 % al 65 %.',
+        ex3: 'Observación en territorio rural combinada con flujos ETL automatizados y extracción EXIF/GPS para reducir carga manual de reportes.',
+        ex4: 'Matrices de gestión de información humanitaria (UNICEF) y coordinación de 19 Puntos Digitales rurales para más de 130 estudiantes (MINTEL).',
+        hSkills: 'Herramientas, métodos e idiomas', sk1t: 'Datos y analítica', sk2t: 'UX Research y ciencia conductual',
+        sk2d: 'Pruebas de usabilidad, descubrimiento mixto, investigación contextual en campo, evaluación heurística, psicometría (α/ω, regresión, Bootstrap) y diseño experimental.',
+        ctaAcadT: 'Producción científica y datos abiertos:',
+        ctaAcadB: ' consulta mis tesis, preprints y datasets FAIR en <a href="/publicaciones/">Publicaciones →</a> y <a href="/datos/">Datos y Código →</a>.'
+      },
+      en: {
+        pKicker: 'UX Research · Behavioral Data · Civic Tech · CV',
+        pTitle: 'Applied Portfolio & CV',
+        pLead: 'Applied case studies in mixed-methods UX research, EdTech operations, and field automation, paired with work history, technical stack, and a printable CV. Native Spanish speaker collaborating daily in English with distributed teams.',
+        hCases: 'Selected Case Studies',
+        lblC: 'Constraint', lblD: 'Decision', lblX: 'Rejected',
+        c1t: 'Oppia Foundation — Scaling Mixed-Methods UX Research & ResearchOps',
+        c1m2: 'Global Remote (English)', c1m3: 'Usability & cognitive load',
+        c1d: 'Co-leading UX Research operations for a global open-source EdTech platform: usability and cognitive-load studies for low-connectivity learners plus contributor onboarding playbooks.',
+        c1r1: 'High volunteer turnover and async time zones where heavyweight academic reports stall product decisions.',
+        c1r2: 'Quick-start contributor guides, structured documentation, and decision-ready briefs aligned with PM and UX Design.',
+        c1r3: 'Long academic decks that took weeks to review and went unread by engineering leads.',
+        c2t: 'Children International & MIES Ecuador — Self-Service Field PWA & Offline-First ETL',
+        c2m1: 'Compliance: 30% → 65% (5 months)', c2m2: '600+ families · 17 sectors',
+        c2d: 'Replaced manual spreadsheet and messaging bottlenecks with a self-service sector routing web app, centralized tracking, and automated EXIF/GPS photo-to-PDF compliance reporting.',
+        c2l1: 'Live PWA Demo (TerritoryOps) ↗', c2l2: 'GitHub Code ↗',
+        c2r1: 'Manual onboarding of 600+ families across 17 groups and rural photo compliance reports without reliable connectivity.',
+        c2r2: 'Self-service routing web app, unified auditable tracker, and offline-first EXIF/PDF pipeline.',
+        c2r3: 'Multi-month IT procurement disconnected from rural offline realities.',
+        c3t: 'Qhatu POS — 43-Slide Heuristic Audit & Informal Retail Credit UX',
+        c3m1: '43-slide audit', c3m3: 'Offline sync & informal credit',
+        c3d: 'End-to-end heuristic audit of tablet checkout flows for Latin American micro-retailers: diagnosing offline/online sync drop-offs and defining product rules for an informal credit module.',
+        c3r1: 'Unstable store connectivity and reliance on informal credit ("fiado") ignored by standard POS software.',
+        c3r2: 'Pinpointed sync failure states and designed low-tap digital workflows with transparent balance tracking.',
+        c3r3: 'Rigid cloud-only checkout flows that pushed merchants back to paper notebooks.',
+        hExp: 'Work Experience (CV)',
+        ex1: 'Leading usability testing, ResearchOps, and contributor onboarding documentation in English for a global EdTech platform.',
+        ex2: 'Managed Dynamics 365 & KoboToolbox data for 600+ families across 17 sectors; shipped self-service routing lifting compliance from 30% to 65%.',
+        ex3: 'Paired rural field observation with automated ETL and EXIF/GPS metadata extraction to cut manual reporting overhead.',
+        ex4: 'Humanitarian information management matrices (UNICEF) and coordination of 19 rural Digital Points serving 130+ learners (MINTEL).',
+        hSkills: 'Tools, Methods & Languages', sk1t: 'Data & Analytics', sk2t: 'UX Research & Behavioral Science',
+        sk2d: 'Usability testing, mixed-methods discovery, contextual field inquiry, heuristic evaluation, psychometrics (α/ω, regression, Bootstrap), and experimental design.',
+        ctaAcadT: 'Scientific Output & Open Data:',
+        ctaAcadB: ' browse my theses, open preprints, and FAIR datasets in <a href="/publicaciones/">Publications →</a> and <a href="/datos/">Data & Code →</a>.'
+      },
+      pt: {
+        pKicker: 'UX Research · Dados Comportamentais · Civic Tech · CV',
+        pTitle: 'Portfólio Profissional e CV',
+        pLead: 'Estudos de caso aplicados em pesquisa UX de métodos mistos, operações EdTech e automação em campo, junto com minha experiência, stack técnico e currículo imprimível. Espanhol nativo e colaboração diária em inglês.',
+        hCases: 'Estudos de caso selecionados',
+        lblC: 'Restrição', lblD: 'Decisão', lblX: 'Descartado',
+        c1t: 'Oppia Foundation — Escala de UX Research e ResearchOps em equipe global',
+        c1m2: 'Remoto global (Inglês)', c1m3: 'Usabilidade e carga cognitiva',
+        c1d: 'Coliderança de operações de pesquisa UX em plataforma EdTech aberta: estudos de usabilidade e carga cognitiva em baixa conectividade e guias rápidos de integração.',
+        c1r1: 'Alta rotatividade em equipes voluntárias e fusos assíncronos onde relatórios extensos travam decisões.',
+        c1r2: 'Guias rápidos de onboarding e sínteses executivas alinhadas com PM e Design UX.',
+        c1r3: 'Relatórios acadêmicos longos que levavam semanas para revisão.',
+        c2t: 'Children International & MIES Equador — Web App autogestionada e ETL offline-first',
+        c2m1: 'Conformidade: 30% → 65% (5 meses)', c2m2: '+600 famílias · 17 setores',
+        c2d: 'Substituição de planilhas manuais por PWA de roteamento por setores, monitoramento centralizado e extração automatizada de metadados EXIF/GPS.',
+        c2l1: 'Demo PWA ao vivo (TerritoryOps) ↗', c2l2: 'Código no GitHub ↗',
+        c2r1: 'Cadastro manual de +600 famílias em 17 grupos e relatórios fotográficos rurais sem sinal estável.',
+        c2r2: 'App de autoatendimento por setor, painel auditável e pipeline EXIF/PDF offline-first.',
+        c2r3: 'Contratações lentas de TI desconectadas da realidade rural sem internet.',
+        c3t: 'Qhatu POS — Auditoria heurística (43 telas) e crédito informal',
+        c3m1: 'Auditoria de 43 lâminas', c3m3: 'Sync offline e crédito informal',
+        c3d: 'Avaliação heurística de fluxos de caixa em tablet para microcomércios latino-americanos, diagnosticando falhas de sincronização e regras para crédito informal.',
+        c3r1: 'Internet instável no varejo de bairro e dependência do crédito informal ignorado por softwares POS.',
+        c3r2: 'Isolamento de falhas de sincronização e fluxos rápidos com rastreabilidade clara de saldos.',
+        c3r3: 'Fluxos rígidos 100% em nuvem que devolviam os comerciantes ao caderno.',
+        hExp: 'Experiência profissional (CV)',
+        ex1: 'Liderança de testes de usabilidade, ResearchOps e documentação de onboarding em inglês para plataforma EdTech global.',
+        ex2: 'Gestão de dados em Dynamics 365 e KoboToolbox (+600 famílias, 17 setores); app autogestionada elevando conformidade de 30% para 65%.',
+        ex3: 'Observação em campo rural combinada com ETL automatizado e extração EXIF/GPS.',
+        ex4: 'Matrizes de gestão de informação humanitária (UNICEF) e coordenação de 19 Pontos Digitais rurais (MINTEL).',
+        hSkills: 'Ferramentas, métodos e idiomas', sk1t: 'Dados e analítica', sk2t: 'UX Research e ciência comportamental',
+        sk2d: 'Testes de usabilidade, descoberta mista, pesquisa contextual em campo, avaliação heurística e psicometria (α/ω, regressão, Bootstrap).',
+        ctaAcadT: 'Produção científica e dados abertos:',
+        ctaAcadB: ' consulte minhas teses, preprints e datasets FAIR em <a href="/publicaciones/">Publicações →</a> e <a href="/datos/">Dados e Código →</a>.'
+      }
+    };
+  </script>
+  <script src="/assets/js/site.js?v=20261206c"></script>
 </body>
 </html>

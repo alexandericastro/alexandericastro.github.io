@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Datos Abiertos y Código Reproducible — Jaime Alexander Imbaquingo Castro</title>
-  <meta name="description" content="Catálogo FAIR de conjuntos de datos anonimizados (0 PII) y código reproducible en Python: matriz BFQ de 132 ítems + escala Lie en universitarios en línea (N = 277, CC BY 4.0)." />
+  <title>Datos Abiertos y Código Reproducible — Alexander Imbaquingo</title>
+  <meta name="description" content="Catálogo FAIR de datos abiertos anonimizados (0 PII) y scripts reproducibles en Python: matriz BFQ de 132 ítems + escala Lie en universitarios en línea (N = 277, CC BY 4.0)." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Jaime Alexander Imbaquingo Castro" />
   <meta name="tdm-reservation" content="0" />
@@ -28,10 +28,10 @@
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
       var m = document.getElementById('meta-theme-color');
-      if (m) m.setAttribute('content', d ? '#121314' : '#FAF9F6');
+      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206b" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206c" />
 
   <script type="application/ld+json">
   {
@@ -48,7 +48,7 @@
         "@type": "Dataset",
         "@id": "https://alexandericastro.github.io/datos/#utn-bfq-277",
         "name": "Dataset abierto anonimizado Big Five Questionnaire (BFQ, 132 ítems + Escala Lie) en estudiantes nativos de educación superior en línea (UTN Ecuador, N = 277)",
-        "description": "Matriz empírica anonimizada (EST_001 a EST_277, 0 valores perdidos, 0 PII) con los 132 ítems del BFQ, escala de deseabilidad social Lie, variables sociodemográficas y 7 narrativas cualitativas de estresores académicos y cotidianos.",
+        "description": "Matriz empírica anonimizada (EST_001 a EST_277, 0 valores perdidos, 0 PII) con los 132 ítems del BFQ, escala de deseabilidad social Lie, variables sociodemográficas y 7 narrativas cualitativas.",
         "creator": { "@id": "https://alexandericastro.github.io/#person" },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "isAccessibleForFree": true,
@@ -70,19 +70,24 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="site-brand">
-        <img src="/alexander-imbaquingo.jpg" width="28" height="28" alt="" class="brand-photo" />
-        <span class="notranslate" translate="no">Alexander I. Castro</span>
+        <img src="/alexander-imbaquingo.jpg" width="30" height="30" alt="" class="brand-photo" />
+        <span class="notranslate" translate="no">Alexander Imbaquingo</span>
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
-        <a href="/">Biografía</a>
-        <a href="/publicaciones/">Publicaciones</a>
-        <a href="/datos/" aria-current="page">Datos y Código</a>
+        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
         <span class="nav-sep" aria-hidden="true"></span>
-        <a href="/portafolio/">Portafolio UX</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
       </nav>
 
       <div class="header-controls">
+        <div class="lang-switch notranslate" translate="no" role="group" aria-label="Idioma">
+          <button type="button" class="active" data-set-lang="es">ES</button>
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="pt">PT</button>
+        </div>
         <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
           <span class="theme-icon" aria-hidden="true">☾</span>
           <span class="theme-lbl">Oscuro</span>
@@ -97,100 +102,166 @@
   <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
   <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menú móvil">
     <div class="drawer-head">
-      <span class="drawer-title">Navegación</span>
+      <span class="drawer-title" data-i18n="drawerTitle">Navegación</span>
       <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
     <nav class="drawer-nav">
-      <a href="/">Biografía</a>
-      <a href="/publicaciones/">Publicaciones</a>
-      <a href="/datos/" aria-current="page">Datos y Código</a>
-      <a href="/portafolio/">Portafolio UX</a>
+      <a href="/" data-i18n="navBio">Biografía</a>
+      <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+      <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
+      <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
     </nav>
+    <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
+    <div class="drawer-nav">
+      <button type="button" class="drawer-lang-btn active" data-set-lang="es">Español (ES)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="en">English (EN)</button>
+      <button type="button" class="drawer-lang-btn" data-set-lang="pt">Português (PT-BR)</button>
+    </div>
   </aside>
 
-  <main class="container">
-    <div style="max-width:740px;">
-      <nav class="breadcrumb" aria-label="Ruta">
-        <a href="/">Biografía</a>
-        <span>/</span>
-        <span>Datos y Código</span>
-      </nav>
-      <p class="kicker">Ciencia Abierta · Principios FAIR · 0 PII</p>
-      <h1>Datos abiertos y código reproducible</h1>
-      <p>
-        Catálogo de conjuntos de datos anonimizados y paquetes analíticos abiertos para replicación, metaanálisis de datos individuales (IPD) y docencia universitaria en psicometría, estadística, R y Python.
-      </p>
-    </div>
+  <main>
+    <section class="band">
+      <div class="container-narrow">
+        <nav class="breadcrumb" aria-label="Ruta">
+          <a href="/" data-i18n="navBio">Biografía</a>
+          <span>/</span>
+          <span data-i18n="navData">Datos y Código</span>
+        </nav>
+        <p class="kicker" style="color:var(--accent-data);" data-i18n="dKicker">Ciencia Abierta · Principios FAIR · 0 PII</p>
+        <h1 data-i18n="dTitle">Datos abiertos y código reproducible</h1>
+        <p data-i18n="dLead">
+          Catálogo de matrices anonimizadas y paquetes analíticos abiertos para replicación, metaanálisis de datos individuales (IPD) y docencia universitaria en psicometría, estadística, R y Python.
+        </p>
+      </div>
+    </section>
 
-    <p class="table-hint">← Desliza la tabla horizontalmente →</p>
-    <div class="table-wrap" role="region" aria-label="Catálogo de datasets y código" tabindex="0">
-      <table class="booktabs">
-        <caption>Tabla 1. Catálogo activo de datos abiertos y scripts de replicación</caption>
-        <thead>
-          <tr>
-            <th scope="col">Recurso</th>
-            <th scope="col">Muestra / Contenido</th>
-            <th scope="col">Formato</th>
-            <th scope="col">Licencia</th>
-            <th scope="col">Publicación asociada</th>
-            <th scope="col">Acceso</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr id="utn-bfq-277">
-            <td><strong>utn-bfq-anxiety-study</strong></td>
-            <td>N = 277 (132 ítems BFQ + escala <em>Lie</em> + 7 narrativas abiertas; 0 PII, 0 perdidos)</td>
-            <td class="mono">CSV · Python</td>
-            <td class="mono">CC BY 4.0</td>
-            <td><a href="/tesis-utn-personalidad-ansiedad/">Tesis UTN (2022) &amp; Preprint (2026)</a></td>
-            <td>
-              <a href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a> ·
-              <a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">DOI ↗</a>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <section style="max-width:740px;" aria-labelledby="h-ficha-ds">
-      <h2 id="h-ficha-ds">Ficha técnica: utn-bfq-anxiety-study (N = 277)</h2>
-      <dl class="meta-grid">
-        <dt>Identificador</dt>
-        <dd><a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.24615508 ↗</a></dd>
-        <dt>Archivo CSV</dt>
-        <dd><code>data/utn_bfq_anxiety_anonymized_N277.csv</code> (<a href="https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv" target="_blank" rel="noopener noreferrer">descarga directa ↗</a>)</dd>
-        <dt>Scripts Python</dt>
-        <dd><code>scripts/advanced_criteria_utn.py</code> (α de Cronbach, ω de McDonald, KMO, diagnósticos OLS, regresión de facetas, mediación <em>Bootstrap</em> 5.000, <em>K-Means</em>) y <code>scripts/generate_figures_utn.py</code>.</dd>
-        <dt>Metadatos FAIR</dt>
-        <dd><a href="/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json">ro-crate-metadata.json</a> · <a href="/tesis-utn-personalidad-ansiedad/resumen.md">resumen.md</a></dd>
-        <dt>Ética y privacidad</dt>
-        <dd>Anonimización irreversible (<code>EST_001</code>–<code>EST_277</code>), remoción permanente de correos y marcas temporales, 0 casos de respuesta plana (<em>straight-lining</em>).</dd>
-        <dt>Uso docente sugerido</dt>
-        <dd>Prácticas de psicometría (fiabilidad α/ω, análisis factorial confirmatorio, sesgo de deseabilidad social <em>Lie</em>), regresión jerárquica y mediación paralela en R, SPSS o Python.</dd>
-      </dl>
-
-      <details class="doc-details">
-        <summary>Cómo citar este conjunto de datos (APA 7 / BibTeX)</summary>
-        <div class="details-body">
-          <div class="code-block"><pre id="ds-apa">Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Conjunto de datos y código]. Zenodo. https://doi.org/10.5281/zenodo.24615508</pre></div>
-          <button type="button" class="btn-sober" data-copy-target="ds-apa" data-copied-msg="Cita del dataset copiada">Copiar cita APA 7</button>
+    <section class="band band-alt">
+      <div class="container">
+        <p class="table-hint">← Desliza la tabla horizontalmente →</p>
+        <div class="table-wrap" role="region" aria-label="Catálogo de datasets y código" tabindex="0">
+          <table class="booktabs">
+            <caption data-i18n="dCap">Tabla 1. Catálogo activo de datos abiertos y scripts de replicación</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="th1">Recurso</th>
+                <th scope="col" data-i18n="th2">Muestra / Contenido</th>
+                <th scope="col" data-i18n="th3">Formato</th>
+                <th scope="col" data-i18n="th4">Licencia</th>
+                <th scope="col" data-i18n="th5">Publicación asociada</th>
+                <th scope="col" data-i18n="th6">Acceso</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="utn-bfq-277">
+                <td><strong>utn-bfq-anxiety-study</strong></td>
+                <td data-i18n="tdSample">N = 277 (132 ítems BFQ + escala Lie + 7 narrativas abiertas; 0 PII, 0 perdidos)</td>
+                <td class="mono">CSV · Python</td>
+                <td class="mono">CC BY 4.0</td>
+                <td><a href="/tesis-utn-personalidad-ansiedad/">Tesis UTN (2022) &amp; Preprint (2026)</a></td>
+                <td>
+                  <a href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a> ·
+                  <a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">DOI ↗</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-      </details>
+      </div>
+    </section>
+
+    <section class="band band-last" aria-labelledby="h-ficha-ds">
+      <div class="container-narrow">
+        <div class="section-heading">
+          <h2 id="h-ficha-ds" data-i18n="hSpec">Ficha técnica: utn-bfq-anxiety-study (N = 277)</h2>
+        </div>
+
+        <dl class="meta-grid">
+          <dt data-i18n="dtId">Identificador</dt>
+          <dd><a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.24615508 ↗</a></dd>
+          <dt data-i18n="dtCsv">Archivo CSV</dt>
+          <dd><code>data/utn_bfq_anxiety_anonymized_N277.csv</code> (<a href="https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv" target="_blank" rel="noopener noreferrer" data-i18n="dlDirect">descarga directa ↗</a>)</dd>
+          <dt data-i18n="dtPy">Scripts Python</dt>
+          <dd><code>scripts/advanced_criteria_utn.py</code> (α, ω, KMO, OLS, facetas, <em>Bootstrap</em> 5.000, <em>K-Means</em>) · <code>scripts/generate_figures_utn.py</code></dd>
+          <dt data-i18n="dtFair">Metadatos FAIR</dt>
+          <dd><a href="/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json">ro-crate-metadata.json</a> · <a href="/tesis-utn-personalidad-ansiedad/resumen.md">resumen.md</a></dd>
+          <dt data-i18n="dtEth">Ética y privacidad</dt>
+          <dd data-i18n="ddEth">Anonimización irreversible (EST_001–EST_277), remoción permanente de correos y marcas temporales, 0 casos de respuesta plana (straight-lining).</dd>
+          <dt data-i18n="dtUse">Uso docente</dt>
+          <dd data-i18n="ddUse">Prácticas de psicometría (α/ω, análisis factorial confirmatorio, sesgo de deseabilidad social Lie), regresión jerárquica y mediación en R, SPSS o Python.</dd>
+        </dl>
+
+        <details class="doc-details">
+          <summary data-i18n="sumDsCite">Cómo citar este conjunto de datos (APA 7)</summary>
+          <div class="details-body">
+            <div class="code-block"><pre id="ds-apa">Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Conjunto de datos y código]. Zenodo. https://doi.org/10.5281/zenodo.24615508</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="ds-apa" data-copied-msg="APA 7 copiado" data-i18n="btnCopy">Copiar cita APA 7</button>
+          </div>
+        </details>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container-narrow footer-inner">
       <span>© 2022–2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a></span>
       <div class="footer-links">
-        <a href="/">Biografía</a>
-        <a href="/publicaciones/">Publicaciones</a>
-        <a href="/portafolio/">Portafolio UX</a>
+        <a href="/" data-i18n="navBio">Biografía</a>
+        <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
       </div>
     </div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
-  <script src="/assets/js/site.js?v=20261206"></script>
+  <script>
+    window.PAGE_I18N = {
+      es: {
+        dKicker: 'Ciencia Abierta · Principios FAIR · 0 PII',
+        dTitle: 'Datos abiertos y código reproducible',
+        dLead: 'Catálogo de matrices anonimizadas y paquetes analíticos abiertos para replicación, metaanálisis de datos individuales (IPD) y docencia universitaria en psicometría, estadística, R y Python.',
+        dCap: 'Tabla 1. Catálogo activo de datos abiertos y scripts de replicación',
+        th1: 'Recurso', th2: 'Muestra / Contenido', th3: 'Formato', th4: 'Licencia', th5: 'Publicación asociada', th6: 'Acceso',
+        tdSample: 'N = 277 (132 ítems BFQ + escala Lie + 7 narrativas abiertas; 0 PII, 0 perdidos)',
+        hSpec: 'Ficha técnica: utn-bfq-anxiety-study (N = 277)',
+        dtId: 'Identificador', dtCsv: 'Archivo CSV', dlDirect: 'descarga directa ↗',
+        dtPy: 'Scripts Python', dtFair: 'Metadatos FAIR', dtEth: 'Ética y privacidad',
+        ddEth: 'Anonimización irreversible (EST_001–EST_277), remoción permanente de correos y marcas temporales, 0 casos de respuesta plana (straight-lining).',
+        dtUse: 'Uso docente',
+        ddUse: 'Prácticas de psicometría (α/ω, análisis factorial confirmatorio, sesgo de deseabilidad social Lie), regresión jerárquica y mediación en R, SPSS o Python.',
+        sumDsCite: 'Cómo citar este conjunto de datos (APA 7)', btnCopy: 'Copiar cita APA 7'
+      },
+      en: {
+        dKicker: 'Open Science · FAIR Principles · 0 PII',
+        dTitle: 'Open Data & Reproducible Code',
+        dLead: 'Catalog of anonymized empirical matrices and open analytical packages for replication, individual participant data (IPD) meta-analyses, and university teaching in psychometrics, statistics, R, and Python.',
+        dCap: 'Table 1. Active catalog of open datasets and replication scripts',
+        th1: 'Resource', th2: 'Sample / Contents', th3: 'Format', th4: 'License', th5: 'Linked publication', th6: 'Access',
+        tdSample: 'N = 277 (132 BFQ items + Lie scale + 7 open-ended narratives; 0 PII, zero missing)',
+        hSpec: 'Technical Sheet: utn-bfq-anxiety-study (N = 277)',
+        dtId: 'Identifier', dtCsv: 'CSV File', dlDirect: 'direct download ↗',
+        dtPy: 'Python Scripts', dtFair: 'FAIR Metadata', dtEth: 'Ethics & Privacy',
+        ddEth: 'Irreversible anonymization (EST_001–EST_277), emails and timestamps permanently stripped, zero straight-lining cases.',
+        dtUse: 'Teaching Use',
+        ddUse: 'Psychometrics labs (α/ω reliability, confirmatory factor analysis, Lie social desirability bias), hierarchical regression, and mediation in R, SPSS, or Python.',
+        sumDsCite: 'How to cite this dataset (APA 7)', btnCopy: 'Copy APA 7'
+      },
+      pt: {
+        dKicker: 'Ciência Aberta · Princípios FAIR · 0 PII',
+        dTitle: 'Dados abertos e código reprodutível',
+        dLead: 'Catálogo de matrizes anonimizadas e pacotes analíticos abertos para replicação, metanálises de dados individuais (IPD) e ensino universitário de psicometria, estatística, R e Python.',
+        dCap: 'Tabela 1. Catálogo ativo de dados abertos e scripts de replicação',
+        th1: 'Recurso', th2: 'Amostra / Conteúdo', th3: 'Formato', th4: 'Licença', th5: 'Publicação associada', th6: 'Acesso',
+        tdSample: 'N = 277 (132 itens BFQ + escala Lie + 7 narrativas abertas; 0 PII, zero ausentes)',
+        hSpec: 'Ficha técnica: utn-bfq-anxiety-study (N = 277)',
+        dtId: 'Identificador', dtCsv: 'Arquivo CSV', dlDirect: 'download direto ↗',
+        dtPy: 'Scripts Python', dtFair: 'Metadados FAIR', dtEth: 'Ética e privacidade',
+        ddEth: 'Anonimização irreversível (EST_001–EST_277), remoção permanente de e-mails e horários, zero casos de resposta plana.',
+        dtUse: 'Uso docente',
+        ddUse: 'Aulas práticas de psicometria (α/ω, análise fatorial confirmatória, viés Lie), regressão hierárquica e mediação em R, SPSS ou Python.',
+        sumDsCite: 'Como citar este conjunto de dados (APA 7)', btnCopy: 'Copiar citação APA 7'
+      }
+    };
+  </script>
+  <script src="/assets/js/site.js?v=20261206c"></script>
 </body>
 </html>
