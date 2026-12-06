@@ -184,6 +184,15 @@ code {
 .band-alt {
   background-color: var(--bg-band);
 }
+.band-hero-ux {
+  background-color: var(--wash-ux);
+}
+.band-hero-meal {
+  background-color: var(--wash-meal);
+}
+.band-hero-data {
+  background-color: var(--wash-data);
+}
 .band-last {
   border-bottom: 0;
 }
@@ -2134,10 +2143,64 @@ html[data-theme="dark"] figure.academic-fig img { filter: brightness(0.90) contr
   .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg-page); }
 }
 
+/* 2-Column Visual Case Showcase Cards (/portafolio/) */
+.case-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.92fr);
+  gap: 1.4rem;
+  align-items: center;
+}
+.case-visual {
+  display: block;
+  border-radius: 10px;
+  border: 1px solid var(--border-hairline);
+  padding: 0.75rem;
+  background: var(--wash-ux);
+  text-decoration: none;
+  transition: transform 180ms ease, border-color 160ms ease, box-shadow 180ms ease;
+}
+.case-visual:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-card-hover);
+}
+.case-visual-meal {
+  background: var(--wash-meal);
+}
+.case-visual-meal:hover {
+  border-color: var(--accent-meal);
+}
+.branch-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background: var(--wash-ux);
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  margin-right: 0.45rem;
+}
+.branch-badge-meal {
+  background: var(--wash-meal);
+  color: var(--accent-meal);
+  border-color: color-mix(in srgb, var(--accent-meal) 30%, transparent);
+}
+@media (max-width: 760px) {
+  .case-showcase { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+}
+
 /* Executive 2-page Print CV (#005, #458) */
 .print-cv-name { font-size: 1.48rem; font-weight: 600; margin: 0 0 0.25rem; color: #111111; letter-spacing: -0.02em; }
 @media print {
   body { font-size: 9.8pt; line-height: 1.42; }
+  .case-showcase { grid-template-columns: minmax(0, 1fr) !important; }
+  .case-visual { display: none !important; }
   .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 0.85rem !important; }
   .case-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 0.65rem !important; }
   .surface-block { padding: 0.65rem 0.75rem !important; margin-bottom: 0.65rem !important; }

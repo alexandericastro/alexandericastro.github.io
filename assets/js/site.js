@@ -64,7 +64,7 @@
   var COMMON_I18N = {
     es: {
       skipLink: 'Saltar al contenido',
-      navBio: 'Inicio', navPub: 'Publicaciones', navData: 'Datos y Código', navTools: 'Herramientas', navPort: 'Portafolio y CV',
+      navBio: 'Inicio', navPub: 'Publicaciones', navData: 'Datos y Código', navTools: 'Herramientas', navPort: 'Portafolio y CV', navContact: 'Contacto',
       drawerTitle: 'Navegación', drawerLang: 'Idioma', drawerQuick: 'Acceso directo',
       drawerQuickPre: 'Preprint Zenodo (2026)', drawerQuickTes: 'Tesis UTN (2022)', drawerQuickContact: 'Contacto directo',
       copyEmail: 'Copiar correo', copiedEmail: 'Correo copiado: alex.imba95@gmail.com',
@@ -92,7 +92,7 @@
     },
     en: {
       skipLink: 'Skip to main content',
-      navBio: 'Home', navPub: 'Publications', navData: 'Data & Code', navTools: 'Tools', navPort: 'Portfolio & CV',
+      navBio: 'Home', navPub: 'Publications', navData: 'Data & Code', navTools: 'Tools', navPort: 'Portfolio & CV', navContact: 'Contact',
       drawerTitle: 'Navigation', drawerLang: 'Language', drawerQuick: 'Quick links',
       drawerQuickPre: 'Zenodo Preprint (2026)', drawerQuickTes: 'UTN Thesis (2022)', drawerQuickContact: 'Direct contact',
       copyEmail: 'Copy email', copiedEmail: 'Email copied: alex.imba95@gmail.com',
@@ -120,7 +120,7 @@
     },
     pt: {
       skipLink: 'Ir para o conteúdo',
-      navBio: 'Início', navPub: 'Publicações', navData: 'Dados e Código', navTools: 'Ferramentas', navPort: 'Portfólio e CV',
+      navBio: 'Início', navPub: 'Publicações', navData: 'Dados e Código', navTools: 'Ferramentas', navPort: 'Portfólio e CV', navContact: 'Contato',
       drawerTitle: 'Navegação', drawerLang: 'Idioma', drawerQuick: 'Acesso direto',
       drawerQuickPre: 'Preprint Zenodo (2026)', drawerQuickTes: 'Tese UTN (2022)', drawerQuickContact: 'Contato direto',
       copyEmail: 'Copiar e-mail', copiedEmail: 'E-mail copiado: alex.imba95@gmail.com',

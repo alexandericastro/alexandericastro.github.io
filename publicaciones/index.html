@@ -58,7 +58,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206p" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206q" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -153,8 +153,9 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" aria-current="page" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <span class="nav-sep" aria-hidden="true"></span>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
 
       <div class="header-controls">
@@ -185,6 +186,7 @@
       <a href="/publicaciones/" aria-current="page" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
       <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
     <div class="drawer-nav">
@@ -215,8 +217,6 @@
           <a href="https://scholar.google.com/citations?user=mNEt-mgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
           <a href="https://orcid.org/0009-0001-3526-946X" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
           <a href="https://www.researchgate.net/profile/Jaime-Alexander-Imbaquingo-Castro" target="_blank" rel="noopener noreferrer">ResearchGate ↗</a>
-          <a href="/investigacion/" data-i18n="goInv">Por qué y cómo investigo →</a>
-          <a href="/datos/" data-i18n="goData">Datos y Código →</a>
           <a href="./publications.bib" download data-i18n="dlBib">Descargar publications.bib ↓</a>
         </div>
 
@@ -370,7 +370,7 @@
         </p>
         <nav class="study-next-bar no-print" aria-label="Continuar navegando">
           <a href="/datos/" data-i18n="nextDataPub">Explorar Dataset FAIR y Croissant 1.0 →</a>
-          <a href="/portafolio/#contacto" data-i18n="nextPortPub">Portafolio UX, MEAL y contacto →</a>
+          <a href="/investigacion/" data-i18n="nextInvPub">Por qué y cómo investigo (desde 2022) →</a>
         </nav>
       </div>
     </section>
@@ -386,6 +386,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="./publications.bib" download>publications.bib</a>
       </div>
@@ -400,9 +401,9 @@
         btnCpApa: 'Copiar APA 7', btnCpBib: 'Copiar BibTeX', btnCpAbnt: 'Copiar ABNT', btnDlBib: '.bib ↓', btnReset: 'Restablecer filtros',
         kPub: 'Archivo Bibliográfico · Identificadores Persistentes',
         pubLead: 'Registro curado de preprints y tesis institucionales. Esta página facilita la verificación y citación rápida sin competir con repositorios: las citas formales apuntan siempre al <strong>Handle oficial UTN</strong> o al <strong>Concept DOI de Zenodo</strong> para consolidar citas en Google Scholar, OpenAlex y ORCID.',
-        goInv: 'Por qué y cómo investigo →', goData: 'Datos y Código →', dlBib: 'Descargar publications.bib ↓',
+        dlBib: 'Descargar publications.bib ↓',
         tabAll: 'Todas (2)', tabPre: 'Preprints (1)', tabTesis: 'Tesis (1)',
-        searchPh: 'Filtrar por título, BFQ, Hamilton...', topAll: 'Todos los temas', topPsy: '#psicometría', topOnline: '#educación-en-línea', topOpen: '#ciencia-abierta', citedRemca: 'Citada en REMCA / Redalyc (2026)', nextDataPub: 'Explorar Dataset FAIR y Croissant 1.0 →', nextPortPub: 'Portafolio UX, MEAL y contacto →',
+        searchPh: 'Filtrar por título, BFQ, Hamilton...', topAll: 'Todos los temas', topPsy: '#psicometría', topOnline: '#educación-en-línea', topOpen: '#ciencia-abierta', citedRemca: 'Citada en REMCA / Redalyc (2026)', nextDataPub: 'Explorar Dataset FAIR y Croissant 1.0 →', nextInvPub: 'Por qué y cómo investigo (desde 2022) →',
         hPre: 'Preprints y manuscritos vivos', subPre: 'Concept DOI actualizable',
         hTesis: 'Tesis institucionales (versión de registro)', subTesis: 'Texto congelado oficial',
         fPre: 'Modelado reproducible de la matriz BFQ-132 (<em>R²</em> = 44,7 % en facetas): <strong>Perseverancia</strong> (β = −0,416, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158) protegen frente a la reactividad ansiosa disposicional, mientras Escrupulosidad/Orden resulta nula (<em>p</em> = 0,160); mediación <em>Bootstrap</em> total de la edad (59,9 %) y sesgo <em>Lie</em> (β = −0,296).',
@@ -419,9 +420,9 @@
         btnCpApa: 'Copy APA 7', btnCpBib: 'Copy BibTeX', btnCpAbnt: 'Copy ABNT', btnDlBib: '.bib ↓', btnReset: 'Reset filters',
         kPub: 'Bibliographic Archive · Persistent Identifiers',
         pubLead: 'Curated record of living preprints and frozen institutional theses. Designed to speed up verification without competing with repositories: formal citations always point to the <strong>official UTN Handle</strong> or <strong>Zenodo Concept DOI</strong> to consolidate Google Scholar, OpenAlex, and ORCID records.',
-        goInv: 'Why & how I research →', goData: 'Data & Code →', dlBib: 'Download publications.bib ↓',
+        dlBib: 'Download publications.bib ↓',
         tabAll: 'All (2)', tabPre: 'Preprints (1)', tabTesis: 'Theses (1)',
-        searchPh: 'Filter by title, BFQ, Hamilton...', topAll: 'All topics', topPsy: '#psychometrics', topOnline: '#online-education', topOpen: '#open-science', citedRemca: 'Cited in REMCA / Redalyc (2026)', nextDataPub: 'Explore FAIR Dataset & Croissant 1.0 →', nextPortPub: 'UX Portfolio, MEAL & contact →',
+        searchPh: 'Filter by title, BFQ, Hamilton...', topAll: 'All topics', topPsy: '#psychometrics', topOnline: '#online-education', topOpen: '#open-science', citedRemca: 'Cited in REMCA / Redalyc (2026)', nextDataPub: 'Explore FAIR Dataset & Croissant 1.0 →', nextInvPub: 'Why & how I research (since 2022) →',
         hPre: 'Living Preprints & Manuscripts', subPre: 'Updatable Concept DOI',
         hTesis: 'Institutional Theses (Version of Record)', subTesis: 'Frozen official text',
         fPre: 'Reproducible modeling of the BFQ-132 matrix (facet <em>R²</em> = 44.7%): <strong>Perseverance</strong> (β = −0.416, <em>p</em> &lt; 0.0001) and <strong>Dynamism</strong> (β = −0.158) buffer dispositional anxious reactivity, whereas Scrupulousness/Order is null (<em>p</em> = 0.160); 59.9% full Bootstrap age mediation and <em>Lie</em> bias (β = −0.296).',
@@ -438,9 +439,9 @@
         btnCpApa: 'Copiar APA 7', btnCpBib: 'Copiar BibTeX', btnCpAbnt: 'Copiar ABNT', btnDlBib: '.bib ↓', btnReset: 'Limpar filtros',
         kPub: 'Arquivo Bibliográfico · Identificadores Persistentes',
         pubLead: 'Registro curado de preprints vivos e teses institucionais congeladas. Facilita a verificação sem competir com repositórios: as citações apontam sempre para o <strong>Handle oficial UTN</strong> ou <strong>Concept DOI da Zenodo</strong> para consolidar o histórico no Google Scholar, OpenAlex e ORCID.',
-        goInv: 'Por que e como pesquiso →', goData: 'Dados e Código →', dlBib: 'Baixar publications.bib ↓',
+        dlBib: 'Baixar publications.bib ↓',
         tabAll: 'Todas (2)', tabPre: 'Preprints (1)', tabTesis: 'Teses (1)',
-        searchPh: 'Filtrar por título, BFQ, Hamilton...', topAll: 'Todos os temas', topPsy: '#psicometria', topOnline: '#ensino-online', topOpen: '#ciencia-aberta', citedRemca: 'Citada na REMCA / Redalyc (2026)', nextDataPub: 'Explorar Dataset FAIR e Croissant 1.0 →', nextPortPub: 'Portfólio UX, MEAL e contato →',
+        searchPh: 'Filtrar por título, BFQ, Hamilton...', topAll: 'Todos os temas', topPsy: '#psicometria', topOnline: '#ensino-online', topOpen: '#ciencia-aberta', citedRemca: 'Citada na REMCA / Redalyc (2026)', nextDataPub: 'Explorar Dataset FAIR e Croissant 1.0 →', nextInvPub: 'Por que e como pesquiso (desde 2022) →',
         hPre: 'Preprints e manuscritos vivos', subPre: 'Concept DOI atualizável',
         hTesis: 'Teses institucionais (versão de registro)', subTesis: 'Texto oficial congelado',
         fPre: 'Modelagem reprodutível da matriz BFQ-132 (<em>R²</em> = 44,7% nas facetas): <strong>Perseverança</strong> (β = −0,416, <em>p</em> &lt; 0,0001) e <strong>Dinamismo</strong> (β = −0,158) protegem contra reatividade ansiosa, enquanto Escrupulosidade/Ordem é nula (<em>p</em> = 0,160); mediação <em>Bootstrap</em> total da idade (59,9%) e viés <em>Lie</em> (β = −0,296).',
@@ -454,7 +455,7 @@
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206p" defer></script>
+  <script src="/assets/js/site.js?v=20261206q" defer></script>
   <script>
     (function () {
       var curType = 'all', curTopic = 'all', curQuery = '';

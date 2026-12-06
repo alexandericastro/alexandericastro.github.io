@@ -60,6 +60,7 @@ Alexander Imbaquingo (academic signature: Jaime Alexander Imbaquingo Castro) bri
 ## 4. Topic Pillar & Case-Study URLs
 - UX Research Pillar: https://alexandericastro.github.io/ux-research/
 - MEAL Pillar: https://alexandericastro.github.io/meal/
+- Direct Contact & Profiles: https://alexandericastro.github.io/contacto/
 - Research & Open Science Pillar: https://alexandericastro.github.io/investigacion/
 - Dataset #01 Dedicated Card: https://alexandericastro.github.io/datos/utn-bfq-277/
 - Case Study — Oppia Foundation: https://alexandericastro.github.io/portafolio/oppia-ux-research/

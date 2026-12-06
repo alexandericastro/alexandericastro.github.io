@@ -57,7 +57,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206p" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206q" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -128,8 +128,9 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <span class="nav-sep" aria-hidden="true"></span>
         <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio y CV</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
 
       <div class="header-controls">
@@ -160,6 +161,7 @@
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
       <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
     <div class="drawer-nav">
@@ -192,7 +194,7 @@
 
         <div class="inline-links no-print">
           <button type="button" class="btn-sober btn-sober-primary" data-print-page data-i18n="printCv">Imprimir / Guardar CV (PDF)</button>
-          <a href="#contacto" class="btn-sober" data-i18n="goContact">Contactar ↓</a>
+          <a href="/contacto/" class="btn-sober" data-i18n="goContact">Contacto →</a>
           <a href="/ux-research/" class="btn-sober">UX Research →</a>
           <a href="/meal/" class="btn-sober">MEAL →</a>
           <a href="/investigacion/" class="btn-sober" data-i18n="btnInv">Investigación →</a>
@@ -211,54 +213,149 @@
         </div>
 
         <article class="surface-block surface-accent" id="oppia">
-          <span class="mono-tag" data-i18n="c1tag">EdTech Global · 2026–Presente</span>
-          <h3 style="margin-top:0.35rem;"><a href="/portafolio/oppia-ux-research/" style="color:var(--text-primary);" data-i18n="c1t">Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional</a></h3>
-          <div class="case-metrics">
-            <span>Co-Lead UX Research</span>
-            <span data-i18n="c1m2">Remoto global (Inglés)</span>
-            <span data-i18n="c1m3">Usabilidad y carga cognitiva</span>
-          </div>
-          <p data-i18n="c1d">
-            Coliderazgo de operaciones de investigación UX para una plataforma educativa abierta: evaluación de usabilidad y carga cognitiva en baja conectividad y guías modulares de onboarding para equipos distribuidos.
-          </p>
-          <div class="pub-actions no-print">
-            <a href="/portafolio/oppia-ux-research/" data-i18n="openDeepCase">Leer caso de estudio completo →</a>
-            <a href="/ux-research/" data-i18n="linkUxPillar">Ver metodología UX Research →</a>
+          <div class="case-showcase">
+            <div>
+              <div style="margin-bottom:0.4rem;">
+                <a href="/ux-research/" class="branch-badge" style="text-decoration:none;">UX Research</a>
+                <span class="mono-tag" data-i18n="c1tag">EdTech Global · 2026–Presente</span>
+              </div>
+              <h3 style="margin-top:0.25rem;"><a href="/portafolio/oppia-ux-research/" style="color:var(--text-primary);" data-i18n="c1t">Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional</a></h3>
+              <div class="case-metrics">
+                <span>Co-Lead UX Research</span>
+                <span data-i18n="c1m2">Remoto global (Inglés)</span>
+                <span data-i18n="c1m3">Usabilidad y carga cognitiva</span>
+              </div>
+              <p style="font-size:0.92rem;" data-i18n="c1d">
+                Coliderazgo de operaciones de investigación UX para una plataforma educativa abierta: evaluación de usabilidad y carga cognitiva en baja conectividad y guías modulares de onboarding para equipos distribuidos.
+              </p>
+              <div class="pub-actions no-print" style="margin-bottom:0;">
+                <a href="/portafolio/oppia-ux-research/" class="btn-sober btn-sober-primary" data-i18n="openDeepCase">Leer caso de estudio completo →</a>
+                <a href="/ux-research/" class="btn-sober" data-i18n="linkUxPillar">Ver pilar UX Research →</a>
+              </div>
+            </div>
+            <a href="/portafolio/oppia-ux-research/" class="case-visual" aria-label="Abrir caso de estudio Oppia Foundation">
+              <svg viewBox="0 0 280 168" width="280" height="168" role="img" aria-hidden="true">
+                <rect x="14" y="12" width="114" height="144" rx="12" fill="var(--bg-card)" stroke="var(--accent)" stroke-width="1.4" />
+                <rect x="46" y="20" width="50" height="4" rx="2" fill="var(--border-strong)" />
+                <rect x="24" y="34" width="94" height="10" rx="3" fill="var(--wash-ux)" />
+                <rect x="24" y="34" width="66" height="10" rx="3" fill="var(--accent)" opacity="0.85" />
+                <rect x="24" y="54" width="94" height="36" rx="6" fill="var(--bg-subtle)" stroke="var(--border-hairline)" />
+                <text x="71" y="75" text-anchor="middle" fill="var(--text-primary)" font-size="9.5" font-weight="600">Low-Signal UI</text>
+                <rect x="24" y="98" width="44" height="22" rx="5" fill="var(--bg-page)" stroke="var(--border-strong)" />
+                <rect x="74" y="98" width="44" height="22" rx="5" fill="var(--accent)" />
+                <text x="96" y="112" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="600">Next</text>
+                <text x="71" y="142" text-anchor="middle" fill="var(--text-muted)" font-size="8" font-family="IBM Plex Mono, monospace">EDTECH · EN</text>
+
+                <rect x="146" y="18" width="120" height="34" rx="7" fill="var(--bg-card)" stroke="var(--border-hairline)" />
+                <text x="158" y="33" fill="var(--accent)" font-size="8" font-weight="600" font-family="IBM Plex Mono, monospace">01 · PROTOCOLO</text>
+                <text x="158" y="45" fill="var(--text-secondary)" font-size="8.5">Onboarding modular</text>
+
+                <rect x="146" y="66" width="120" height="34" rx="7" fill="var(--bg-card)" stroke="var(--border-hairline)" />
+                <text x="158" y="81" fill="var(--accent)" font-size="8" font-weight="600" font-family="IBM Plex Mono, monospace">02 · PRUEBA UX</text>
+                <text x="158" y="93" fill="var(--text-secondary)" font-size="8.5">Carga cognitiva</text>
+
+                <rect x="146" y="114" width="120" height="34" rx="7" fill="var(--bg-card)" stroke="var(--accent)" stroke-width="1.3" />
+                <text x="158" y="129" fill="var(--accent)" font-size="8" font-weight="600" font-family="IBM Plex Mono, monospace">03 · BACKLOG PM</text>
+                <text x="158" y="141" fill="var(--text-primary)" font-size="8.5" font-weight="600">Síntesis accionable</text>
+              </svg>
+            </a>
           </div>
         </article>
 
         <article class="surface-block surface-accent" id="qhatu">
-          <span class="mono-tag">B2B Retail UX · Quito · Dablab S.A.S.</span>
-          <h3 style="margin-top:0.35rem;"><a href="/portafolio/qhatu-pos-ux/" style="color:var(--text-primary);" data-i18n="c3t">Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal</a></h3>
-          <div class="case-metrics">
-            <span data-i18n="c3m1">Auditoría de 43 láminas</span>
-            <span>Tablet POS B2B</span>
-            <span data-i18n="c3m3">Sincronización y «fiado»</span>
-          </div>
-          <p data-i18n="c3d">
-            Evaluación heurística y diagnóstico UAT independientes (seleccionados por el equipo de producto) sobre flujos de cobro para microcomercios: sincronización offline/online, escáner y reglas UX de crédito informal.
-          </p>
-          <div class="pub-actions no-print">
-            <a href="/portafolio/qhatu-pos-ux/" data-i18n="openDeepCase">Leer caso de estudio completo →</a>
-            <a href="https://www.canva.com/design/DAGoA9f3bHM/dKjrFsTpRoSREOQhvMzk5g/view" target="_blank" rel="noopener noreferrer" data-i18n="c3l1">Ver auditoría completa en Canva (43 láminas) ↗</a>
+          <div class="case-showcase">
+            <div>
+              <div style="margin-bottom:0.4rem;">
+                <a href="/ux-research/" class="branch-badge" style="text-decoration:none;">UX Research</a>
+                <span class="mono-tag">B2B Retail UX · Quito · Dablab S.A.S.</span>
+              </div>
+              <h3 style="margin-top:0.25rem;"><a href="/portafolio/qhatu-pos-ux/" style="color:var(--text-primary);" data-i18n="c3t">Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal</a></h3>
+              <div class="case-metrics">
+                <span data-i18n="c3m1">Auditoría de 43 láminas</span>
+                <span>Tablet POS B2B</span>
+                <span data-i18n="c3m3">Sincronización y «fiado»</span>
+              </div>
+              <p style="font-size:0.92rem;" data-i18n="c3d">
+                Evaluación heurística y diagnóstico UAT independientes (seleccionados por el equipo de producto) sobre flujos de cobro para microcomercios: sincronización offline/online, escáner y reglas UX de crédito informal.
+              </p>
+              <div class="pub-actions no-print" style="margin-bottom:0;">
+                <a href="/portafolio/qhatu-pos-ux/" class="btn-sober btn-sober-primary" data-i18n="openDeepCase">Leer caso de estudio completo →</a>
+                <a href="https://www.canva.com/design/DAGoA9f3bHM/dKjrFsTpRoSREOQhvMzk5g/view" target="_blank" rel="noopener noreferrer" class="btn-sober" data-i18n="c3l1">Canva (43 láminas) ↗</a>
+              </div>
+            </div>
+            <a href="/portafolio/qhatu-pos-ux/" class="case-visual" aria-label="Abrir caso de estudio Qhatu POS">
+              <svg viewBox="0 0 280 168" width="280" height="168" role="img" aria-hidden="true">
+                <rect x="14" y="14" width="252" height="140" rx="11" fill="var(--bg-card)" stroke="var(--accent)" stroke-width="1.4" />
+                <rect x="24" y="24" width="232" height="22" rx="5" fill="var(--bg-subtle)" />
+                <text x="34" y="38" fill="var(--text-primary)" font-size="9" font-weight="600" font-family="IBM Plex Mono, monospace">QHATU POS · UAT</text>
+                <circle cx="192" cy="35" r="3.5" fill="var(--accent-meal)" />
+                <text x="200" y="38" fill="var(--accent-meal)" font-size="8" font-weight="600" font-family="IBM Plex Mono, monospace">OFFLINE</text>
+
+                <rect x="24" y="54" width="128" height="44" rx="6" fill="var(--bg-page)" stroke="var(--border-hairline)" />
+                <text x="34" y="70" fill="var(--text-muted)" font-size="8" font-family="IBM Plex Mono, monospace">ESCÁNER · COBRO</text>
+                <rect x="34" y="78" width="84" height="6" rx="3" fill="var(--border-strong)" />
+                <rect x="34" y="88" width="56" height="5" rx="2.5" fill="var(--border-hairline)" />
+
+                <rect x="160" y="54" width="96" height="44" rx="6" fill="var(--wash-ux)" stroke="var(--accent)" stroke-width="1.2" />
+                <text x="208" y="72" text-anchor="middle" fill="var(--accent)" font-size="8.5" font-weight="600" font-family="IBM Plex Mono, monospace">MÓDULO FIADO</text>
+                <text x="208" y="86" text-anchor="middle" fill="var(--text-secondary)" font-size="8">Saldo en 2 toques</text>
+
+                <rect x="24" y="108" width="144" height="34" rx="6" fill="var(--bg-subtle)" />
+                <text x="34" y="123" fill="var(--text-primary)" font-size="8.5" font-weight="600">Estado sincronizado</text>
+                <text x="34" y="135" fill="var(--text-muted)" font-size="8">Sin cobros duplicados</text>
+
+                <rect x="176" y="108" width="80" height="34" rx="6" fill="var(--accent)" />
+                <text x="216" y="128" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="600">43 láminas</text>
+              </svg>
+            </a>
           </div>
         </article>
 
         <article class="surface-block surface-meal" id="meal">
-          <span class="mono-tag" style="color:var(--accent-meal);" data-i18n="c2tag">Tecnología Cívica &amp; MEAL · Demos Independientes · 0 PII</span>
-          <h3 style="margin-top:0.35rem;"><a href="/portafolio/sistemas-campo-offline/" style="color:var(--text-primary);" data-i18n="c2t">Sistemas de campo offline-first — Enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF</a></h3>
-          <div class="case-metrics">
-            <span data-i18n="c2m1">HTML/JS local sin backend</span>
-            <span data-i18n="c2m2">Datos 100 % ficticios (0 PII)</span>
-            <span>PWA · EXIF/GPS → PDF</span>
-          </div>
-          <p data-i18n="c2d">
-            Dos patrones técnicos propios e independientes (no afiliados a ninguna ONG ni institución) construidos para zonas con mala conectividad: prototipo abierto de enrutamiento territorial (TerritoryOps PWA) y generación local de reportes rurales auditables.
-          </p>
-          <div class="pub-actions no-print">
-            <a href="/portafolio/sistemas-campo-offline/" data-i18n="openDeepCase">Leer caso de estudio completo →</a>
-            <a href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" data-i18n="c2l1">Demo independiente (TerritoryOps · 0 PII) ↗</a>
-            <a href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer" data-i18n="c2l2">Código en GitHub ↗</a>
+          <div class="case-showcase">
+            <div>
+              <div style="margin-bottom:0.4rem;">
+                <a href="/meal/" class="branch-badge branch-badge-meal" style="text-decoration:none;">MEAL · Campo</a>
+                <span class="mono-tag" style="color:var(--accent-meal);" data-i18n="c2tag">Demos Independientes · 0 PII</span>
+              </div>
+              <h3 style="margin-top:0.25rem;"><a href="/portafolio/sistemas-campo-offline/" style="color:var(--text-primary);" data-i18n="c2t">Sistemas de campo offline-first — Enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF</a></h3>
+              <div class="case-metrics" style="color:var(--accent-meal);">
+                <span data-i18n="c2m1">HTML/JS local sin backend</span>
+                <span data-i18n="c2m2">Datos 100 % ficticios (0 PII)</span>
+                <span>PWA · EXIF/GPS → PDF</span>
+              </div>
+              <p style="font-size:0.92rem;" data-i18n="c2d">
+                Dos patrones técnicos propios e independientes (no afiliados a ninguna ONG ni institución) construidos para zonas con mala conectividad: prototipo abierto de enrutamiento territorial (TerritoryOps PWA) y generación local de reportes rurales auditables.
+              </p>
+              <div class="pub-actions no-print" style="margin-bottom:0;">
+                <a href="/portafolio/sistemas-campo-offline/" class="btn-sober btn-sober-primary" style="background:var(--accent-meal);border-color:var(--accent-meal);" data-i18n="openDeepCase">Leer caso de estudio completo →</a>
+                <a href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" class="btn-sober" data-i18n="c2l1">Demo 0 PII ↗</a>
+                <a href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer" class="btn-sober" data-i18n="c2l2">GitHub ↗</a>
+              </div>
+            </div>
+            <a href="/portafolio/sistemas-campo-offline/" class="case-visual case-visual-meal" aria-label="Abrir caso técnico Sistemas Offline-First">
+              <svg viewBox="0 0 280 168" width="280" height="168" role="img" aria-hidden="true">
+                <rect x="14" y="14" width="252" height="58" rx="8" fill="var(--bg-card)" stroke="var(--accent-meal)" stroke-width="1.3" />
+                <text x="26" y="32" fill="var(--accent-meal)" font-size="8.5" font-weight="600" font-family="IBM Plex Mono, monospace">PATRÓN A · TERRITORYOPS PWA</text>
+                <rect x="26" y="42" width="66" height="18" rx="4" fill="var(--wash-meal)" />
+                <text x="59" y="54" text-anchor="middle" fill="var(--text-primary)" font-size="8">Sectores</text>
+                <rect x="100" y="42" width="76" height="18" rx="4" fill="var(--wash-meal)" />
+                <text x="138" y="54" text-anchor="middle" fill="var(--text-primary)" font-size="8">Estado local</text>
+                <rect x="184" y="42" width="70" height="18" rx="4" fill="var(--accent-meal)" />
+                <text x="219" y="54" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="600">0 PII Demo</text>
+
+                <rect x="14" y="86" width="252" height="68" rx="8" fill="var(--bg-card)" stroke="var(--border-strong)" stroke-width="1.2" />
+                <text x="26" y="104" fill="var(--accent-data)" font-size="8.5" font-weight="600" font-family="IBM Plex Mono, monospace">PATRÓN B · EXIF/GPS → PDF LOCAL</text>
+                <rect x="26" y="114" width="62" height="26" rx="5" fill="var(--bg-subtle)" />
+                <text x="57" y="130" text-anchor="middle" fill="var(--text-primary)" font-size="8">Foto GPS</text>
+                <path d="M92 127 L106 127" stroke="var(--accent-data)" stroke-width="1.6" />
+                <rect x="108" y="114" width="72" height="26" rx="5" fill="var(--wash-data)" stroke="var(--accent-data)" />
+                <text x="144" y="130" text-anchor="middle" fill="var(--accent-data)" font-size="8" font-weight="600">Parser JS</text>
+                <path d="M184 127 L198 127" stroke="var(--accent-meal)" stroke-width="1.6" />
+                <rect x="200" y="114" width="54" height="26" rx="5" fill="var(--accent-meal)" />
+                <text x="227" y="130" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="600">PDF</text>
+              </svg>
+            </a>
           </div>
         </article>
       </div>
@@ -392,86 +489,17 @@
       </div>
     </section>
 
-    <!-- BAND 5: CONTACTO DIRECTO DE BAJA FRICCIÓN (0 COOKIES, 0 SERVIDORES) -->
-    <section class="band band-last no-print" id="contacto" aria-labelledby="h-contacto">
+    <!-- BAND 5: CIERRE LIGERO HACIA /contacto/ -->
+    <section class="band band-last no-print" aria-labelledby="h-contacto">
       <div class="container-narrow">
-        <div class="section-heading">
-          <h2 id="h-contacto" data-i18n="hContact">Contacto directo y disponibilidad</h2>
-          <span class="mono" style="font-size:0.76rem;color:var(--accent-data);" data-i18n="cSla">Respuesta &lt; 24–48 h · UTC-5</span>
-        </div>
-
-        <p data-i18n="cLead" data-i18n-html="1">
-          Escríbeme directamente sin formularios intermedios ni rastreadores. Elige el motivo para abrir un correo preestructurado o copia mi dirección (<code class="nw">alex.imba95@gmail.com</code>). Trabajo en <strong>español nativo</strong> e <strong>inglés profesional diario</strong>, con solapamiento completo con Américas (EST/CST) y jornada matutina con Europa.
-        </p>
-
-        <div class="route-grid" style="margin-top:1.1rem;">
-          <a class="route-card" href="mailto:alex.imba95@gmail.com?subject=Rol%20remoto%20UX%20Research%20%2F%20Behavioral%20Data&amp;body=Hola%20Alexander%2C%0A%0AOrganizaci%C3%B3n%20%2F%20Producto%3A%20%0ARol%20y%20modalidad%3A%20%0AContexto%20breve%3A%20" data-i18n-href="c1Href">
-            <div>
-              <div class="route-kicker" data-i18n="ct1k">Reclutamiento Tech</div>
-              <h3 data-i18n="ct1t">Roles remotos UX / Datos / IA</h3>
-              <p data-i18n="ct1d">UX Research (EdTech, SaaS/POS B2B), ResearchOps, Behavioral Data y evaluación humana de IA (RLHF).</p>
-            </div>
-            <span class="route-cta" data-i18n="ct1c">Escribir correo →</span>
-          </a>
-
-          <a class="route-card route-data" href="mailto:alex.imba95@gmail.com?subject=Consultor%C3%ADa%20MEAL%20%2F%20Indicadores%20%2F%20Auditor%C3%ADa%20UX&amp;body=Hola%20Alexander%2C%0A%0AOrganizaci%C3%B3n%20(ONG%20%2F%20Empresa%20%2F%20Instituci%C3%B3n)%3A%20%0AAlcance%20o%20TdR%3A%20%0APlazo%20estimado%3A%20" data-i18n-href="c2Href">
-            <div>
-              <div class="route-kicker" data-i18n="ct2k">ONG · ONU · Consultoras</div>
-              <h3 data-i18n="ct2t">Consultoría MEAL y Auditoría UX</h3>
-              <p data-i18n="ct2d">Sistemas de Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL), líneas base, Kobo/Power BI y auditorías heurísticas.</p>
-            </div>
-            <span class="route-cta" data-i18n="ct2c">Solicitar propuesta →</span>
-          </a>
-
-          <a class="route-card" href="mailto:alex.imba95@gmail.com?subject=Docencia%20%2F%20Investigaci%C3%B3n%20%2F%20Ponencia&amp;body=Hola%20Alexander%2C%0A%0AInstituci%C3%B3n%20o%20programa%3A%20%0ATema%20(docencia%2C%20comit%C3%A9%2C%20ponencia%20o%20coautor%C3%ADa)%3A%20%0AFechas%20estimadas%3A%20" data-i18n-href="c3Href">
-            <div>
-              <div class="route-kicker" data-i18n="ct3k">Universidades · Comités</div>
-              <h3 data-i18n="ct3t">Docencia e Investigación</h3>
-              <p data-i18n="ct3d">Cátedras y talleres en psicometría, métodos mixtos, UX Research, R/Python y ciencia abierta FAIR; ponencias y pares.</p>
-            </div>
-            <span class="route-cta" data-i18n="ct3c">Proponer colaboración →</span>
-          </a>
-        </div>
-
-        <div class="inline-links" style="margin-top:1.15rem;">
-          <button type="button" class="btn-sober btn-sober-primary" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmailFull">Copiar correo (alex.imba95@gmail.com)</button>
-          <a class="btn-sober" href="https://www.linkedin.com/in/jaimealexanderimbaquingocastro/" target="_blank" rel="noopener noreferrer" data-i18n="ctLi">Mensaje en LinkedIn ↗</a>
-          <button type="button" class="btn-sober" data-copy-target="exec-pitch-txt" data-copied-key="copiedBio" data-i18n="ctPitchBtn">Copiar ficha de 4 líneas (para reenviar)</button>
-        </div>
-
-        <p id="exec-pitch-txt" class="sr-only" data-i18n="ctPitchTxt">Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro) — Co-Lead UX Research (Oppia Foundation, remoto EN), Magíster en Psicología Clínica (UNEMI, 2026), Especialización Big Data y Redes (FLACSO, en curso) y certificación MEAL DPro. Experiencia en UX para EdTech/SaaS B2B/IA (RLHF), sistemas de Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL) offline-first (+1.230 beneficiarios; 30 %→65 % cumplimiento) y ciencia abierta FAIR (Zenodo DOI 10.5281/zenodo.24615508). Contacto: alex.imba95@gmail.com · https://alexandericastro.github.io/portafolio/</p>
-
-        <details class="inline-details" style="margin-top:1rem;">
-          <summary data-i18n="ctQuickSum">Preparar mensaje rápido en el navegador (opcional · 0 cookies · 0 servidores)</summary>
-          <div class="inline-panel">
-            <div class="quick-form">
-              <div>
-                <label for="qc-topic" data-i18n="qcTopicLbl">Motivo</label>
-                <select id="qc-topic" class="tool-select">
-                  <option value="Rol remoto UX Research / Behavioral Data" data-i18n="qcOpt1">Rol remoto UX Research / Behavioral Data</option>
-                  <option value="Consultoría MEAL / Indicadores / Auditoría UX" data-i18n="qcOpt2">Consultoría MEAL / Indicadores / Auditoría UX</option>
-                  <option value="Docencia / Investigación / Ponencia" data-i18n="qcOpt3">Docencia / Investigación / Ponencia</option>
-                </select>
-              </div>
-              <div>
-                <label for="qc-org" data-i18n="qcOrgLbl">Organización o proyecto</label>
-                <input id="qc-org" type="text" class="tool-inp" data-i18n-placeholder="qcOrgPh" placeholder="Ej. Equipo de producto, ONG o universidad" />
-              </div>
-              <div>
-                <label for="qc-msg" data-i18n="qcMsgLbl">Contexto breve</label>
-                <textarea id="qc-msg" class="tool-ta" style="min-height:92px;" data-i18n-placeholder="qcMsgPh" placeholder="Describe el rol, alcance o fechas estimadas..."></textarea>
-              </div>
-              <div class="inline-links" style="margin-top:0.2rem;">
-                <a id="qc-mailto" class="btn-sober btn-sober-primary" href="mailto:alex.imba95@gmail.com" data-i18n="qcOpenMail">Abrir en mi cliente de correo →</a>
-                <button type="button" id="qc-copy" class="btn-sober" data-i18n="qcCopyTxt">Copiar texto del mensaje</button>
-              </div>
-            </div>
+        <div class="case-contact-box" style="margin-top:0;">
+          <h2 id="h-contacto" style="font-size:1.12rem;margin:0 0 0.4rem;" data-i18n="hContact">¿Conversamos sobre un rol, consultoría MEAL o auditoría UX?</h2>
+          <p data-i18n="cLead">El contacto directo, la disponibilidad (UTC-5 · ES/EN), la ficha copiable de 4 líneas y los perfiles verificados tienen ahora su propia página sin distracciones.</p>
+          <div class="inline-links" style="margin:0;">
+            <a href="/contacto/" class="btn-sober btn-sober-primary" data-i18n="goContactPage">Ir a Contacto directo →</a>
+            <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmail">Copiar correo</button>
           </div>
-        </details>
-
-        <p style="margin-top:1rem;font-size:0.82rem;color:var(--text-muted);" data-i18n="ctPriv" data-i18n-html="1">
-          Privacidad por diseño: comunicación directa por correo o LinkedIn, sin formularios de terceros ni cookies de seguimiento. <a href="/privacidad/">Ver aviso técnico →</a>
-        </p>
+        </div>
       </div>
     </section>
   </main>
@@ -486,6 +514,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
+        <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>
       </div>
@@ -498,7 +527,7 @@
       es: {
         pageTitle: 'Portafolio UX en Tecnología, MEAL y CV — Alexander Imbaquingo',
         printMeta: 'Co-Lead UX Research (EdTech) · Especialista MEAL y Datos Conductuales · Magíster en Psicología Clínica (UNEMI, 2026) · MEAL DPro<br />Ecuador (UTC-5) · alex.imba95@gmail.com · alexandericastro.github.io · ORCID: 0009-0001-3526-946X · linkedin.com/in/jaimealexanderimbaquingocastro',
-        goContact: 'Contactar ↓',
+        goContact: 'Contacto →', goContactPage: 'Ir a Contacto directo →',
         langTitle: 'Idiomas y zona horaria',
         langBody: '<strong>Español</strong> (nativo) · <strong>Inglés</strong> (profesional diario en equipos remotos internacionales) · <strong>Portugués</strong> (lectura y documentación académica) · Base: <strong>Ecuador (UTC-5)</strong>.',
         eduCvTitle: 'Formación académica',
@@ -510,20 +539,20 @@
         pTitle: 'Portafolio aplicado, sistemas MEAL y CV',
         pLead: 'Casos de estudio verificables en <strong>UX Research para tecnología</strong> (EdTech global, SaaS/POS B2B, PWA offline-first y evaluación de IA/RLHF) y <strong>Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL)</strong>, junto a mi experiencia laboral, certificaciones y currículo imprimible. Trabajo en español nativo y a diario en inglés con equipos remotos distribuidos.',
         hCases: 'Casos de estudio seleccionados',
-        btnInv: 'Investigación →', openDeepCase: 'Leer caso de estudio completo →', linkUxPillar: 'Ver metodología UX Research →',
+        btnInv: 'Investigación →', openDeepCase: 'Leer caso de estudio completo →', linkUxPillar: 'Ver pilar UX Research →',
         c1tag: 'EdTech Global · 2026–Presente',
         c1t: 'Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional',
         c1m2: 'Remoto global (Inglés)', c1m3: 'Usabilidad y carga cognitiva',
         c1d: 'Coliderazgo de operaciones de investigación UX para una plataforma educativa abierta: evaluación de usabilidad y carga cognitiva en baja conectividad y guías modulares de onboarding para equipos distribuidos.',
-        c2tag: 'Tecnología Cívica & MEAL · Demos Independientes · 0 PII',
+        c2tag: 'Demos Independientes · 0 PII',
         c2t: 'Sistemas de campo offline-first — Enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF',
         c2m1: 'HTML/JS local sin backend', c2m2: 'Datos 100 % ficticios (0 PII)',
         c2d: 'Dos patrones técnicos propios e independientes (no afiliados a ninguna ONG ni institución) construidos para zonas con mala conectividad: prototipo abierto de enrutamiento territorial (TerritoryOps PWA) y generación local de reportes rurales auditables.',
-        c2l1: 'Demo independiente (TerritoryOps · 0 PII) ↗', c2l2: 'Código en GitHub ↗',
+        c2l1: 'Demo 0 PII ↗', c2l2: 'GitHub ↗',
         c3t: 'Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal',
         c3m1: 'Auditoría de 43 láminas', c3m3: 'Sincronización y «fiado»',
         c3d: 'Evaluación heurística independiente (seleccionada por el equipo de producto) de flujos de cobro para microcomercios latinoamericanos: diagnóstico UAT de caídas de sincronización offline/online, escáner de códigos de barra y reglas de negocio para un módulo de crédito informal.',
-        c3l1: 'Ver auditoría completa en Canva (43 láminas) ↗',
+        c3l1: 'Canva (43 láminas) ↗',
         hExp: 'Experiencia profesional (CV)',
         dt1: 'Sep. 2026 – Presente', dt1b: '2026 · Remoto', dt1c: '2026 · Remoto (EN)', dt2: 'Dic. 2025 – May. 2026', dt3a: 'Oct. – Dic. 2025', dt3: 'Jun. 2024 – Oct. 2025', dt4: 'Mar. 2023 – Mar. 2024',
         deg1b: 'Scale AI (Outlier) — AI Evaluator & Psychological Safety Reviewer (RLHF)',
@@ -548,27 +577,13 @@
         cert7: '<strong>Lengua de Señas Ecuatoriana y Sistema Braille</strong><span class="cert-org">GADM Ibarra</span>',
         ctaAcadT: 'Metodología por área y ciencia abierta:',
         ctaAcadB: ' explora métodos y entregables en <a href="/ux-research/">UX Research</a>, <a href="/meal/">MEAL</a> e <a href="/investigacion/">Investigación</a>, o consulta directamente <a href="/publicaciones/">Publicaciones →</a> y <a href="/datos/">Datos y Código →</a>.',
-        hContact: 'Contacto directo y disponibilidad', cSla: 'Respuesta < 24–48 h · UTC-5',
-        cLead: 'Escríbeme directamente sin formularios intermedios ni rastreadores. Elige el motivo para abrir un correo preestructurado o copia mi dirección (<code class="nw">alex.imba95@gmail.com</code>). Trabajo en <strong>español nativo</strong> e <strong>inglés profesional diario</strong>, con solapamiento completo con Américas (EST/CST) y jornada matutina con Europa.',
-        c1Href: 'mailto:alex.imba95@gmail.com?subject=Rol%20remoto%20UX%20Research%20%2F%20Behavioral%20Data&body=Hola%20Alexander%2C%0A%0AOrganizaci%C3%B3n%20%2F%20Producto%3A%20%0ARol%20y%20modalidad%3A%20%0AContexto%20breve%3A%20',
-        c2Href: 'mailto:alex.imba95@gmail.com?subject=Consultor%C3%ADa%20MEAL%20%2F%20Indicadores%20%2F%20Auditor%C3%ADa%20UX&body=Hola%20Alexander%2C%0A%0AOrganizaci%C3%B3n%20(ONG%20%2F%20Empresa%20%2F%20Instituci%C3%B3n)%3A%20%0AAlcance%20o%20TdR%3A%20%0APlazo%20estimado%3A%20',
-        c3Href: 'mailto:alex.imba95@gmail.com?subject=Docencia%20%2F%20Investigaci%C3%B3n%20%2F%20Ponencia&body=Hola%20Alexander%2C%0A%0AInstituci%C3%B3n%20o%20programa%3A%20%0ATema%20(docencia%2C%20comit%C3%A9%2C%20ponencia%20o%20coautor%C3%ADa)%3A%20%0AFechas%20estimadas%3A%20',
-        ct1k: 'Reclutamiento Tech', ct1t: 'Roles remotos UX / Datos / IA', ct1d: 'UX Research (EdTech, SaaS/POS B2B), ResearchOps, Behavioral Data y evaluación humana de IA (RLHF).', ct1c: 'Escribir correo →',
-        ct2k: 'ONG · ONU · Consultoras', ct2t: 'Consultoría MEAL y Auditoría UX', ct2d: 'Sistemas de Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL), líneas base, Kobo/Power BI y auditorías heurísticas.', ct2c: 'Solicitar propuesta →',
-        ct3k: 'Universidades · Comités', ct3t: 'Docencia e Investigación', ct3d: 'Cátedras y talleres en psicometría, métodos mixtos, UX Research, R/Python y ciencia abierta FAIR; ponencias y pares.', ct3c: 'Proponer colaboración →',
-        copyEmailFull: 'Copiar correo (alex.imba95@gmail.com)', ctLi: 'Mensaje en LinkedIn ↗', ctPitchBtn: 'Copiar ficha de 4 líneas (para reenviar)',
-        ctPitchTxt: 'Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro) — Co-Lead UX Research (Oppia Foundation, remoto EN), Magíster en Psicología Clínica (UNEMI, 2026), Especialización Big Data y Redes (FLACSO, en curso) y certificación MEAL DPro. Experiencia en UX para EdTech/SaaS B2B/IA (RLHF), sistemas de Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL) offline-first (+1.230 beneficiarios; 30 %→65 % cumplimiento) y ciencia abierta FAIR (Zenodo DOI 10.5281/zenodo.24615508). Contacto: alex.imba95@gmail.com · https://alexandericastro.github.io/portafolio/',
-        ctQuickSum: 'Preparar mensaje rápido en el navegador (opcional · 0 cookies · 0 servidores)',
-        qcTopicLbl: 'Motivo', qcOpt1: 'Rol remoto UX Research / Behavioral Data', qcOpt2: 'Consultoría MEAL / Indicadores / Auditoría UX', qcOpt3: 'Docencia / Investigación / Ponencia',
-        qcOrgLbl: 'Organización o proyecto', qcOrgPh: 'Ej. Equipo de producto, ONG o universidad',
-        qcMsgLbl: 'Contexto breve', qcMsgPh: 'Describe el rol, alcance o fechas estimadas...',
-        qcOpenMail: 'Abrir en mi cliente de correo →', qcCopyTxt: 'Copiar texto del mensaje',
-        ctPriv: 'Privacidad por diseño: comunicación directa por correo o LinkedIn, sin formularios de terceros ni cookies de seguimiento. <a href="/privacidad/">Ver aviso técnico →</a>'
+        hContact: '¿Conversamos sobre un rol, consultoría MEAL o auditoría UX?',
+        cLead: 'El contacto directo, la disponibilidad (UTC-5 · ES/EN), la ficha copiable de 4 líneas y los perfiles verificados tienen ahora su propia página sin distracciones.'
       },
       en: {
         pageTitle: 'Tech UX Research Portfolio, MEAL & CV — Alexander Imbaquingo',
         printMeta: 'Co-Lead UX Research (EdTech) · MEAL & Behavioral Data Specialist · M.S. Clinical Psychology (UNEMI, 2026) · MEAL DPro<br />Ecuador (UTC-5) · alex.imba95@gmail.com · alexandericastro.github.io · ORCID: 0009-0001-3526-946X · linkedin.com/in/jaimealexanderimbaquingocastro',
-        goContact: 'Contact ↓',
+        goContact: 'Contact →', goContactPage: 'Go to Direct Contact →',
         langTitle: 'Languages & Timezone',
         langBody: '<strong>Spanish</strong> (native) · <strong>English</strong> (daily professional collaboration in distributed global teams) · <strong>Portuguese</strong> (academic reading & documentation) · Base: <strong>Ecuador (UTC-5)</strong>.',
         eduCvTitle: 'Education',
@@ -580,20 +595,20 @@
         pTitle: 'Applied Portfolio, MEAL Systems & CV',
         pLead: 'Verifiable case studies in <strong>UX Research for technology</strong> (global EdTech, B2B SaaS/POS, offline-first PWAs, and AI/RLHF evaluation) and <strong>Monitoring, Evaluation, Accountability and Learning (MEAL)</strong>, paired with work history, certifications, and a printable CV. Native Spanish speaker collaborating daily in English with distributed global teams.',
         hCases: 'Selected Case Studies',
-        btnInv: 'Research →', openDeepCase: 'Read full case study →', linkUxPillar: 'View UX Research approach →',
+        btnInv: 'Research →', openDeepCase: 'Read full case study →', linkUxPillar: 'View UX Research pillar →',
         c1tag: 'Global EdTech · 2026–Present',
         c1t: 'Oppia Foundation — Scaling Mixed-Methods UX Research & ResearchOps',
         c1m2: 'Global Remote (English)', c1m3: 'Usability & cognitive load',
         c1d: 'Co-leading UX Research operations for a global open-source EdTech platform: usability and cognitive-load studies in low-connectivity settings plus modular onboarding guides for distributed teams.',
-        c2tag: 'Civic Tech & MEAL · Independent Demos · 0 PII',
+        c2tag: 'Independent Demos · 0 PII',
         c2t: 'Offline-First Field Systems — Territorial Routing PWA & EXIF/GPS-to-PDF Automation',
         c2m1: 'Zero-backend local HTML/JS', c2m2: '100% synthetic data (0 PII)',
         c2d: 'Two independent personal technical patterns (not affiliated with any NGO or agency) designed for low-connectivity field operations: an open territorial routing prototype (TerritoryOps PWA) and browser-local auditable rural reporting.',
-        c2l1: 'Independent Open Demo (TerritoryOps · 0 PII) ↗', c2l2: 'GitHub Code ↗',
+        c2l1: '0-PII Demo ↗', c2l2: 'GitHub ↗',
         c3t: 'Qhatu POS — 43-Slide Heuristic Audit & Informal Retail Credit UX',
         c3m1: '43-slide audit', c3m3: 'Offline sync & informal credit',
         c3d: 'Independent heuristic audit (selected by the product team) of checkout flows for Latin American micro-retailers: UAT bug hunting on offline/online sync drop-offs, barcode scanner flows, and business rules for an informal credit ("fiado") module.',
-        c3l1: 'View 43-slide audit deck on Canva ↗',
+        c3l1: 'Canva (43 slides) ↗',
         hExp: 'Work Experience (CV)',
         dt1: 'Sep 2026 – Present', dt1b: '2026 · Remote', dt1c: '2026 · Remote (EN)', dt2: 'Dec 2025 – May 2026', dt3a: 'Oct – Dec 2025', dt3: 'Jun 2024 – Oct 2025', dt4: 'Mar 2023 – Mar 2024',
         deg1b: 'Scale AI (Outlier) — AI Evaluator & Psychological Safety Reviewer (RLHF)',
@@ -618,27 +633,13 @@
         cert7: '<strong>Ecuadorian Sign Language &amp; Braille</strong><span class="cert-org">GADM Ibarra</span>',
         ctaAcadT: 'Methods by discipline & Open Science:',
         ctaAcadB: ' explore methods and deliverables in <a href="/ux-research/">UX Research</a>, <a href="/meal/">MEAL</a>, and <a href="/investigacion/">Research</a>, or jump to <a href="/publicaciones/">Publications →</a> and <a href="/datos/">Data &amp; Code →</a>.',
-        hContact: 'Direct Contact & Availability', cSla: 'Reply < 24–48 h · UTC-5',
-        cLead: 'Reach out directly with zero third-party forms or trackers. Pick a topic to launch a structured email or copy my address (<code class="nw">alex.imba95@gmail.com</code>). Native <strong>Spanish</strong> and daily professional <strong>English</strong>, full Americas overlap (EST/CST) and morning EU overlap.',
-        c1Href: 'mailto:alex.imba95@gmail.com?subject=Remote%20UX%20Research%20%2F%20Behavioral%20Data%20Role&body=Hi%20Alexander%2C%0A%0AOrganization%20%2F%20Product%3A%20%0ARole%20%26%20location%3A%20%0ABrief%20context%3A%20',
-        c2Href: 'mailto:alex.imba95@gmail.com?subject=MEAL%20Consulting%20%2F%20Indicators%20%2F%20UX%20Audit&body=Hi%20Alexander%2C%0A%0AOrganization%20(NGO%20%2F%20Company%20%2F%20Agency)%3A%20%0AScope%20or%20ToR%3A%20%0AEstimated%20timeline%3A%20',
-        c3Href: 'mailto:alex.imba95@gmail.com?subject=Teaching%20%2F%20Research%20%2F%20Speaking%20Inquiry&body=Hi%20Alexander%2C%0A%0AInstitution%20or%20program%3A%20%0ATopic%20(teaching%2C%20committee%2C%20talk%20or%20co-authorship)%3A%20%0AEstimated%20dates%3A%20',
-        ct1k: 'Tech Hiring', ct1t: 'Remote UX / Data / AI Roles', ct1d: 'UX Research (EdTech, B2B SaaS/POS), ResearchOps, Behavioral Data, and human AI evaluation (RLHF).', ct1c: 'Write email →',
-        ct2k: 'NGOs · UN · Consulting', ct2t: 'MEAL Consulting & UX Audits', ct2d: 'Monitoring, Evaluation, Accountability & Learning (MEAL) systems, baselines, Kobo/Power BI, and heuristic UX audits.', ct2c: 'Request proposal →',
-        ct3k: 'Universities · Committees', ct3t: 'Teaching & Research', ct3d: 'Lectures and workshops in psychometrics, mixed-methods UX, R/Python, and FAIR open science; talks and peer review.', ct3c: 'Propose collaboration →',
-        copyEmailFull: 'Copy email (alex.imba95@gmail.com)', ctLi: 'Message on LinkedIn ↗', ctPitchBtn: 'Copy 4-line summary (to forward)',
-        ctPitchTxt: 'Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro) — Co-Lead UX Research (Oppia Foundation, remote EN), M.S. Clinical Psychology (UNEMI, 2026), Big Data & Networks Specialization (FLACSO, in progress), MEAL DPro certified. Experience across EdTech/B2B SaaS UX, AI evaluation (RLHF), offline-first Monitoring, Evaluation, Accountability & Learning (MEAL) systems (1,230+ beneficiaries; 30%→65% compliance), and FAIR open science (Zenodo DOI 10.5281/zenodo.24615508). Contact: alex.imba95@gmail.com · https://alexandericastro.github.io/portafolio/',
-        ctQuickSum: 'Draft a quick message in your browser (optional · 0 cookies · 0 servers)',
-        qcTopicLbl: 'Topic', qcOpt1: 'Remote UX Research / Behavioral Data Role', qcOpt2: 'MEAL Consulting / Indicators / UX Audit', qcOpt3: 'Teaching / Research / Speaking',
-        qcOrgLbl: 'Organization or project', qcOrgPh: 'e.g. Product team, NGO, or university',
-        qcMsgLbl: 'Brief context', qcMsgPh: 'Describe the role, scope, or timeline...',
-        qcOpenMail: 'Open in my email app →', qcCopyTxt: 'Copy message text',
-        ctPriv: 'Privacy by design: direct email or LinkedIn contact, zero third-party forms or tracking cookies. <a href="/privacidad/">Technical notice →</a>'
+        hContact: 'Want to discuss a remote role, MEAL consulting, or UX audit?',
+        cLead: 'Direct email routes, timezone availability (UTC-5 · EN/ES), the 4-line forwardable pitch, and verified profiles now live on their own focused page.'
       },
       pt: {
         pageTitle: 'Portfólio UX em Tecnologia, MEAL e CV — Alexander Imbaquingo',
         printMeta: 'Co-Lead UX Research (EdTech) · Especialista MEAL e Dados Comportamentais · Mestre em Psicologia Clínica (UNEMI, 2026) · MEAL DPro<br />Equador (UTC-5) · alex.imba95@gmail.com · alexandericastro.github.io · ORCID: 0009-0001-3526-946X · linkedin.com/in/jaimealexanderimbaquingocastro',
-        goContact: 'Contato ↓',
+        goContact: 'Contato →', goContactPage: 'Ir para Contato direto →',
         langTitle: 'Idiomas e fuso horário',
         langBody: '<strong>Espanhol</strong> (nativo) · <strong>Inglês</strong> (profissional diário em equipes remotas globais) · <strong>Português</strong> (leitura e documentação acadêmica) · Base: <strong>Equador (UTC-5)</strong>.',
         eduCvTitle: 'Formação acadêmica',
@@ -650,20 +651,20 @@
         pTitle: 'Portfólio aplicado, sistemas MEAL e CV',
         pLead: 'Estudos de caso verificáveis em <strong>UX Research para tecnologia</strong> (EdTech global, SaaS/POS B2B, PWAs offline-first e avaliação de IA/RLHF) e <strong>Monitoramento, Avaliação, Prestação de Contas e Aprendizagem (MEAL)</strong>, junto à experiência, certificações e currículo imprimível. Espanhol nativo e colaboração diária em inglês.',
         hCases: 'Estudos de caso selecionados',
-        btnInv: 'Pesquisa →', openDeepCase: 'Ler caso de estudo completo →', linkUxPillar: 'Ver abordagem UX Research →',
+        btnInv: 'Pesquisa →', openDeepCase: 'Ler caso de estudo completo →', linkUxPillar: 'Ver pilar UX Research →',
         c1tag: 'EdTech Global · 2026–Atual',
         c1t: 'Oppia Foundation — Escala de UX Research e ResearchOps em equipe global',
         c1m2: 'Remoto global (Inglês)', c1m3: 'Usabilidade e carga cognitiva',
         c1d: 'Coliderança de operações de pesquisa UX em plataforma EdTech aberta: estudos de usabilidade e carga cognitiva em baixa conectividade e guias modulares de onboarding.',
-        c2tag: 'Tecnologia Cívica & MEAL · Demos Independentes · 0 PII',
+        c2tag: 'Demos Independentes · 0 PII',
         c2t: 'Sistemas de campo offline-first — Roteamento territorial (PWA) e automação EXIF/GPS → PDF',
         c2m1: 'HTML/JS local sem backend', c2m2: 'Dados 100% fictícios (0 PII)',
         c2d: 'Dois padrões técnicos independentes (sem afiliação a nenhuma ONG ou órgão público) para zonas sem sinal estável: protótipo aberto TerritoryOps PWA e geração local de relatórios rurais auditáveis.',
-        c2l1: 'Demo independente (TerritoryOps · 0 PII) ↗', c2l2: 'Código no GitHub ↗',
+        c2l1: 'Demo 0 PII ↗', c2l2: 'GitHub ↗',
         c3t: 'Qhatu POS — Auditoria heurística (43 telas) e crédito informal',
         c3m1: 'Auditoria de 43 lâminas', c3m3: 'Sync offline e crédito informal',
         c3d: 'Avaliação heurística independente (selecionada pela equipe de produto) de fluxos de caixa para microcomércios latino-americanos, diagnosticando falhas de sincronização offline/online, leitor de código de barras e regras para crédito informal.',
-        c3l1: 'Ver auditoria completa no Canva (43 telas) ↗',
+        c3l1: 'Canva (43 telas) ↗',
         hExp: 'Experiência profissional (CV)',
         dt1: 'Set. 2026 – Atual', dt1b: '2026 · Remoto', dt1c: '2026 · Remoto (EN)', dt2: 'Dez. 2025 – Mai. 2026', dt3a: 'Out. – Dez. 2025', dt3: 'Jun. 2024 – Out. 2025', dt4: 'Mar. 2023 – Mar. 2024',
         deg1b: 'Scale AI (Outlier) — AI Evaluator & Psychological Safety Reviewer (RLHF)',
@@ -688,57 +689,11 @@
         cert7: '<strong>Língua de Sinais Equatoriana e Sistema Braille</strong><span class="cert-org">GADM Ibarra</span>',
         ctaAcadT: 'Métodos por área e ciência aberta:',
         ctaAcadB: ' explore métodos e entregáveis em <a href="/ux-research/">UX Research</a>, <a href="/meal/">MEAL</a> e <a href="/investigacion/">Pesquisa</a>, ou acesse <a href="/publicaciones/">Publicações →</a> e <a href="/datos/">Dados e Código →</a>.',
-        hContact: 'Contato direto e disponibilidade', cSla: 'Resposta < 24–48 h · UTC-5',
-        cLead: 'Escreva diretamente sem formulários de terceiros nem rastreadores. Escolha o assunto para abrir um e-mail estruturado ou copie meu endereço (<code class="nw">alex.imba95@gmail.com</code>). <strong>Espanhol nativo</strong> e <strong>inglês profissional diário</strong>, fuso UTC-5.',
-        c1Href: 'mailto:alex.imba95@gmail.com?subject=Vaga%20remota%20UX%20Research%20%2F%20Behavioral%20Data&body=Ol%C3%A1%20Alexander%2C%0A%0AOrganiza%C3%A7%C3%A3o%20%2F%20Produto%3A%20%0AVaga%20e%20modalidade%3A%20%0AContexto%20breve%3A%20',
-        c2Href: 'mailto:alex.imba95@gmail.com?subject=Consultoria%20MEAL%20%2F%20Indicadores%20%2F%20Auditoria%20UX&body=Ol%C3%A1%20Alexander%2C%0A%0AOrganiza%C3%A7%C3%A3o%3A%20%0AEscopo%20ou%20TdR%3A%20%0APrazo%20estimado%3A%20',
-        c3Href: 'mailto:alex.imba95@gmail.com?subject=Doc%C3%AAncia%20%2F%20Pesquisa%20%2F%20Palestra&body=Ol%C3%A1%20Alexander%2C%0A%0AInstitui%C3%A7%C3%A3o%3A%20%0ATema%3A%20%0ADatas%20estimadas%3A%20',
-        ct1k: 'Vagas Tech', ct1t: 'Vagas remotas UX / Dados / IA', ct1d: 'UX Research (EdTech, SaaS/POS B2B), ResearchOps, Behavioral Data e avaliação humana de IA (RLHF).', ct1c: 'Escrever e-mail →',
-        ct2k: 'ONGs · ONU · Consultoria', ct2t: 'Consultoria MEAL e Auditoria UX', ct2d: 'Sistemas de Monitoramento, Avaliação, Prestação de Contas e Aprendizagem (MEAL), linhas de base, Kobo/Power BI e auditorias UX.', ct2c: 'Solicitar proposta →',
-        ct3k: 'Universidades · Bancas', ct3t: 'Docência e Pesquisa', ct3d: 'Aulas e oficinas em psicometria, métodos mistos, UX Research, R/Python e ciência aberta FAIR.', ct3c: 'Propor colaboração →',
-        copyEmailFull: 'Copiar e-mail (alex.imba95@gmail.com)', ctLi: 'Mensagem no LinkedIn ↗', ctPitchBtn: 'Copiar resumo de 4 linhas (para encaminhar)',
-        ctPitchTxt: 'Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro) — Co-Lead UX Research (Oppia Foundation, remoto EN), Mestre em Psicologia Clínica (UNEMI, 2026), Especialização em Big Data e Redes (FLACSO, em andamento) e certificação MEAL DPro. Experiência em UX para EdTech/SaaS B2B/IA (RLHF), sistemas de Monitoramento, Avaliação, Prestação de Contas e Aprendizagem (MEAL) offline-first (+1.230 beneficiários; 30%→65% conformidade) e ciência aberta FAIR (Zenodo DOI 10.5281/zenodo.24615508). Contato: alex.imba95@gmail.com · https://alexandericastro.github.io/portafolio/',
-        ctQuickSum: 'Preparar mensagem rápida no navegador (opcional · 0 cookies · 0 servidores)',
-        qcTopicLbl: 'Assunto', qcOpt1: 'Vaga remota UX Research / Behavioral Data', qcOpt2: 'Consultoria MEAL / Indicadores / Auditoria UX', qcOpt3: 'Docência / Pesquisa / Palestra',
-        qcOrgLbl: 'Organização ou projeto', qcOrgPh: 'Ex.: Equipe de produto, ONG ou universidade',
-        qcMsgLbl: 'Contexto breve', qcMsgPh: 'Descreva a vaga, escopo ou prazos...',
-        qcOpenMail: 'Abrir no meu cliente de e-mail →', qcCopyTxt: 'Copiar texto da mensagem',
-        ctPriv: 'Privacidade por design: contato direto por e-mail ou LinkedIn, zero formulários de terceiros ou cookies. <a href="/privacidad/">Ver aviso técnico →</a>'
+        hContact: 'Vamos conversar sobre uma vaga, consultoria MEAL ou auditoria UX?',
+        cLead: 'O contato direto, a disponibilidade (UTC-5 · ES/EN), o resumo de 4 linhas e os perfis verificados agora têm sua própria página dedicada.'
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206p" defer></script>
-  <script>
-    (function () {
-      var topicEl = document.getElementById('qc-topic');
-      var orgEl = document.getElementById('qc-org');
-      var msgEl = document.getElementById('qc-msg');
-      var mailEl = document.getElementById('qc-mailto');
-      var copyEl = document.getElementById('qc-copy');
-      if (!topicEl || !mailEl) return;
-      function build() {
-        var selOpt = topicEl.options[topicEl.selectedIndex];
-        var subj = (selOpt ? selOpt.textContent : topicEl.value) + (orgEl.value.trim() ? ' — ' + orgEl.value.trim() : '');
-        var body = (orgEl.value.trim() ? 'Organización / Organization: ' + orgEl.value.trim() + '\n\n' : '') + (msgEl.value.trim() || '');
-        mailEl.setAttribute('href', 'mailto:alex.imba95@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body));
-        return 'Para: alex.imba95@gmail.com\nAsunto: ' + subj + '\n\n' + body;
-      }
-      topicEl.addEventListener('change', build);
-      orgEl.addEventListener('input', build);
-      msgEl.addEventListener('input', build);
-      document.addEventListener('site:langchange', build);
-      if (copyEl) {
-        copyEl.addEventListener('click', function () {
-          var txt = build();
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(txt).then(function () {
-              if (window.SiteEngine && window.SiteEngine.showToast) window.SiteEngine.showToast('Texto copiado / Copied');
-            }).catch(function () {});
-          }
-        });
-      }
-      build();
-    })();
-  </script>
+  <script src="/assets/js/site.js?v=20261206q" defer></script>
 </body>
 </html>

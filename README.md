@@ -2,7 +2,7 @@
 
 Official academic, UX Research, MEAL, and Open Science portal of **Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo)**.
 
-## Site Architecture (Topic Cluster · 16 Canonical Indexable Pages + 404)
+## Site Architecture (Topic Cluster · 17 Canonical Indexable Pages + 404)
 - `/` — Executive profile, verified impact strip, role-based routes, and academic credentials
 - `/ux-research/` — Specialty pillar: UX Research in Technology & AI (4-stage methodology, deliverables, ResearchOps, RLHF, FAQ)
 - `/meal/` — Specialty pillar: Monitoring, Evaluation, Accountability & Learning (MEAL DPro methodology, verified field table across +1,230 beneficiaries, 0-PII ethics, FAQ)
@@ -16,6 +16,7 @@ Official academic, UX Research, MEAL, and Open Science portal of **Jaime Alexand
 - `/portafolio/oppia-ux-research/` — Dedicated UX Case Study: Oppia Foundation (EdTech global, ResearchOps & low-connectivity usability)
 - `/portafolio/qhatu-pos-ux/` — Dedicated UX Case Study: Qhatu POS (43-slide B2B heuristic & UAT audit, offline sync & informal credit UX)
 - `/portafolio/sistemas-campo-offline/` — Dedicated Technical Case: Independent 0-PII offline-first field patterns (`TerritoryOps PWA` & browser-local `EXIF/GPS → PDF`)
+- `/contacto/` — Dedicated 0-cookie direct contact hub (3 area-coded routes, forwardable pitch, quick composer, verified profiles)
 - `/privacidad/` — Zero-cookie privacy notice (LOPDP Ecuador & EU GDPR/ePrivacy Art. 5.3)
 - `/llms.txt` & `/llms-full.txt` — Structured agent-first profile & full verified knowledge base
 - `/.well-known/agent-card.json`, `/feed.xml`, `/feed.json`, `/portafolio/resume.json` — Machine-readable discovery and syndication endpoints
