@@ -56,11 +56,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -143,7 +144,7 @@
         <a href="/" aria-current="page" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
@@ -175,7 +176,7 @@
       <a href="/" aria-current="page" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
-      <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
       <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -342,6 +343,7 @@
       <div class="container-narrow">
         <div class="section-heading">
           <h2 id="sec-edu" data-i18n="hEdu">Formación académica y títulos</h2>
+          <a href="/cv/" class="mono" style="font-size:0.8rem;" data-i18n="seeCv">Ver CV completo →</a>
         </div>
 
         <ul class="edu-list">
@@ -394,7 +396,8 @@
         <a href="/investigacion/">Investigación</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
+        <a href="/cv/" data-i18n="navCv">CV</a>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="/llms.txt">llms.txt</a>
@@ -452,7 +455,8 @@
     "imp2v": "Días → horas",
     "r1sub": "Ver casos",
     "r2sub": "Ver casos",
-    "r3sub": "Publicaciones"
+    "r3sub": "Publicaciones",
+    "seeCv": "Ver CV completo →"
   },
   "en": {
     "pageTitle": "Alexander Imbaquingo — Tech UX Research, MEAL & Psychometrics",
@@ -500,7 +504,8 @@
     "imp2v": "Days → hours",
     "r1sub": "Case studies",
     "r2sub": "Case studies",
-    "r3sub": "Publications"
+    "r3sub": "Publications",
+    "seeCv": "View full CV →"
   },
   "pt": {
     "pageTitle": "Alexander Imbaquingo — UX Research em Tecnologia, MEAL e Psicometria",
@@ -548,10 +553,11 @@
     "imp2v": "Dias → horas",
     "r1sub": "Ver casos",
     "r2sub": "Ver casos",
-    "r3sub": "Publicações"
+    "r3sub": "Publicações",
+    "seeCv": "Ver CV completo →"
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>

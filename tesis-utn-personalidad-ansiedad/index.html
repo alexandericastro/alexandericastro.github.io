@@ -58,11 +58,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -561,6 +562,6 @@ ER  -</pre></div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>

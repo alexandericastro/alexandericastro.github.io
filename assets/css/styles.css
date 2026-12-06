@@ -100,11 +100,24 @@ html[data-theme="dark"] body.theme-research {
   --accent-subtle: rgba(99, 203, 166, 0.11);
 }
 
+/* Cross-Document View Transitions (eliminates Opera/Chrome dark flash between pages) */
+@view-transition { navigation: auto; }
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 130ms;
+  animation-timing-function: ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none; }
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
   margin: 0;
   padding: 0;
+  background-color: var(--bg-page);
   scroll-padding-top: 80px;
   scrollbar-gutter: stable;
   scroll-behavior: smooth;

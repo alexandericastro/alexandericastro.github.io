@@ -52,11 +52,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -135,7 +136,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
@@ -167,7 +168,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
-      <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio</a>
       <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -184,7 +185,7 @@
         <nav class="breadcrumb" aria-label="Ruta" data-i18n-aria="ariaBreadcrumb">
           <ol class="breadcrumb-list">
             <li><a href="/" data-i18n="navBio">Inicio</a></li>
-            <li><a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a></li>
+            <li><a href="/portafolio/" data-i18n="navPort">Portafolio</a></li>
             <li><a href="/meal/">MEAL</a></li>
             <li><span aria-current="page" data-i18n="bcCur">Sistemas Offline-First</span></li>
           </ol>
@@ -210,7 +211,7 @@
           En operaciones de campo con cientos de familias distribuidas en múltiples sectores, depender de mensajes sueltos y hojas de cálculo genera duplicidades, pérdidas de seguimiento y baja visibilidad semanal. Como solución ligera sin esperar infraestructura TI compleja, diseñé una aplicación web progresiva (PWA) enfocada en organización por sectores, consulta rápida y trazabilidad de estado.
         </p>
         <p data-i18n="p1b" data-i18n-html="1">
-          En experiencia laboral previa gestionando seguimiento territorial de <strong>610 familias en 17 sectores</strong> (documentada en mi <a href="/portafolio/#h-exp">CV</a>), la adopción de flujos de autogestión y seguimiento unificado contribuyó a elevar el cumplimiento operativo del <strong>30 % al 65 % en 5 meses</strong>.
+          En experiencia laboral previa gestionando seguimiento territorial de <strong>610 familias en 17 sectores</strong> (documentada en mi <a href="/cv/#h-exp">CV</a>), la adopción de flujos de autogestión y seguimiento unificado contribuyó a elevar el cumplimiento operativo del <strong>30 % al 65 % en 5 meses</strong>.
         </p>
         <div class="inline-links" style="margin:0.65rem 0 1.35rem;">
           <a href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" class="btn-sober btn-sober-primary" data-i18n="btnDemo">Abrir demo TerritoryOps PWA (datos ficticios) ↗</a>
@@ -301,7 +302,8 @@
         <a href="/investigacion/">Investigación</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
+        <a href="/cv/" data-i18n="navCv">CV</a>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
       </div>
@@ -321,7 +323,7 @@
     "ethB": " las demos y patrones documentados aquí son <strong>recreaciones independientes con datos 100 % sintéticos (0 PII)</strong>. Ilustran el método de trabajo y no contienen información real ni representan software oficial de ninguna ONG o entidad pública.",
     "h1c": "1. Patrón A — Enrutamiento territorial autogestionado (TerritoryOps PWA)",
     "p1": "En operaciones de campo con cientos de familias distribuidas en múltiples sectores, depender de mensajes sueltos y hojas de cálculo genera duplicidades, pérdidas de seguimiento y baja visibilidad semanal. Como solución ligera sin esperar infraestructura TI compleja, diseñé una aplicación web progresiva (PWA) enfocada en organización por sectores, consulta rápida y trazabilidad de estado.",
-    "p1b": "En experiencia laboral previa gestionando seguimiento territorial de <strong>610 familias en 17 sectores</strong> (documentada en mi <a href=\"/portafolio/#h-exp\">CV</a>), la adopción de flujos de autogestión y seguimiento unificado contribuyó a elevar el cumplimiento operativo del <strong>30 % al 65 % en 5 meses</strong>.",
+    "p1b": "En experiencia laboral previa gestionando seguimiento territorial de <strong>610 familias en 17 sectores</strong> (documentada en mi <a href=\"/cv/#h-exp\">CV</a>), la adopción de flujos de autogestión y seguimiento unificado contribuyó a elevar el cumplimiento operativo del <strong>30 % al 65 % en 5 meses</strong>.",
     "btnDemo": "Abrir demo TerritoryOps PWA (datos ficticios) ↗",
     "btnGh": "Ver código en GitHub ↗",
     "h2c": "2. Patrón B — Reportes rurales auditables en local (EXIF/GPS → PDF)",
@@ -351,7 +353,7 @@
     "ethB": " the public demos and technical patterns documented here are <strong>independent recreations using 100% synthetic data (0 PII)</strong>. They illustrate the working method and contain zero real data or official software from any NGO or public agency.",
     "h1c": "1. Pattern A — Self-Service Territorial Routing (TerritoryOps PWA)",
     "p1": "In field operations covering hundreds of households across multiple sectors, ad-hoc messaging and fragmented spreadsheets cause duplicated effort and weak weekly visibility. Rather than waiting for heavy IT infrastructure, I designed a lightweight Progressive Web App (PWA) focused on sector organization, fast lookup, and clear tracking status.",
-    "p1b": "In prior field experience managing weekly follow-up for <strong>610 families across 17 sectors</strong> (documented in my <a href=\"/portafolio/#h-exp\">CV</a>), adopting self-service workflows and unified tracking helped lift operational compliance from <strong>30% to 65% in 5 months</strong>.",
+    "p1b": "In prior field experience managing weekly follow-up for <strong>610 families across 17 sectors</strong> (documented in my <a href=\"/cv/#h-exp\">CV</a>), adopting self-service workflows and unified tracking helped lift operational compliance from <strong>30% to 65% in 5 months</strong>.",
     "btnDemo": "Open TerritoryOps PWA Demo (synthetic data) ↗",
     "btnGh": "View GitHub Code ↗",
     "h2c": "2. Pattern B — Browser-Local Auditable Rural Reports (EXIF/GPS → PDF)",
@@ -381,7 +383,7 @@
     "ethB": " as demos e padrões documentados aqui são <strong>recriações independentes com dados 100% sintéticos (0 PII)</strong>, ilustrando o método sem conter dados reais nem software oficial de qualquer ONG ou órgão público.",
     "h1c": "1. Padrão A — Roteamento territorial autogestionado (TerritoryOps PWA)",
     "p1": "Em operações de campo com centenas de famílias em vários setores, planilhas dispersas geram retrabalho. A arquitetura PWA leve organiza setores e acompanhamento de forma simples e offline-first.",
-    "p1b": "Em experiência prévia gerindo acompanhamento de <strong>610 famílias em 17 setores</strong> (ver <a href=\"/portafolio/#h-exp\">CV</a>), fluxos unificados de autogestão ajudaram a elevar a conformidade de <strong>30% para 65% em 5 meses</strong>.",
+    "p1b": "Em experiência prévia gerindo acompanhamento de <strong>610 famílias em 17 setores</strong> (ver <a href=\"/cv/#h-exp\">CV</a>), fluxos unificados de autogestão ajudaram a elevar a conformidade de <strong>30% para 65% em 5 meses</strong>.",
     "btnDemo": "Abrir demo TerritoryOps PWA (dados fictícios) ↗",
     "btnGh": "Ver código no GitHub ↗",
     "h2c": "2. Padrão B — Relatórios rurais locais (EXIF/GPS → PDF)",
@@ -403,6 +405,6 @@
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>

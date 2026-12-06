@@ -52,11 +52,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -226,7 +227,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" class="nav-ancestor" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
@@ -258,7 +259,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" class="nav-ancestor" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
-      <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
       <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -789,6 +790,6 @@ ER  -</pre></div>
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>

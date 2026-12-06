@@ -52,11 +52,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -135,7 +136,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
@@ -167,7 +168,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
-      <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/portafolio/" class="nav-ancestor" data-i18n="navPort">Portafolio</a>
       <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -184,7 +185,7 @@
         <nav class="breadcrumb" aria-label="Ruta" data-i18n-aria="ariaBreadcrumb">
           <ol class="breadcrumb-list">
             <li><a href="/" data-i18n="navBio">Inicio</a></li>
-            <li><a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a></li>
+            <li><a href="/portafolio/" data-i18n="navPort">Portafolio</a></li>
             <li><a href="/ux-research/">UX Research</a></li>
             <li><span aria-current="page">Qhatu POS</span></li>
           </ol>
@@ -261,7 +262,8 @@
         <a href="/investigacion/">Investigación</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
+        <a href="/cv/" data-i18n="navCv">CV</a>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
       </div>
@@ -363,6 +365,6 @@
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>

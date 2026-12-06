@@ -52,11 +52,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -144,7 +145,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
@@ -176,7 +177,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
-      <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
       <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -307,7 +308,7 @@
             <span class="route-cta" data-i18n="openCase">Leer caso completo →</span>
           </a>
 
-          <a href="/portafolio/#h-exp" class="route-card route-data">
+          <a href="/cv/#h-exp" class="route-card route-data">
             <div>
               <div class="route-kicker" data-i18n="c3k">IA / RLHF &amp; Insights</div>
               <h3 data-i18n="c3t">Scale AI &amp; Generous Brands</h3>
@@ -335,7 +336,7 @@
 
         <nav class="study-next-bar no-print" aria-label="Continuar navegando">
           <a href="/meal/" data-i18n="goMeal">Explorar pilar MEAL e Indicadores →</a>
-          <a href="/portafolio/" data-i18n="goCv">Ver experiencia completa y CV →</a>
+          <a href="/cv/" data-i18n="goCv">Ver experiencia completa y CV →</a>
         </nav>
       </div>
     </section>
@@ -351,7 +352,8 @@
         <a href="/investigacion/">Investigación</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
+        <a href="/cv/" data-i18n="navCv">CV</a>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
       </div>
@@ -516,6 +518,6 @@
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>

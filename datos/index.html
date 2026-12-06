@@ -53,11 +53,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -133,7 +134,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
@@ -165,7 +166,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" aria-current="page" data-i18n="navData">Datos y Código</a>
-      <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
       <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -197,50 +198,56 @@
     <section class="band band-alt band-last" aria-labelledby="h-cat-ds">
       <div class="container-narrow">
         <div class="section-heading">
-          <h2 id="h-cat-ds" data-i18n="hCatDs">Conjuntos de datos abiertos (Datasets FAIR)</h2>
-          <span class="mono" style="font-size:0.76rem;color:var(--text-muted);" data-i18n="catCount1">1 dataset publicado</span>
+          <h2 id="h-cat-ds" data-i18n="hCatDs">Datos de investigación (Datasets abiertos)</h2>
+          <span class="mono" style="font-size:0.76rem;color:var(--text-muted);" data-i18n="catCount1">1 conjunto de datos</span>
         </div>
 
         <article class="surface-block surface-data" id="utn-bfq-277">
-          <span class="mono-tag" style="color:var(--accent-data);">DATASET #01 · v2.0.0 · DOI 10.5281/zenodo.24615508</span>
+          <span class="mono-tag" style="color:var(--accent-data);" data-i18n="ds1Tag">DATOS DE INVESTIGACIÓN · PSICOLOGÍA Y EDUCACIÓN · 0 PII</span>
           <h3 style="margin-top:0.35rem;font-size:1.15rem;">
-            <a href="/datos/utn-bfq-277/" data-i18n="ds1Title">utn-bfq-anxiety-study — Matriz BFQ (132 ítems) + Escala Lie en educación en línea (N = 277) →</a>
+            <a href="/datos/utn-bfq-277/" data-i18n="ds1Title">Personalidad (Big Five) y ansiedad en universitarios en línea (277 registros) →</a>
           </h3>
+          <p class="mono" style="font-size:0.75rem;color:var(--text-muted);margin:0 0 0.65rem;">
+            Slug: utn-bfq-anxiety-study · v2.0.0 · DOI 10.5281/zenodo.24615508
+          </p>
 
           <div class="dc-badges" aria-label="Resumen técnico del dataset">
-            <span class="dc-badge badge-ok" data-i18n="bdRows">N = 277 filas</span>
-            <span class="dc-badge" data-i18n="bdCols">155 columnas</span>
+            <span class="dc-badge badge-ok" data-i18n="bdRows">277 personas</span>
+            <span class="dc-badge" data-i18n="bdCols">155 variables</span>
             <span class="dc-badge badge-ok" data-i18n="bdMiss">0 % perdidos</span>
-            <span class="dc-badge badge-ok">0 PII</span>
+            <span class="dc-badge badge-ok" data-i18n="bdAnon">Anónimo (0 PII)</span>
             <span class="dc-badge">CC BY 4.0</span>
           </div>
 
-          <p style="font-size:0.9rem;margin-bottom:0.85rem;" data-i18n="ds1Short">
-            Entra a la ficha dedicada para explorar la vista previa real de registros, diccionario de las 155 variables, casos de uso, código Python/R/Croissant y citas.
+          <p style="font-size:0.91rem;margin-bottom:0.85rem;" data-i18n="ds1Short" data-i18n-html="1">
+            <strong>Para qué sirve:</strong> practicar estadística o psicometría (Python/R), probar modelos de personalidad y ansiedad, o estudiar sesgos de deseabilidad social en encuestas reales.
           </p>
 
           <div class="inline-links" style="margin-top:0.2rem;margin-bottom:0;">
-            <a class="btn-sober btn-sober-primary" href="/datos/utn-bfq-277/" data-i18n="openCard">Entrar al dataset #01 →</a>
+            <a class="btn-sober btn-sober-primary" href="/datos/utn-bfq-277/" data-i18n="openCard">Ver ficha y diccionario →</a>
             <a class="btn-sober" href="./utn_bfq_anxiety_anonymized_N277.csv" download="utn_bfq_anxiety_anonymized_N277.csv" data-i18n="btnDlCsv">Descargar CSV (118 KB) ↓</a>
-            <a class="btn-sober" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="case-text-link" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>
         </article>
 
         <div class="section-heading" style="margin-top:2.2rem;">
-          <h2 id="h-cat-code" data-i18n="hCatCode">Repositorios de código y tecnología cívica</h2>
+          <h2 id="h-cat-code" data-i18n="hCatCode">Código abierto y herramientas de campo</h2>
           <span class="mono" style="font-size:0.76rem;color:var(--text-muted);" data-i18n="catCount2">1 repositorio activo</span>
         </div>
 
-        <article class="surface-block surface-accent" id="territory-ops-pwa">
-          <span class="mono-tag">SOFTWARE #01 · PWA Offline-First · MEAL &amp; Operaciones de Campo</span>
-          <h3 style="margin-top:0.35rem;font-size:1.12rem;" data-i18n="sw1Title">territory-ops-pwa — Aplicación web offline-first de enrutamiento territorial y seguimiento MEAL</h3>
-          <p style="font-size:0.92rem;margin-bottom:0.85rem;" data-i18n="sw1Desc">
-            Prototipo abierto independiente con datos 100 % ficticios (0 PII): arquitectura ligera HTML/JS sin backend pensada para enrutamiento territorial y seguimiento MEAL en zonas de baja conectividad.
+        <article class="surface-block surface-meal" id="territory-ops-pwa">
+          <span class="mono-tag" style="color:var(--accent-meal);" data-i18n="sw1Tag">CÓDIGO ABIERTO · TRABAJO DE CAMPO · DATOS FICTICIOS (0 PII)</span>
+          <h3 style="margin-top:0.35rem;font-size:1.12rem;" data-i18n="sw1Title">Prototipo web de organización territorial sin internet</h3>
+          <p class="mono" style="font-size:0.75rem;color:var(--text-muted);margin:0 0 0.65rem;">
+            Slug: territory-ops-pwa · HTML/JS sin servidor
+          </p>
+          <p style="font-size:0.91rem;margin-bottom:0.85rem;" data-i18n="sw1Desc" data-i18n-html="1">
+            <strong>Para qué sirve:</strong> ejemplo técnico independiente que muestra cómo organizar visitas y seguimientos en zonas sin señal usando solo el navegador, con datos 100 % ficticios (sin afiliación a ninguna ONG).
           </p>
           <div class="inline-links" style="margin-top:0.2rem;margin-bottom:0;">
-            <a class="btn-sober" href="/portafolio/sistemas-campo-offline/" data-i18n="sw1Case">Ver caso de estudio →</a>
-            <a class="btn-sober" href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" data-i18n="sw1Demo">Demo PWA en vivo ↗</a>
-            <a class="btn-sober" href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer" data-i18n="sw1Repo">Código en GitHub ↗</a>
+            <a class="btn-sober" href="/portafolio/sistemas-campo-offline/" data-i18n="sw1Case">Ver cómo funciona →</a>
+            <a class="case-text-link" href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" data-i18n="sw1Demo">Demo 0 PII ↗</a>
+            <a class="case-text-link" href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer" data-i18n="sw1Repo">GitHub ↗</a>
           </div>
         </article>
       </div>
@@ -256,7 +263,8 @@
         <a href="/investigacion/">Investigación</a>
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
-        <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" data-i18n="navPort">Portafolio</a>
+        <a href="/cv/" data-i18n="navCv">CV</a>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="/llms.txt">llms.txt</a>
@@ -267,53 +275,83 @@
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   <script>
     window.PAGE_I18N = {
-      es: {
-        pageTitle: 'Datos Abiertos FAIR y Código Reproducible (Catálogo) — Alexander Imbaquingo',
-        catKicker: 'Catálogo Abierto · Estándar FAIR & Código Reproducible · 0 PII',
-        catTitle: 'Datos abiertos y código',
-        catLead: 'Selecciona un conjunto de datos o repositorio para abrir su ficha técnica dedicada (muestra real, diccionario de variables, código Python/R, verificación SHA-256 y citas).',
-        hCatDs: 'Conjuntos de datos abiertos (Datasets FAIR)', catCount1: '1 dataset publicado',
-        ds1Title: 'utn-bfq-anxiety-study — Matriz BFQ (132 ítems) + Escala Lie en educación en línea (N = 277) →',
-        bdRows: 'N = 277 filas', bdCols: '155 columnas', bdMiss: '0 % perdidos',
-        ds1Short: 'Entra a la ficha dedicada para explorar la vista previa real de registros, diccionario de las 155 variables, casos de uso, código Python/R/Croissant y citas.',
-        openCard: 'Entrar al dataset #01 →', btnDlCsv: 'Descargar CSV (118 KB) ↓',
-        hCatCode: 'Repositorios de código y tecnología cívica', catCount2: '1 repositorio activo',
-        sw1Title: 'territory-ops-pwa — Aplicación web offline-first de enrutamiento territorial y seguimiento MEAL',
-        sw1Desc: 'Prototipo abierto independiente con datos 100 % ficticios (0 PII): arquitectura ligera HTML/JS sin backend pensada para enrutamiento territorial y seguimiento MEAL en zonas de baja conectividad.',
-        sw1Case: 'Ver caso de estudio →', sw1Demo: 'Demo PWA en vivo ↗', sw1Repo: 'Código en GitHub ↗'
-      },
-      en: {
-        pageTitle: 'FAIR Open Data & Reproducible Code Catalog — Alexander Imbaquingo',
-        catKicker: 'Open Catalog · FAIR Data & Reproducible Code · 0 PII',
-        catTitle: 'Open Data & Code',
-        catLead: 'Select any dataset or open repository below to open its dedicated Data Card (live preview, variable dictionary, Python/R code, SHA-256 checksum, and citations).',
-        hCatDs: 'Open Datasets (FAIR Data Cards)', catCount1: '1 published dataset',
-        ds1Title: 'utn-bfq-anxiety-study — BFQ Matrix (132 items) + Lie Scale in Online Undergraduates (N = 277) →',
-        bdRows: 'N = 277 rows', bdCols: '155 columns', bdMiss: '0% missing',
-        ds1Short: 'Open the dedicated page to browse live sample rows, the full 155-column dictionary, reuse cases, Python/R/Croissant snippets, and citations.',
-        openCard: 'Open dataset #01 →', btnDlCsv: 'Download CSV (118 KB) ↓',
-        hCatCode: 'Open-Source Code & Civic Tech Repositories', catCount2: '1 active repository',
-        sw1Title: 'territory-ops-pwa — Offline-First Field Routing & MEAL Tracking Web App',
-        sw1Desc: 'Independent open-source prototype using 100% synthetic data (0 PII): lightweight zero-backend HTML/JS PWA pattern built for territorial routing and MEAL tracking in low-connectivity field settings.',
-        sw1Case: 'Read case study →', sw1Demo: 'Live PWA Demo ↗', sw1Repo: 'GitHub Code ↗'
-      },
-      pt: {
-        pageTitle: 'Catálogo de Dados Abertos FAIR e Código — Alexander Imbaquingo',
-        catKicker: 'Catálogo Aberto · Padrão FAIR & Código Reprodutível · 0 PII',
-        catTitle: 'Dados abertos e código',
-        catLead: 'Selecione um conjunto de dados ou repositório abaixo para abrir sua ficha dedicada (amostra real, dicionário de variáveis, código Python/R, SHA-256 e citações).',
-        hCatDs: 'Conjuntos de dados abertos (Datasets FAIR)', catCount1: '1 dataset publicado',
-        ds1Title: 'utn-bfq-anxiety-study — Matriz BFQ (132 itens) + Escala Lie no EAD (N = 277) →',
-        bdRows: 'N = 277 linhas', bdCols: '155 colunas', bdMiss: '0% ausentes',
-        ds1Short: 'Abra a ficha dedicada para explorar a amostra real, dicionário completo das 155 variáveis, casos de uso, código Python/R/Croissant e citações.',
-        openCard: 'Entrar no dataset #01 →', btnDlCsv: 'Baixar CSV (118 KB) ↓',
-        hCatCode: 'Repositórios de código e tecnologia cívica', catCount2: '1 repositório ativo',
-        sw1Title: 'territory-ops-pwa — Aplicação web offline-first de roteamento territorial e MEAL',
-        sw1Desc: 'Protótipo aberto independente com dados 100% fictícios (0 PII): arquitetura leve HTML/JS sem backend para roteamento territorial e MEAL em zonas sem internet estável.',
-        sw1Case: 'Ver estudo de caso →', sw1Demo: 'Demo PWA ao vivo ↗', sw1Repo: 'Código no GitHub ↗'
-      }
-    };
+  "es": {
+    "pageTitle": "Datos Abiertos y Código Reproducible — Alexander Imbaquingo",
+    "catKicker": "Recursos Abiertos · Datos Anónimos (0 PII) y Código Reproducible",
+    "catTitle": "Datos abiertos y código",
+    "catLead": "Recursos públicos organizados por tipo —datos de investigación y código abierto de campo— con explicación clara de para qué sirve cada uno y cómo reutilizarlo.",
+    "hCatDs": "Datos de investigación (Datasets abiertos)",
+    "catCount1": "1 conjunto de datos",
+    "ds1Tag": "DATOS DE INVESTIGACIÓN · PSICOLOGÍA Y EDUCACIÓN · 0 PII",
+    "ds1Title": "Personalidad (Big Five) y ansiedad en universitarios en línea (277 registros) →",
+    "bdRows": "277 personas",
+    "bdCols": "155 variables",
+    "bdMiss": "0 % perdidos",
+    "bdAnon": "Anónimo (0 PII)",
+    "ds1Short": "<strong>Para qué sirve:</strong> practicar estadística o psicometría (Python/R), probar modelos de personalidad y ansiedad, o estudiar sesgos de deseabilidad social en encuestas reales.",
+    "openCard": "Ver ficha y diccionario →",
+    "btnDlCsv": "Descargar CSV (118 KB) ↓",
+    "hCatCode": "Código abierto y herramientas de campo",
+    "catCount2": "1 repositorio activo",
+    "sw1Tag": "CÓDIGO ABIERTO · TRABAJO DE CAMPO · DATOS FICTICIOS (0 PII)",
+    "sw1Title": "Prototipo web de organización territorial sin internet",
+    "sw1Desc": "<strong>Para qué sirve:</strong> ejemplo técnico independiente que muestra cómo organizar visitas y seguimientos en zonas sin señal usando solo el navegador, con datos 100 % ficticios (sin afiliación a ninguna ONG).",
+    "sw1Case": "Ver cómo funciona →",
+    "sw1Demo": "Demo 0 PII ↗",
+    "sw1Repo": "GitHub ↗"
+  },
+  "en": {
+    "pageTitle": "Open Data & Reproducible Code — Alexander Imbaquingo",
+    "catKicker": "Open Resources · Anonymized Data (0 PII) & Reproducible Code",
+    "catTitle": "Open Data & Code",
+    "catLead": "Public resources grouped clearly by purpose—research datasets and open-source field code—explaining what each one is for and how to reuse it.",
+    "hCatDs": "Research Data (Open Datasets)",
+    "catCount1": "1 published dataset",
+    "ds1Tag": "RESEARCH DATA · PSYCHOLOGY & EDUCATION · 0 PII",
+    "ds1Title": "Personality (Big Five) & Anxiety in Online Undergraduates (277 records) →",
+    "bdRows": "277 people",
+    "bdCols": "155 variables",
+    "bdMiss": "0% missing",
+    "bdAnon": "Anonymous (0 PII)",
+    "ds1Short": "<strong>What it is for:</strong> teaching statistics or psychometrics (Python/R), testing personality-anxiety models, or studying social-desirability bias in real survey data.",
+    "openCard": "Open Data Card & schema →",
+    "btnDlCsv": "Download CSV (118 KB) ↓",
+    "hCatCode": "Open-Source Field Code & Prototypes",
+    "catCount2": "1 active repository",
+    "sw1Tag": "OPEN CODE · FIELD OPERATIONS · SYNTHETIC DATA (0 PII)",
+    "sw1Title": "Offline-First Territorial Routing Web Prototype",
+    "sw1Desc": "<strong>What it is for:</strong> an independent browser-only technical example showing how to organize field visits without mobile signal using 100% synthetic data (not affiliated with any NGO).",
+    "sw1Case": "See how it works →",
+    "sw1Demo": "0-PII Demo ↗",
+    "sw1Repo": "GitHub ↗"
+  },
+  "pt": {
+    "pageTitle": "Dados Abertos e Código Reprodutível — Alexander Imbaquingo",
+    "catKicker": "Recursos Abertos · Dados Anônimos (0 PII) e Código Reprodutível",
+    "catTitle": "Dados abertos e código",
+    "catLead": "Recursos públicos organizados por tipo —dados de pesquisa e código aberto de campo— com explicação clara de para que serve cada um.",
+    "hCatDs": "Dados de pesquisa (Datasets abertos)",
+    "catCount1": "1 conjunto de dados",
+    "ds1Tag": "DADOS DE PESQUISA · PSICOLOGIA E EDUCAÇÃO · 0 PII",
+    "ds1Title": "Personalidade (Big Five) e ansiedade em universitários EAD (277 registros) →",
+    "bdRows": "277 pessoas",
+    "bdCols": "155 variáveis",
+    "bdMiss": "0% ausentes",
+    "bdAnon": "Anônimo (0 PII)",
+    "ds1Short": "<strong>Para que serve:</strong> aulas de estatística ou psicometria (Python/R), testar modelos de personalidade e ansiedade ou estudar vieses de desejabilidade social.",
+    "openCard": "Ver ficha e dicionário →",
+    "btnDlCsv": "Baixar CSV (118 KB) ↓",
+    "hCatCode": "Código aberto e ferramentas de campo",
+    "catCount2": "1 repositório ativo",
+    "sw1Tag": "CÓDIGO ABERTO · TRABALHO DE CAMPO · DADOS FICTÍCIOS (0 PII)",
+    "sw1Title": "Protótipo web de organização territorial sem internet",
+    "sw1Desc": "<strong>Para que serve:</strong> exemplo técnico independente que mostra como organizar visitas em áreas sem sinal usando apenas o navegador, com dados 100% fictícios (sem afiliação a ONGs).",
+    "sw1Case": "Ver como funciona →",
+    "sw1Demo": "Demo 0 PII ↗",
+    "sw1Repo": "GitHub ↗"
+  }
+};
   </script>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>

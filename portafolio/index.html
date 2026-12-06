@@ -53,11 +53,12 @@
       var t = d ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
       document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
       var m = document.getElementById('meta-theme-color');
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206u" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -128,7 +129,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
-        <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio y CV</a>
+        <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
       </nav>
@@ -160,7 +161,7 @@
       <a href="/" data-i18n="navBio">Inicio</a>
       <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
       <a href="/datos/" data-i18n="navData">Datos y Código</a>
-      <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio y CV</a>
+      <a href="/portafolio/" aria-current="page" data-i18n="navPort">Portafolio</a>
       <a href="/contacto/" data-i18n="navContact">Contacto</a>
     </nav>
     <span class="drawer-section-lbl" data-i18n="drawerLang">Idioma</span>
@@ -172,9 +173,7 @@
   </aside>
 
   <main id="main-content">
-    <div class="container-narrow print-only print-cv-header">
-      <p class="print-cv-name">Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo)</p>
-      <div class="print-cv-meta" data-i18n="printMeta" data-i18n-html="1">Co-Lead UX Research (EdTech) · Especialista MEAL y Datos Conductuales · Magíster en Psicología Clínica (UNEMI, 2026) · MEAL DPro<br />Ecuador (UTC-5) · alex.imba95@gmail.com · alexandericastro.github.io · ORCID: 0009-0001-3526-946X · linkedin.com/in/jaimealexanderimbaquingocastro</div>
+    
     </div>
     <!-- BAND 1: CABECERA PORTAFOLIO & CV -->
     <section class="band">
@@ -187,13 +186,13 @@
         </nav>
 
         <p class="kicker" data-i18n="pKicker">UX Research en Tecnología · MEAL · Evaluación de IA · CV</p>
-        <h1 class="no-print" data-i18n="pTitle">Portafolio aplicado, sistemas MEAL y CV</h1>
+        <h1 data-i18n="pTitle">Portafolio de casos</h1>
         <p data-i18n="pLead" data-i18n-html="1">
-          Casos verificables en <strong>UX Research para tecnología</strong> y <strong>sistemas MEAL offline-first</strong>, junto a mi trayectoria, certificaciones reales y CV imprimible (ES nativo · EN diario).
+          Casos aplicados y verificables en <strong>UX Research para tecnología</strong> y <strong>sistemas MEAL offline-first</strong>. Cada caso abre su página detallada con decisiones y evidencia.
         </p>
 
         <div class="inline-links no-print">
-          <button type="button" class="btn-sober btn-sober-primary" data-print-page data-i18n="printCv">Imprimir / Guardar CV (PDF)</button>
+          <a href="/cv/" class="btn-sober btn-sober-primary" data-i18n="goCv">Ver CV imprimible →</a>
           <a href="/contacto/" class="btn-sober" data-i18n="goContact">Contacto →</a>
         </div>
       </div>
@@ -355,133 +354,9 @@
       </div>
     </section>
 
-    <!-- BAND 3: EXPERIENCIA LABORAL (CV) -->
-    <section class="band" aria-labelledby="h-exp">
-      <div class="container-narrow">
-        <div class="section-heading">
-          <h2 id="h-exp" data-i18n="hExp">Experiencia profesional (CV)</h2>
-        </div>
+    
 
-        <ul class="edu-list">
-          <li class="edu-item">
-            <div>
-              <div class="edu-deg">Oppia Foundation — Co-Lead, UX Research &amp; Knowledge Management</div>
-              <div class="edu-inst" data-i18n="ex1">Pruebas de usabilidad, carga cognitiva en baja conectividad, operaciones de investigación (ResearchOps) y guías de onboarding en inglés para plataforma EdTech global.</div>
-            </div>
-            <span class="edu-meta" data-i18n="dt1">Sep. 2026 – Presente</span>
-          </li>
-          <li class="edu-item">
-            <div>
-              <div class="edu-deg" data-i18n="deg1b">Scale AI (Outlier) — AI Evaluator &amp; Psychological Safety Reviewer (RLHF)</div>
-              <div class="edu-inst" data-i18n="ex1b">Evaluación bilingüe (ES/EN) de razonamiento complejo, alucinaciones, seguridad psicológica, empatía y calibración de rúbricas en modelos fundacionales de lenguaje (LLM / RLHF).</div>
-            </div>
-            <span class="edu-meta" data-i18n="dt1b">2026 · Remoto</span>
-          </li>
-          <li class="edu-item">
-            <div>
-              <div class="edu-deg" data-i18n="deg1c">Generous Brands / Health-Ade (vía Extern) — AI-Assisted Consumer Insights Extern</div>
-              <div class="edu-inst" data-i18n="ex1c">Investigación de mercado y UX de consumidores Gen Z asistida por IA: síntesis de entrevistas, análisis temático de hábitos y recomendaciones accionables de producto y marca.</div>
-            </div>
-            <span class="edu-meta" data-i18n="dt1c">2026 · Remoto (EN)</span>
-          </li>
-          <li class="edu-item">
-            <div>
-              <div class="edu-deg" data-i18n="deg2">Children International — Field Officer · Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL)</div>
-              <div class="edu-inst" data-i18n="ex2" data-i18n-html="1">Gestión semanal de datos para <strong>610 familias vulnerables en 17 sectores</strong> (Guayaquil) en Dynamics 365 y KoboToolbox; despliegue de portal autogestionado y Microsoft Loop elevando cumplimiento del 30 % al 65 %.</div>
-            </div>
-            <span class="edu-meta" data-i18n="dt2">Dic. 2025 – May. 2026</span>
-          </li>
-          <li class="edu-item">
-            <div>
-              <div class="edu-deg" data-i18n="deg3a">UNICEF Bolivia (Voluntario ONU) — Línea «Familia Segura»</div>
-              <div class="edu-inst" data-i18n="ex3a">Gestión de matrices confidenciales de casos de alta vulnerabilidad y consolidación de informes situacionales (SitReps) para el Clúster de Protección bajo estándares ONU/IASC.</div>
-            </div>
-            <span class="edu-meta" data-i18n="dt3a">Oct. – Dic. 2025</span>
-          </li>
-          <li class="edu-item">
-            <div>
-              <div class="edu-deg" data-i18n="deg3">MIES &amp; GAD Municipal Sucumbíos («Envejeciendo Juntos») — Coordinador de Campo y Datos</div>
-              <div class="edu-inst" data-i18n="ex3" data-i18n-html="1">Monitoreo longitudinal de <strong>40 adultos mayores</strong> en alta vulnerabilidad (SIIMIES, SARA, SAI_SEGUIMIENTO) y herramienta HTML/JS offline-first EXIF/PDF que redujo reportes mensuales de días a horas.</div>
-            </div>
-            <span class="edu-meta" data-i18n="dt3">Jun. 2024 – Oct. 2025</span>
-          </li>
-          <li class="edu-item">
-            <div>
-              <div class="edu-deg">GAD Parroquial El Playón · GAD Sucumbíos · MINTEL Ecuador</div>
-              <div class="edu-inst" data-i18n="ex4" data-i18n-html="1">Sistemas M&amp;E para <strong>+450 beneficiarios directos</strong> (350 NNA y 110 adultos en 5 comunidades de frontera norte) y coordinación provincial de <strong>19 Puntos Digitales</strong> con <strong>+130 jóvenes rurales</strong> en 7 cantones (MINTEL).</div>
-            </div>
-            <span class="edu-meta" data-i18n="dt4">Mar. 2023 – Mar. 2024</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- BAND 4 (TINTED): FORMACIÓN ACADÉMICA, IDIOMAS Y CERTIFICACIONES VERIFICADAS -->
-    <section class="band band-alt" aria-labelledby="h-skills">
-      <div class="container-narrow">
-        <div class="section-heading">
-          <h2 id="h-skills" data-i18n="hSkills">Formación académica, idiomas y certificaciones verificadas</h2>
-        </div>
-
-        <div class="surface-block" id="formacion">
-          <h3 data-i18n="eduCvTitle">Formación académica</h3>
-          <ul class="plain-list" style="font-size:0.9rem;">
-            <li data-i18n="eduCv1" data-i18n-html="1"><strong>Especialización en Política, Análisis de Redes y Big Data</strong> — FLACSO Ecuador (En curso)</li>
-            <li data-i18n="eduCv2" data-i18n-html="1"><strong>Maestría en Psicología Clínica</strong> (mención Emergencias y Desastres) — Universidad Estatal de Milagro (UNEMI, 2026)</li>
-            <li data-i18n="eduCv3" data-i18n-html="1"><strong>Licenciatura en Psicología</strong> — Universidad Técnica del Norte (UTN, 2022)</li>
-          </ul>
-        </div>
-
-        <div class="surface-block" style="margin-top:1.1rem;">
-          <h3 data-i18n="langTitle">Idiomas y zona horaria</h3>
-          <p style="font-size:0.9rem;margin:0;" data-i18n="langBody" data-i18n-html="1">
-            <strong>Español</strong> (nativo) · <strong>Inglés</strong> (profesional diario en equipos remotos internacionales) · <strong>Portugués</strong> (lectura y documentación académica) · Base: <strong>Ecuador (UTC-5)</strong>.
-          </p>
-        </div>
-
-        <div class="surface-block" style="margin-top:1.1rem;" id="certificaciones">
-          <h3 data-i18n="certTitle">Certificaciones verificadas</h3>
-          <div class="cert-grid">
-            <div class="cert-group">
-              <h4 class="cert-axis" data-i18n="certAx2">MEAL y Gestión de Información</h4>
-              <ul class="cert-list">
-                <li data-i18n="cert3" data-i18n-html="1">
-                  <strong>MEAL DPro (Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje)</strong>
-                  <span class="cert-org">PM4NGOs</span>
-                </li>
-                <li data-i18n="cert4" data-i18n-html="1">
-                  <strong>Humanitarian Information Management &amp; Power BI</strong>
-                  <span class="cert-org">UNICEF &amp; Global Cluster</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="cert-group">
-              <h4 class="cert-axis" data-i18n="certAx3">Accesibilidad, Inclusión y DD. HH.</h4>
-              <ul class="cert-list">
-                <li data-i18n="cert5" data-i18n-html="1">
-                  <strong>Washington Group Questions (Inclusión de Discapacidad)</strong>
-                  <span class="cert-org">Kaya / Humanitarian Leadership Academy</span>
-                </li>
-                <li data-i18n="cert6" data-i18n-html="1">
-                  <strong>Igualdad de Género y Derechos Humanos</strong>
-                  <span class="cert-org">Defensoría del Pueblo del Ecuador</span>
-                </li>
-                <li data-i18n="cert7" data-i18n-html="1">
-                  <strong>Lengua de Señas Ecuatoriana y Sistema Braille</strong>
-                  <span class="cert-org">GADM Ibarra</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="editorial-note no-print" style="margin-top:1.5rem;">
-          <strong data-i18n="ctaAcadT">Metodología por área y ciencia abierta:</strong>
-          <span data-i18n="ctaAcadB" data-i18n-html="1"> explora métodos y entregables en <a href="/ux-research/">UX Research</a>, <a href="/meal/">MEAL</a> e <a href="/investigacion/">Investigación</a>, o consulta directamente <a href="/publicaciones/">Publicaciones →</a> y <a href="/datos/">Datos y Código →</a>.</span>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- BAND 5: CIERRE LIGERO HACIA /contacto/ -->
     <section class="band band-last no-print" aria-labelledby="h-contacto">
@@ -490,8 +365,8 @@
           <h2 id="h-contacto" style="font-size:1.12rem;margin:0 0 0.4rem;" data-i18n="hContact">¿Conversamos sobre un rol, consultoría MEAL o auditoría UX?</h2>
           <p data-i18n="cLead">Accede a las rutas directas de correo (UX, MEAL o docencia), disponibilidad (UTC-5 · ES/EN) y perfiles oficiales.</p>
           <div class="inline-links" style="margin:0;">
-            <a href="/contacto/" class="btn-sober btn-sober-primary" data-i18n="goContactPage">Ir a Contacto directo →</a>
-            <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmail">Copiar correo</button>
+            <a href="/cv/" class="btn-sober btn-sober-primary" data-i18n="goCvFull">Ver experiencia completa y CV →</a>
+            <a href="/contacto/" class="btn-sober" data-i18n="goContactPage">Ir a Contacto →</a>
           </div>
         </div>
       </div>
@@ -518,176 +393,107 @@
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   <script>
     window.PAGE_I18N = {
-      es: {
-        pageTitle: 'Portafolio UX en Tecnología, MEAL y CV — Alexander Imbaquingo',
-        printMeta: 'Co-Lead UX Research (EdTech) · Especialista MEAL y Datos Conductuales · Magíster en Psicología Clínica (UNEMI, 2026) · MEAL DPro<br />Ecuador (UTC-5) · alex.imba95@gmail.com · alexandericastro.github.io · ORCID: 0009-0001-3526-946X · linkedin.com/in/jaimealexanderimbaquingocastro',
-        goContact: 'Contacto →', goContactPage: 'Ir a Contacto directo →',
-        langTitle: 'Idiomas y zona horaria',
-        langBody: '<strong>Español</strong> (nativo) · <strong>Inglés</strong> (profesional diario en equipos remotos internacionales) · <strong>Portugués</strong> (lectura y documentación académica) · Base: <strong>Ecuador (UTC-5)</strong>.',
-        eduCvTitle: 'Formación académica',
-        eduCv1: '<strong>Especialización en Política, Análisis de Redes y Big Data</strong> — FLACSO Ecuador (En curso)',
-        eduCv2: '<strong>Maestría en Psicología Clínica</strong> (mención Emergencias y Desastres) — Universidad Estatal de Milagro (UNEMI, 2026)',
-        eduCv3: '<strong>Licenciatura en Psicología</strong> — Universidad Técnica del Norte (UTN, 2022)',
-        footLoc: '© 2022–2026 Jaime Alexander Imbaquingo Castro · Ecuador',
-        pKicker: 'UX Research en Tecnología · MEAL · Evaluación de IA · CV',
-        pTitle: 'Portafolio aplicado, sistemas MEAL y CV',
-        pLead: 'Casos verificables en <strong>UX Research para tecnología</strong> y <strong>sistemas MEAL offline-first</strong>, junto a mi trayectoria, certificaciones reales y CV imprimible (ES nativo · EN diario).',
-        hCases: 'Casos de estudio seleccionados',
-        openDeepCase: 'Leer caso de estudio completo →', linkUxPillar: 'Pilar UX →',
-        c1tag: 'EdTech Global · 2026–Presente',
-        c1t: 'Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional',
-        c1m2: 'Remoto global (Inglés)', c1m3: 'Usabilidad y carga cognitiva',
-        c1d: 'Usabilidad y carga cognitiva en baja conectividad + guías modulares de ResearchOps para equipos remotos en inglés.',
-        c2tag: 'Demos Independientes · 0 PII',
-        c2t: 'Sistemas de campo offline-first — Enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF',
-        c2m1: 'HTML/JS local sin backend', c2m2: 'Datos 100 % ficticios (0 PII)',
-        c2d: 'Dos recreaciones propias con datos 100 % ficticios (0 PII): enrutamiento territorial PWA y reportes rurales locales EXIF/GPS → PDF.',
-        c2l1: 'Demo 0 PII ↗', c2l2: 'GitHub ↗',
-        c3t: 'Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal',
-        c3m1: 'Auditoría de 43 láminas', c3m3: 'Sincronización y «fiado»',
-        c3d: 'Diagnóstico UAT de caídas offline/online, escáner de caja y reglas UX de crédito informal («fiado») en microcomercios.',
-        c3l1: 'Canva (43 láminas) ↗',
-        hExp: 'Experiencia profesional (CV)',
-        dt1: 'Sep. 2026 – Presente', dt1b: '2026 · Remoto', dt1c: '2026 · Remoto (EN)', dt2: 'Dic. 2025 – May. 2026', dt3a: 'Oct. – Dic. 2025', dt3: 'Jun. 2024 – Oct. 2025', dt4: 'Mar. 2023 – Mar. 2024',
-        deg1b: 'Scale AI (Outlier) — AI Evaluator & Psychological Safety Reviewer (RLHF)',
-        deg1c: 'Generous Brands / Health-Ade (vía Extern) — AI-Assisted Consumer Insights Extern',
-        deg2: 'Children International — Field Officer · Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje (MEAL)',
-        deg3a: 'UNICEF Bolivia (Voluntario ONU) — Línea «Familia Segura»',
-        deg3: 'MIES & GAD Municipal Sucumbíos («Envejeciendo Juntos») — Coordinador de Campo y Datos',
-        ex1: 'Pruebas de usabilidad, carga cognitiva en baja conectividad, operaciones de investigación (ResearchOps) y guías de onboarding en inglés para plataforma EdTech global.',
-        ex1b: 'Evaluación bilingüe (ES/EN) de razonamiento complejo, alucinaciones, seguridad psicológica, empatía y calibración de rúbricas en modelos fundacionales de lenguaje (LLM / RLHF).',
-        ex1c: 'Investigación de mercado y UX de consumidores Gen Z asistida por IA: síntesis de entrevistas, análisis temático de hábitos y recomendaciones accionables de producto y marca.',
-        ex2: 'Gestión semanal de datos e indicadores MEAL para <strong>610 familias vulnerables en 17 sectores</strong> (Guayaquil) en Dynamics 365 y KoboToolbox; despliegue de portal autogestionado y Microsoft Loop elevando cumplimiento del 30 % al 65 %.',
-        ex3a: 'Gestión de matrices confidenciales de casos de alta vulnerabilidad y consolidación de informes situacionales (SitReps) para el Clúster de Protección bajo estándares ONU/IASC.',
-        ex3: 'Monitoreo longitudinal de <strong>40 adultos mayores</strong> en alta vulnerabilidad (SIIMIES, SARA, SAI_SEGUIMIENTO) y herramienta HTML/JS offline-first EXIF/PDF que redujo reportes mensuales de días a horas.',
-        ex4: 'Sistemas M&amp;E para <strong>+450 beneficiarios directos</strong> (350 NNA y 110 adultos en 5 comunidades de frontera norte) y coordinación provincial de <strong>19 Puntos Digitales</strong> con <strong>+130 jóvenes rurales</strong> en 7 cantones (MINTEL).',
-        hSkills: 'Formación académica, idiomas y certificaciones verificadas',
-        certTitle: 'Certificaciones verificadas',
-        certAx2: 'MEAL y Gestión de Información', certAx3: 'Accesibilidad, Inclusión y DD. HH.',
-        cert3: '<strong>MEAL DPro (Monitoreo, Evaluación, Rendición de Cuentas y Aprendizaje)</strong><span class="cert-org">PM4NGOs</span>',
-        cert4: '<strong>Humanitarian Information Management &amp; Power BI</strong><span class="cert-org">UNICEF &amp; Global Cluster</span>',
-        cert5: '<strong>Washington Group Questions (Inclusión de Discapacidad)</strong><span class="cert-org">Kaya / Humanitarian Leadership Academy</span>',
-        cert6: '<strong>Igualdad de Género y Derechos Humanos</strong><span class="cert-org">Defensoría del Pueblo del Ecuador</span>',
-        cert7: '<strong>Lengua de Señas Ecuatoriana y Sistema Braille</strong><span class="cert-org">GADM Ibarra</span>',
-        ctaAcadT: 'Metodología por área y ciencia abierta:',
-        ctaAcadB: ' explora métodos y entregables en <a href="/ux-research/">UX Research</a>, <a href="/meal/">MEAL</a> e <a href="/investigacion/">Investigación</a>, o consulta directamente <a href="/publicaciones/">Publicaciones →</a> y <a href="/datos/">Datos y Código →</a>.',
-        hContact: '¿Conversamos sobre un rol, consultoría MEAL o auditoría UX?',
-        cLead: 'Accede a las rutas directas de correo (UX, MEAL o docencia), disponibilidad (UTC-5 · ES/EN) y perfiles oficiales.'
-      },
-      en: {
-        pageTitle: 'Tech UX Research Portfolio, MEAL & CV — Alexander Imbaquingo',
-        printMeta: 'Co-Lead UX Research (EdTech) · MEAL & Behavioral Data Specialist · M.S. Clinical Psychology (UNEMI, 2026) · MEAL DPro<br />Ecuador (UTC-5) · alex.imba95@gmail.com · alexandericastro.github.io · ORCID: 0009-0001-3526-946X · linkedin.com/in/jaimealexanderimbaquingocastro',
-        goContact: 'Contact →', goContactPage: 'Go to Direct Contact →',
-        langTitle: 'Languages & Timezone',
-        langBody: '<strong>Spanish</strong> (native) · <strong>English</strong> (daily professional collaboration in distributed global teams) · <strong>Portuguese</strong> (academic reading & documentation) · Base: <strong>Ecuador (UTC-5)</strong>.',
-        eduCvTitle: 'Education',
-        eduCv1: '<strong>Specialization in Politics, Network Analysis &amp; Big Data</strong> — FLACSO Ecuador (In progress)',
-        eduCv2: '<strong>M.S. in Clinical Psychology</strong> (Emergencies &amp; Disasters) — Universidad Estatal de Milagro (UNEMI, 2026)',
-        eduCv3: '<strong>B.S. in Psychology</strong> — Universidad Técnica del Norte (UTN, 2022)',
-        footLoc: '© 2022–2026 Jaime Alexander Imbaquingo Castro · Ecuador',
-        pKicker: 'Tech UX Research · MEAL · AI Evaluation · CV',
-        pTitle: 'Applied Portfolio, MEAL Systems & CV',
-        pLead: 'Verifiable cases in <strong>UX Research for technology</strong> and <strong>offline-first MEAL systems</strong>, paired with work history, verified certifications, and a printable CV (native ES · daily EN).',
-        hCases: 'Selected Case Studies',
-        openDeepCase: 'Read full case study →', linkUxPillar: 'UX pillar →',
-        c1tag: 'Global EdTech · 2026–Present',
-        c1t: 'Oppia Foundation — Scaling Mixed-Methods UX Research & ResearchOps',
-        c1m2: 'Global Remote (English)', c1m3: 'Usability & cognitive load',
-        c1d: 'Low-connectivity usability & cognitive-load studies plus modular ResearchOps playbooks for global remote teams.',
-        c2tag: 'Independent Demos · 0 PII',
-        c2t: 'Offline-First Field Systems — Territorial Routing PWA & EXIF/GPS-to-PDF Automation',
-        c2m1: 'Zero-backend local HTML/JS', c2m2: '100% synthetic data (0 PII)',
-        c2d: 'Two independent 100% synthetic-data (0 PII) recreations: territorial routing PWA and browser-local EXIF/GPS-to-PDF reports.',
-        c2l1: '0-PII Demo ↗', c2l2: 'GitHub ↗',
-        c3t: 'Qhatu POS — 43-Slide Heuristic Audit & Informal Retail Credit UX',
-        c3m1: '43-slide audit', c3m3: 'Offline sync & informal credit',
-        c3d: 'UAT diagnostic of offline/online sync drops, barcode checkout speed, and informal credit ("fiado") UX rules.',
-        c3l1: 'Canva (43 slides) ↗',
-        hExp: 'Work Experience (CV)',
-        dt1: 'Sep 2026 – Present', dt1b: '2026 · Remote', dt1c: '2026 · Remote (EN)', dt2: 'Dec 2025 – May 2026', dt3a: 'Oct – Dec 2025', dt3: 'Jun 2024 – Oct 2025', dt4: 'Mar 2023 – Mar 2024',
-        deg1b: 'Scale AI (Outlier) — AI Evaluator & Psychological Safety Reviewer (RLHF)',
-        deg1c: 'Generous Brands / Health-Ade (via Extern) — AI-Assisted Consumer Insights Extern',
-        deg2: 'Children International — Field Officer · Monitoring, Evaluation, Accountability & Learning (MEAL)',
-        deg3a: 'UNICEF Bolivia (UN Volunteer) — "Familia Segura" Helpline',
-        deg3: 'MIES & GAD Municipal Sucumbíos ("Envejeciendo Juntos") — Field & Data Coordinator',
-        ex1: 'Usability testing, cognitive-load research for low-connectivity learners, ResearchOps, and contributor onboarding playbooks in English for a global EdTech platform.',
-        ex1b: 'Bilingual (ES/EN) evaluation of reasoning, hallucinations, psychological safety, empathy, and rubric calibration in large language models (LLM / RLHF).',
-        ex1c: 'AI-assisted Gen Z consumer and UX insights: interview synthesis, behavioral pattern analysis, and actionable product recommendations.',
-        ex2: 'Weekly field MEAL indicator management for <strong>610 vulnerable families across 17 sectors</strong> (Guayaquil) in Dynamics 365 &amp; KoboToolbox; shipped self-service portal &amp; Microsoft Loop lifting compliance from 30% to 65%.',
-        ex3a: 'Confidential case-management matrices and Protection Cluster SitReps under UN/IASC humanitarian information standards.',
-        ex3: 'Longitudinal monitoring of <strong>40 high-vulnerability older adults</strong> (SIIMIES, SARA, SAI_SEGUIMIENTO) plus offline-first HTML/JS EXIF-to-PDF reporting tool cutting reporting from days to hours.',
-        ex4: 'M&amp;E systems for <strong>450+ direct community beneficiaries</strong> (350 children/youth &amp; 110 adults across 5 northern border communities) and provincial coordination of <strong>19 Digital Hubs</strong> serving <strong>130+ rural youth</strong> across 7 cantons (MINTEL).',
-        hSkills: 'Education, Languages & Verified Certifications',
-        certTitle: 'Verified Certifications',
-        certAx2: 'MEAL & Information Management', certAx3: 'Accessibility, Inclusion & Human Rights',
-        cert3: '<strong>MEAL DPro (Monitoring, Evaluation, Accountability &amp; Learning)</strong><span class="cert-org">PM4NGOs</span>',
-        cert4: '<strong>Humanitarian Information Management &amp; Power BI</strong><span class="cert-org">UNICEF &amp; Global Cluster</span>',
-        cert5: '<strong>Washington Group Questions (Disability Inclusion)</strong><span class="cert-org">Kaya / Humanitarian Leadership Academy</span>',
-        cert6: '<strong>Gender Equality &amp; Human Rights</strong><span class="cert-org">Ombudsman of Ecuador</span>',
-        cert7: '<strong>Ecuadorian Sign Language &amp; Braille</strong><span class="cert-org">GADM Ibarra</span>',
-        ctaAcadT: 'Methods by discipline & Open Science:',
-        ctaAcadB: ' explore methods and deliverables in <a href="/ux-research/">UX Research</a>, <a href="/meal/">MEAL</a>, and <a href="/investigacion/">Research</a>, or jump to <a href="/publicaciones/">Publications →</a> and <a href="/datos/">Data &amp; Code →</a>.',
-        hContact: 'Want to discuss a remote role, MEAL consulting, or UX audit?',
-        cLead: 'Access direct email routes (UX, MEAL, or teaching), timezone availability (UTC-5 · EN/ES), and official profiles.'
-      },
-      pt: {
-        pageTitle: 'Portfólio UX em Tecnologia, MEAL e CV — Alexander Imbaquingo',
-        printMeta: 'Co-Lead UX Research (EdTech) · Especialista MEAL e Dados Comportamentais · Mestre em Psicologia Clínica (UNEMI, 2026) · MEAL DPro<br />Equador (UTC-5) · alex.imba95@gmail.com · alexandericastro.github.io · ORCID: 0009-0001-3526-946X · linkedin.com/in/jaimealexanderimbaquingocastro',
-        goContact: 'Contato →', goContactPage: 'Ir para Contato direto →',
-        langTitle: 'Idiomas e fuso horário',
-        langBody: '<strong>Espanhol</strong> (nativo) · <strong>Inglês</strong> (profissional diário em equipes remotas globais) · <strong>Português</strong> (leitura e documentação acadêmica) · Base: <strong>Equador (UTC-5)</strong>.',
-        eduCvTitle: 'Formação acadêmica',
-        eduCv1: '<strong>Especialização em Política, Análise de Redes e Big Data</strong> — FLACSO Equador (Em andamento)',
-        eduCv2: '<strong>Mestrado em Psicologia Clínica</strong> (Emergências e Desastres) — Universidad Estatal de Milagro (UNEMI, 2026)',
-        eduCv3: '<strong>Licenciatura em Psicologia</strong> — Universidad Técnica del Norte (UTN, 2022)',
-        footLoc: '© 2022–2026 Jaime Alexander Imbaquingo Castro · Equador',
-        pKicker: 'UX Research em Tecnologia · MEAL · Avaliação de IA · CV',
-        pTitle: 'Portfólio aplicado, sistemas MEAL e CV',
-        pLead: 'Casos verificáveis em <strong>UX Research para tecnologia</strong> e <strong>sistemas MEAL offline-first</strong>, junto à experiência, certificações verificadas e currículo imprimível (ES nativo · EN diário).',
-        hCases: 'Estudos de caso selecionados',
-        openDeepCase: 'Ler caso de estudo completo →', linkUxPillar: 'Pilar UX →',
-        c1tag: 'EdTech Global · 2026–Atual',
-        c1t: 'Oppia Foundation — Escala de UX Research e ResearchOps em equipe global',
-        c1m2: 'Remoto global (Inglês)', c1m3: 'Usabilidade e carga cognitiva',
-        c1d: 'Usabilidade e carga cognitiva em baixa conectividade + guias modulares de ResearchOps para equipes remotas em inglês.',
-        c2tag: 'Demos Independentes · 0 PII',
-        c2t: 'Sistemas de campo offline-first — Roteamento territorial (PWA) e automação EXIF/GPS → PDF',
-        c2m1: 'HTML/JS local sem backend', c2m2: 'Dados 100% fictícios (0 PII)',
-        c2d: 'Duas recriações próprias com dados 100% fictícios (0 PII): roteamento territorial PWA e relatórios locais EXIF/GPS → PDF.',
-        c2l1: 'Demo 0 PII ↗', c2l2: 'GitHub ↗',
-        c3t: 'Qhatu POS — Auditoria heurística (43 telas) e crédito informal',
-        c3m1: 'Auditoria de 43 lâminas', c3m3: 'Sync offline e crédito informal',
-        c3d: 'Diagnóstico UAT de falhas offline/online, leitor no caixa e regras UX de crédito informal («fiado») em microcomércios.',
-        c3l1: 'Canva (43 telas) ↗',
-        hExp: 'Experiência profissional (CV)',
-        dt1: 'Set. 2026 – Atual', dt1b: '2026 · Remoto', dt1c: '2026 · Remoto (EN)', dt2: 'Dez. 2025 – Mai. 2026', dt3a: 'Out. – Dez. 2025', dt3: 'Jun. 2024 – Out. 2025', dt4: 'Mar. 2023 – Mar. 2024',
-        deg1b: 'Scale AI (Outlier) — AI Evaluator & Psychological Safety Reviewer (RLHF)',
-        deg1c: 'Generous Brands / Health-Ade (via Extern) — AI-Assisted Consumer Insights Extern',
-        deg2: 'Children International — Field Officer · Monitoramento, Avaliação, Prestação de Contas e Aprendizagem (MEAL)',
-        deg3a: 'UNICEF Bolívia (Voluntário ONU) — Linha «Familia Segura»',
-        deg3: 'MIES & GAD Municipal Sucumbíos («Envejeciendo Juntos») — Coordenador de Campo e Dados',
-        ex1: 'Testes de usabilidade, carga cognitiva em baixa conectividade, ResearchOps e documentação de onboarding em inglês para plataforma EdTech global.',
-        ex1b: 'Avaliação bilíngue (ES/EN) de raciocínio complexo, alucinações, segurança psicológica, empatia e rubricas em grandes modelos de linguagem (LLM / RLHF).',
-        ex1c: 'Pesquisa de consumidores Gen Z e UX assistida por IA: síntese de entrevistas, padrões comportamentais e recomendações acionáveis.',
-        ex2: 'Gestão semanal de dados e indicadores MEAL para <strong>610 famílias vulneráveis em 17 setores</strong> (Guayaquil) em Dynamics 365 e KoboToolbox; portal autogestionado e Microsoft Loop elevando conformidade de 30% para 65%.',
-        ex3a: 'Matrizes confidenciais de gestão de casos de alta vulnerabilidade e SitReps para o Cluster de Proteção sob padrões ONU/IASC.',
-        ex3: 'Monitoramento longitudinal de <strong>40 idosos</strong> em alta vulnerabilidade (SIIMIES, SARA, SAI_SEGUIMIENTO) e ferramenta HTML/JS offline-first EXIF/PDF reduzindo relatórios de dias para horas.',
-        ex4: 'Sistemas M&amp;E para <strong>+450 beneficiários diretos</strong> (350 crianças/adolescentes e 110 adultos em 5 comunidades de fronteira) e coordenação de <strong>19 Pontos Digitais</strong> com <strong>+130 jovens rurais</strong> em 7 cantões (MINTEL).',
-        hSkills: 'Formação acadêmica, idiomas e certificações verificadas',
-        certTitle: 'Certificações verificadas',
-        certAx2: 'MEAL e Gestão de Informação', certAx3: 'Acessibilidade, Inclusão e Direitos Humanos',
-        cert3: '<strong>MEAL DPro (Monitoramento, Avaliação, Prestação de Contas e Aprendizagem)</strong><span class="cert-org">PM4NGOs</span>',
-        cert4: '<strong>Humanitarian Information Management &amp; Power BI</strong><span class="cert-org">UNICEF &amp; Global Cluster</span>',
-        cert5: '<strong>Washington Group Questions (Inclusão de Deficiência)</strong><span class="cert-org">Kaya / Humanitarian Leadership Academy</span>',
-        cert6: '<strong>Igualdade de Gênero e Direitos Humanos</strong><span class="cert-org">Defensoría del Pueblo do Equador</span>',
-        cert7: '<strong>Língua de Sinais Equatoriana e Sistema Braille</strong><span class="cert-org">GADM Ibarra</span>',
-        ctaAcadT: 'Métodos por área e ciência aberta:',
-        ctaAcadB: ' explore métodos e entregáveis em <a href="/ux-research/">UX Research</a>, <a href="/meal/">MEAL</a> e <a href="/investigacion/">Pesquisa</a>, ou acesse <a href="/publicaciones/">Publicações →</a> e <a href="/datos/">Dados e Código →</a>.',
-        hContact: 'Vamos conversar sobre uma vaga, consultoria MEAL ou auditoria UX?',
-        cLead: 'Acesse as rotas diretas de e-mail (UX, MEAL ou docência), disponibilidade (UTC-5 · ES/EN) e perfis oficiais.'
-      }
-    };
+  "es": {
+    "pageTitle": "Portafolio de Casos (UX Research y MEAL) — Alexander Imbaquingo",
+    "pKicker": "Casos Aplicados · UX Research en Tecnología · MEAL Offline-First",
+    "pTitle": "Portafolio de casos",
+    "pLead": "Casos aplicados y verificables en <strong>UX Research para tecnología</strong> y <strong>sistemas MEAL offline-first</strong>. Cada caso abre su página detallada con decisiones y evidencia.",
+    "goCv": "Ver CV imprimible →",
+    "goContact": "Contacto →",
+    "hCases": "Casos de estudio seleccionados",
+    "openDeepCase": "Leer caso de estudio completo →",
+    "linkUxPillar": "Pilar UX →",
+    "c1tag": "EdTech Global · 2026–Presente",
+    "c1t": "Oppia Foundation — Escalamiento de UX Research y ResearchOps en equipo internacional",
+    "c1m2": "Remoto global (Inglés)",
+    "c1m3": "Usabilidad y carga cognitiva",
+    "c1d": "Usabilidad y carga cognitiva en baja conectividad + guías modulares de ResearchOps para equipos remotos en inglés.",
+    "c3t": "Qhatu POS — Auditoría heurística (43 láminas) y reglas de crédito informal",
+    "c3m1": "Auditoría de 43 láminas",
+    "c3m3": "Sincronización y «fiado»",
+    "c3d": "Diagnóstico UAT de caídas offline/online, escáner de caja y reglas UX de crédito informal («fiado») en microcomercios.",
+    "c3l1": "Canva (43 láminas) ↗",
+    "c2tag": "Demos Independientes · 0 PII",
+    "c2t": "Sistemas de campo offline-first — Enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF",
+    "c2m1": "HTML/JS local sin backend",
+    "c2m2": "Datos 100 % ficticios (0 PII)",
+    "c2d": "Dos recreaciones propias con datos 100 % ficticios (0 PII): enrutamiento territorial PWA y reportes rurales locales EXIF/GPS → PDF.",
+    "c2l1": "Demo 0 PII ↗",
+    "c2l2": "GitHub ↗",
+    "hContact": "¿Buscas mi trayectoria laboral completa o conversar sobre un proyecto?",
+    "cLead": "Mi experiencia laboral, formación académica y certificaciones verificadas están organizadas aparte en el CV imprimible.",
+    "goCvFull": "Ver experiencia completa y CV →",
+    "goContactPage": "Ir a Contacto →",
+    "footLoc": "© 2022–2026 Jaime Alexander Imbaquingo Castro · Ecuador"
+  },
+  "en": {
+    "pageTitle": "Case Study Portfolio (UX Research & MEAL) — Alexander Imbaquingo",
+    "pKicker": "Applied Cases · Tech UX Research · Offline-First MEAL",
+    "pTitle": "Case Study Portfolio",
+    "pLead": "Applied, verifiable cases across <strong>UX Research in technology</strong> and <strong>offline-first MEAL systems</strong>. Each card opens its dedicated page with decisions and evidence.",
+    "goCv": "View printable CV →",
+    "goContact": "Contact →",
+    "hCases": "Selected Case Studies",
+    "openDeepCase": "Read full case study →",
+    "linkUxPillar": "UX pillar →",
+    "c1tag": "Global EdTech · 2026–Present",
+    "c1t": "Oppia Foundation — Scaling Mixed-Methods UX Research & ResearchOps",
+    "c1m2": "Global Remote (English)",
+    "c1m3": "Usability & cognitive load",
+    "c1d": "Low-connectivity usability & cognitive-load studies plus modular ResearchOps playbooks for global remote teams.",
+    "c3t": "Qhatu POS — 43-Slide Heuristic Audit & Informal Retail Credit UX",
+    "c3m1": "43-slide audit",
+    "c3m3": "Offline sync & informal credit",
+    "c3d": "UAT diagnostic of offline/online sync drops, barcode checkout speed, and informal credit (\"fiado\") UX rules.",
+    "c3l1": "Canva (43 slides) ↗",
+    "c2tag": "Independent Demos · 0 PII",
+    "c2t": "Offline-First Field Systems — Territorial Routing PWA & EXIF/GPS-to-PDF Automation",
+    "c2m1": "Zero-backend local HTML/JS",
+    "c2m2": "100% synthetic data (0 PII)",
+    "c2d": "Two independent 100% synthetic-data (0 PII) recreations: territorial routing PWA and browser-local EXIF/GPS-to-PDF reports.",
+    "c2l1": "0-PII Demo ↗",
+    "c2l2": "GitHub ↗",
+    "hContact": "Looking for my full work history or want to discuss a project?",
+    "cLead": "My work experience, degrees, and verified certifications now live on their own clean printable CV page.",
+    "goCvFull": "View full experience & CV →",
+    "goContactPage": "Go to Contact →",
+    "footLoc": "© 2022–2026 Jaime Alexander Imbaquingo Castro · Ecuador"
+  },
+  "pt": {
+    "pageTitle": "Portfólio de Casos (UX Research e MEAL) — Alexander Imbaquingo",
+    "pKicker": "Casos Aplicados · UX Research em Tecnologia · MEAL Offline-First",
+    "pTitle": "Portfólio de casos",
+    "pLead": "Casos aplicados e verificáveis em <strong>UX Research para tecnologia</strong> e <strong>sistemas MEAL offline-first</strong>. Cada cartão abre sua página dedicada com decisões e evidências.",
+    "goCv": "Ver CV imprimível →",
+    "goContact": "Contato →",
+    "hCases": "Estudos de caso selecionados",
+    "openDeepCase": "Ler caso de estudo completo →",
+    "linkUxPillar": "Pilar UX →",
+    "c1tag": "EdTech Global · 2026–Atual",
+    "c1t": "Oppia Foundation — Escala de UX Research e ResearchOps em equipe global",
+    "c1m2": "Remoto global (Inglês)",
+    "c1m3": "Usabilidade e carga cognitiva",
+    "c1d": "Usabilidade e carga cognitiva em baixa conectividade + guias modulares de ResearchOps para equipes remotas em inglês.",
+    "c3t": "Qhatu POS — Auditoria heurística (43 telas) e crédito informal",
+    "c3m1": "Auditoria de 43 lâminas",
+    "c3m3": "Sync offline e crédito informal",
+    "c3d": "Diagnóstico UAT de falhas offline/online, leitor no caixa e regras UX de crédito informal («fiado») em microcomércios.",
+    "c3l1": "Canva (43 telas) ↗",
+    "c2tag": "Demos Independentes · 0 PII",
+    "c2t": "Sistemas de campo offline-first — Roteamento territorial (PWA) e automação EXIF/GPS → PDF",
+    "c2m1": "HTML/JS local sem backend",
+    "c2m2": "Dados 100% fictícios (0 PII)",
+    "c2d": "Duas recriações próprias com dados 100% fictícios (0 PII): roteamento territorial PWA e relatórios locais EXIF/GPS → PDF.",
+    "c2l1": "Demo 0 PII ↗",
+    "c2l2": "GitHub ↗",
+    "hContact": "Procura meu histórico profissional completo ou quer falar sobre um projeto?",
+    "cLead": "Experiência profissional, formação acadêmica e certificações verificadas agora têm sua própria página limpa de CV imprimível.",
+    "goCvFull": "Ver experiência completa e CV →",
+    "goContactPage": "Ir para Contato →",
+    "footLoc": "© 2022–2026 Jaime Alexander Imbaquingo Castro · Equador"
+  }
+};
   </script>
-  <script src="/assets/js/site.js?v=20261206u" defer></script>
+  <script src="/assets/js/site.js?v=20261206v" defer></script>
 </body>
 </html>
