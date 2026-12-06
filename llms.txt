@@ -32,6 +32,13 @@ Full self-contained knowledge base for LLMs and agents: [llms-full.txt](https://
 - [TerritoryOps PWA Live Demo](https://alexandericastro.github.io/territory-ops-pwa/) & [Source Code](https://github.com/alexandericastro/territory-ops-pwa)
 - [Qhatu POS 43-Slide UX Audit Deck](https://www.canva.com/design/DAGoA9f3bHM/dKjrFsTpRoSREOQhvMzk5g/view)
 
+## Specialty Pillars & Dedicated Case Studies
+- [UX Research in Technology & AI](https://alexandericastro.github.io/ux-research/): How I execute mixed-methods UX research, usability/cognitive-load testing, ResearchOps, and AI evaluation (RLHF).
+- [MEAL: Monitoring, Evaluation, Accountability & Learning](https://alexandericastro.github.io/meal/): Field M&E methodology, Dynamics 365/KoboToolbox/Power BI, verified track record (+1,230 beneficiaries), and offline-first patterns.
+- [Case Study — Oppia Foundation](https://alexandericastro.github.io/portafolio/oppia-ux-research/): Scaling UX Research & ResearchOps in global EdTech.
+- [Case Study — Qhatu POS](https://alexandericastro.github.io/portafolio/qhatu-pos-ux/): 43-slide B2B Tablet POS heuristic audit, offline sync, and informal credit ('fiado') UX.
+- [Technical Case — Offline-First Field Systems](https://alexandericastro.github.io/portafolio/sistemas-campo-offline/): Independent 0-PII TerritoryOps PWA architecture and browser-local EXIF/GPS-to-PDF reporting.
+
 ## Services, Consulting & Availability (2026)
 - **Global Remote Roles (EN/ES · UTC-5):** UX Researcher / Mixed-Methods ResearchOps (EdTech, SaaS, Human-Centered AI/RLHF) and Behavioral Data Analyst.
 - **Consulting (Ecuador, LATAM & Global):** Monitoring, Evaluation, Accountability and Learning (MEAL) systems, baseline/endline survey design, KoboToolbox/Dynamics 365/Power BI dashboards, offline-first civic tech, and B2B heuristic UX audits.

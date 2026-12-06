@@ -7,7 +7,7 @@ ORCID: https://orcid.org/0009-0001-3526-946X | Google Scholar: https://scholar.g
 Alexander Imbaquingo (academic signature: Jaime Alexander Imbaquingo Castro) bridges **UX Research applied to digital technology** (EdTech, B2B SaaS/POS, offline-first PWAs, and human AI/RLHF evaluation) with **Monitoring, Evaluation, Accountability and Learning (MEAL)** systems, **psychometrics**, and **FAIR open science**. Based in Ecuador (`UTC-5`, full overlap with Americas EST/CST and morning overlap with Europe), working natively in Spanish, daily in English with distributed remote teams, and with academic reading proficiency in Portuguese.
 
 ### Verified Core Metrics
-- **30% -> 65% (+35 pp, 2.17x)** operational follow-up compliance lift in 5 months via self-service `TerritoryOps` PWA & Microsoft Loop serving **610 youth and families across 17 sectors** (Children International, Guayaquil, Dec 2025–May 2026).
+- **30% -> 65% (+35 pp, 2.17x)** operational follow-up compliance lift in 5 months via self-service routing portal & Microsoft Loop serving **610 youth and families across 17 sectors** (Children International, Guayaquil, Dec 2025–May 2026).
 - **97.2% near-census coverage (`N = 277 / 285` enrolled; 0% missing values)** in native online psychology undergraduates (UTN Ecuador, Jan 2022), released as an anonymized `0 PII` FAIR dataset (`155` structured columns, `CC BY 4.0`, Croissant 1.0, Zenodo Concept DOI `10.5281/zenodo.24615508`).
 - **1,230+ direct field beneficiaries** managed across 4 social & digital-inclusion programs: 610 youth/families (Children International), 450+ community members across 5 northern border communities (GAD El Playón / Sucumbíos), 130+ rural youth across 19 Digital Hubs (MINTEL), and 40 high-vulnerability older adults (MIES / GAD Sucumbíos).
 
@@ -15,7 +15,7 @@ Alexander Imbaquingo (academic signature: Jaime Alexander Imbaquingo Castro) bri
 - **Oppia Foundation (Sep 2026–Present · Global Remote, English):** Co-Lead, UX Research & Knowledge Management — usability testing, cognitive-load studies for low-connectivity EdTech learners, ResearchOps playbooks, and decision-ready briefs for PM/Design/Engineering.
 - **Scale AI / Outlier (2026 · Remote, ES/EN):** Bilingual AI Evaluation Specialist (RLHF) — auditing LLM reasoning chains, factual hallucinations, empathy, and psychological safety.
 - **Generous Brands / Health-Ade (2026 · Remote, EN):** AI-assisted Gen Z consumer & UX insights project.
-- **Children International (Dec 2025–May 2026 · Guayaquil, Ecuador):** Field Officer, Monitoring, Evaluation, Accountability and Learning (MEAL) & Information Management — Dynamics 365, KoboToolbox, TerritoryOps PWA (`https://alexandericastro.github.io/territory-ops-pwa/`), and Microsoft Loop (`30% -> 65%` compliance).
+- **Children International (Dec 2025–May 2026 · Guayaquil, Ecuador):** Field Officer, Monitoring, Evaluation, Accountability and Learning (MEAL) & Information Management — Dynamics 365, KoboToolbox, self-service portal, and Microsoft Loop (`30% -> 65%` compliance). *(Note: the public open-source demo `territory-ops-pwa` at `https://alexandericastro.github.io/territory-ops-pwa/` is an independent personal prototype using 100% synthetic data / 0 PII, not affiliated with Children International or any NGO.)*
 - **UNICEF Bolivia — UN Volunteer (Oct–Dec 2025):** "Familia Segura" helpline Protection Cluster confidential case matrices and SitReps under UN/IASC humanitarian standards.
 - **MIES & GAD Municipal Sucumbíos (Jun 2024–Oct 2025):** Field & Data Coordinator ("Envejeciendo Juntos") — longitudinal tracking of 40 vulnerable older adults (`SIIMIES`, `SARA`, `SAI_SEGUIMIENTO`) + offline-first HTML/JS EXIF/GPS-to-PDF reporting tool cutting monthly reporting from days to hours.
 - **GAD El Playón / GAD Sucumbíos & MINTEL Ecuador (Mar 2023–Mar 2024):** M&E systems for 450+ direct beneficiaries across 5 border communities and provincial coordination of 19 rural Digital Hubs serving 130+ youth across 7 cantons.
@@ -57,9 +57,13 @@ Alexander Imbaquingo (academic signature: Jaime Alexander Imbaquingo Castro) bri
 - **Open Dataset & Code:** https://github.com/alexandericastro/utn-bfq-anxiety-study (CSV `120,914 B`, SHA-256 `8655b5782be4c7c910b29782ca3eb179293b81cd43c203b8a2200398a3789924`, 277 rows x 155 numeric/categorical columns, 0 missing values, 0 PII; qualitative themes synthesized in manuscript outside CSV).
 - **Model Note (Exact Disambiguation):** In the hierarchical domain model (`R² = 39.7%`), `BFQ-Lie` has `β = -0.296` (`t = -5.97`, `p < 0.0001`). In the 10-predictor facet model (`R² = 44.7%`, adj. `R² = 42.4%`), `BFQ-Lie` has `β = -0.275` (`t = -5.59`, `p < 0.0001`), **Perseverance** (`Pe_mean`) has `β = -0.416` (`p < 0.0001`), **Dynamism** (`Di_mean`) has `β = -0.158` (`p = 0.0154`), and **Scrupulousness/Orderliness** (`Es_mean`) is statistically **null** (`β = +0.081`, `p = 0.1603`). Parallel Bootstrap age mediation (5,000 iterations) accounts for **59.9%** of the age effect via Conscientiousness (`ab = -0.0398`) and Energy (`ab = -0.0307`).
 
-## 4. Free Client-Side Tools
-1. **MEAL Sample Size & Power Calculator:** Cochran (1977) + Finite Population Correction + Design Effect (DEFF, Kish 1965) + Non-Response + Hamilton Largest-Remainder Stratification + Two-Proportions Baseline/Endline & A/B UX Power.
-2. **SUS Usability & Psychometric Auditor:** Brooke (1996) individual & batch CSV/Excel scoring + Lewis & Sauro (2009) Usability/Learnability + exact Student-t 95% CI + Sauro & Lewis (2016) Curved Grade + Cronbach's alpha + Straight-Lining detector with live sensitivity exclusion.
+## 4. Topic Pillar & Case-Study URLs
+- UX Research Pillar: https://alexandericastro.github.io/ux-research/
+- MEAL Pillar: https://alexandericastro.github.io/meal/
+- Dataset #01 Dedicated Card: https://alexandericastro.github.io/datos/utn-bfq-277/
+- Case Study — Oppia Foundation: https://alexandericastro.github.io/portafolio/oppia-ux-research/
+- Case Study — Qhatu POS: https://alexandericastro.github.io/portafolio/qhatu-pos-ux/
+- Technical Case — Offline-First Field Systems (0 PII independent demo): https://alexandericastro.github.io/portafolio/sistemas-campo-offline/
 
 ## 5. Clean Citations (APA 7)
 - **2026 Zenodo Preprint:** Imbaquingo Castro, J. A. (2026). *Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)*. Zenodo. https://doi.org/10.5281/zenodo.24615508
