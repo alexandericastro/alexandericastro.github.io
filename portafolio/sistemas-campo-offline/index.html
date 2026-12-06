@@ -184,12 +184,12 @@
         <p class="kicker" style="color:var(--accent-data);" data-i18n="kicker">Caso Técnico · MEAL &amp; Tecnología Cívica Offline-First</p>
         <h1 data-i18n="h1">Sistemas offline-first de campo: enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF</h1>
         <p data-i18n="lead">
-          Dos patrones técnicos ligeros desarrollados en HTML/JS local para resolver cuellos de botella reales del monitoreo social y territorial cuando la señal móvil falla y las hojas manuales frenan la operación.
+          Ninguna nació para venderse como software: surgieron para resolver dos cuellos de botella reales de mi operación diaria —perder trazabilidad territorial y gastar días armando reportes fotográficos rurales— sin esperar meses a TI ni subir evidencia sensible a la nube.
         </p>
 
         <div class="editorial-note" style="margin-top:1rem;">
           <strong data-i18n="ethT">Nota ética y de independencia (0 PII):</strong>
-          <span data-i18n="ethB" data-i18n-html="1"> el prototipo abierto <code>territory-ops-pwa</code> y los patrones técnicos documentados aquí son <strong>desarrollos propios e independientes con datos 100 % ficticios (0 PII)</strong>. No están afiliados oficialmente ni contienen información real de ninguna ONG, municipio o institución pública.</span>
+          <span data-i18n="ethB" data-i18n-html="1"> las demos y patrones documentados aquí son <strong>recreaciones independientes con datos 100 % sintéticos (0 PII)</strong>. Ilustran el método de trabajo y no contienen información real ni representan software oficial de ninguna ONG o entidad pública.</span>
         </div>
       </div>
     </section>
@@ -215,6 +215,40 @@
         <p data-i18n="p2b">
           El patrón local en HTML/JavaScript lee los metadatos EXIF/GPS directamente en el navegador del técnico (sin subir fotos a servidores) y estructura el reporte listo para exportar a PDF, reduciendo la consolidación mensual de días a horas mientras protege la privacidad de personas vulnerables.
         </p>
+
+        <figure class="surface-block surface-data" style="margin:1.1rem 0 1.25rem;" aria-label="Diagrama del flujo local EXIF/GPS a PDF sin subir archivos">
+          <svg viewBox="0 0 680 116" width="680" height="116" style="width:100%;height:auto;display:block;" role="img" aria-label="Flujo local: Foto en dispositivo -> Lectura EXIF/GPS en navegador -> Tabla verificable -> PDF listo (0 bytes a internet)">
+            <rect x="6" y="16" width="144" height="64" rx="8" fill="var(--bg-page)" stroke="var(--border-strong)" stroke-width="1.2" />
+            <text x="78" y="42" text-anchor="middle" fill="var(--text-primary)" font-size="11.5" font-weight="600">1. Fotos locales</text>
+            <text x="78" y="60" text-anchor="middle" fill="var(--text-muted)" font-size="10">Celular o PC en campo</text>
+
+            <path d="M154 48 L178 48" stroke="var(--accent-data)" stroke-width="1.8" />
+            <polygon points="178,44 186,48 178,52" fill="var(--accent-data)" />
+
+            <rect x="188" y="16" width="144" height="64" rx="8" fill="var(--bg-page)" stroke="var(--accent-data)" stroke-width="1.4" />
+            <text x="260" y="42" text-anchor="middle" fill="var(--text-primary)" font-size="11.5" font-weight="600">2. Parser EXIF/GPS</text>
+            <text x="260" y="60" text-anchor="middle" fill="var(--accent-data)" font-size="10">100 % en navegador</text>
+
+            <path d="M336 48 L360 48" stroke="var(--accent-data)" stroke-width="1.8" />
+            <polygon points="360,44 368,48 360,52" fill="var(--accent-data)" />
+
+            <rect x="370" y="16" width="144" height="64" rx="8" fill="var(--bg-page)" stroke="var(--border-strong)" stroke-width="1.2" />
+            <text x="442" y="42" text-anchor="middle" fill="var(--text-primary)" font-size="11.5" font-weight="600">3. Matriz auditable</text>
+            <text x="442" y="60" text-anchor="middle" fill="var(--text-muted)" font-size="10">Fecha, hora y GPS</text>
+
+            <path d="M518 48 L542 48" stroke="var(--accent)" stroke-width="1.8" />
+            <polygon points="542,44 550,48 542,52" fill="var(--accent)" />
+
+            <rect x="552" y="16" width="122" height="64" rx="8" fill="var(--bg-page)" stroke="var(--accent)" stroke-width="1.4" />
+            <text x="613" y="42" text-anchor="middle" fill="var(--text-primary)" font-size="11.5" font-weight="600">4. Reporte PDF</text>
+            <text x="613" y="60" text-anchor="middle" fill="var(--accent)" font-size="10">0 bytes a la nube</text>
+
+            <text x="340" y="104" text-anchor="middle" fill="var(--text-muted)" font-size="10.5" font-family="IBM Plex Mono, monospace">PROCESAMIENTO LOCAL OFFLINE-FIRST · SIN SERVIDORES EXTERNOS · 0 PII</text>
+          </svg>
+          <figcaption style="font-size:0.83rem;color:var(--text-muted);margin-top:0.45rem;" data-i18n="p2Status">
+            Estado público: mecanismo documentado (100 % local en navegador, sin subida a servidores). Demo abierta con fotografías sintéticas de paisaje planificada en GitHub Pages.
+          </figcaption>
+        </figure>
 
         <h2 id="decisiones" data-i18n="h3c">3. Decisiones de diseño y descartes</h2>
         <div class="case-grid-3" style="margin-top:0.85rem;">
@@ -263,9 +297,9 @@
     "bcCur": "Sistemas Offline-First",
     "kicker": "Caso Técnico · MEAL & Tecnología Cívica Offline-First",
     "h1": "Sistemas offline-first de campo: enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF",
-    "lead": "Dos patrones técnicos ligeros desarrollados en HTML/JS local para resolver cuellos de botella reales del monitoreo social y territorial cuando la señal móvil falla y las hojas manuales frenan la operación.",
+    "lead": "Ninguna nació para venderse como software: surgieron para resolver dos cuellos de botella reales de mi operación diaria —perder trazabilidad territorial y gastar días armando reportes fotográficos rurales— sin esperar meses a TI ni subir evidencia sensible a la nube.",
     "ethT": "Nota ética y de independencia (0 PII):",
-    "ethB": " el prototipo abierto <code>territory-ops-pwa</code> y los patrones técnicos documentados aquí son <strong>desarrollos propios e independientes con datos 100 % ficticios (0 PII)</strong>. No están afiliados oficialmente ni contienen información real de ninguna ONG, municipio o institución pública.",
+    "ethB": " las demos y patrones documentados aquí son <strong>recreaciones independientes con datos 100 % sintéticos (0 PII)</strong>. Ilustran el método de trabajo y no contienen información real ni representan software oficial de ninguna ONG o entidad pública.",
     "h1c": "1. Patrón A — Enrutamiento territorial autogestionado (TerritoryOps PWA)",
     "p1": "En operaciones de campo con cientos de familias distribuidas en múltiples sectores, depender de mensajes sueltos y hojas de cálculo genera duplicidades, pérdidas de seguimiento y baja visibilidad semanal. Como solución ligera sin esperar infraestructura TI compleja, diseñé una aplicación web progresiva (PWA) enfocada en organización por sectores, consulta rápida y trazabilidad de estado.",
     "p1b": "En experiencia laboral previa gestionando seguimiento territorial de <strong>610 familias en 17 sectores</strong> (documentada en mi <a href=\"/portafolio/#h-exp\">CV</a>), la adopción de flujos de autogestión y seguimiento unificado contribuyó a elevar el cumplimiento operativo del <strong>30 % al 65 % en 5 meses</strong>.",
@@ -282,16 +316,17 @@
     "r2": "Arquitectura estática offline-first (HTML/JS sin backend pesado), procesamiento local y salida estandarizada.",
     "r3": "Esperar contrataciones TI de varios meses o depender de plataformas en la nube inoperables sin señal móvil.",
     "goMeal": "← Volver al pilar MEAL",
-    "goContact": "Contacto y consultoría →"
+    "goContact": "Contacto y consultoría →",
+    "p2Status": "Estado público: mecanismo documentado (100 % local en navegador, sin subida a servidores). Demo abierta con fotografías sintéticas de paisaje planificada en GitHub Pages."
   },
   "en": {
     "pageTitle": "Technical Case: Offline-First Field Systems (PWA & EXIF/GPS → PDF) | Alexander Imbaquingo",
     "bcCur": "Offline-First Field Systems",
     "kicker": "Technical Case · MEAL & Offline-First Civic Tech",
     "h1": "Offline-First Field Systems: Territorial Routing PWA & EXIF/GPS-to-PDF Automation",
-    "lead": "Two lightweight browser-local HTML/JS patterns designed to remove real-world monitoring bottlenecks when mobile signal drops and manual spreadsheets slow down field operations.",
+    "lead": "Neither tool was built to sell SaaS: both emerged to unblock two real bottlenecks in my own field work—losing territorial traceability and spending days assembling rural photo reports—without waiting months for IT or uploading sensitive photos to external clouds.",
     "ethT": "Ethics & Independence Notice (0 PII):",
-    "ethB": " the open <code>territory-ops-pwa</code> prototype and technical patterns documented here are <strong>independent personal demonstrations using 100% synthetic data (0 PII)</strong>. They are not officially affiliated with and contain zero real data from any NGO, municipality, or public agency.",
+    "ethB": " the public demos and technical patterns documented here are <strong>independent recreations using 100% synthetic data (0 PII)</strong>. They illustrate the working method and contain zero real data or official software from any NGO or public agency.",
     "h1c": "1. Pattern A — Self-Service Territorial Routing (TerritoryOps PWA)",
     "p1": "In field operations covering hundreds of households across multiple sectors, ad-hoc messaging and fragmented spreadsheets cause duplicated effort and weak weekly visibility. Rather than waiting for heavy IT infrastructure, I designed a lightweight Progressive Web App (PWA) focused on sector organization, fast lookup, and clear tracking status.",
     "p1b": "In prior field experience managing weekly follow-up for <strong>610 families across 17 sectors</strong> (documented in my <a href=\"/portafolio/#h-exp\">CV</a>), adopting self-service workflows and unified tracking helped lift operational compliance from <strong>30% to 65% in 5 months</strong>.",
@@ -308,16 +343,17 @@
     "r2": "Zero-backend offline-first HTML/JS architecture, local processing, and standardized printable outputs.",
     "r3": "Multi-month IT procurement cycles or cloud-only platforms unusable without mobile signal.",
     "goMeal": "← Back to MEAL pillar",
-    "goContact": "Contact & consulting →"
+    "goContact": "Contact & consulting →",
+    "p2Status": "Public status: documented browser-local mechanism (zero server upload). Standalone open demo using synthetic landscape test photos planned on GitHub Pages."
   },
   "pt": {
     "pageTitle": "Caso Técnico: Sistemas Offline-First em Campo (PWA & EXIF/GPS → PDF) | Alexander Imbaquingo",
     "bcCur": "Sistemas Offline-First",
     "kicker": "Caso Técnico · MEAL & Tecnologia Cívica Offline-First",
     "h1": "Sistemas offline-first de campo: roteamento territorial (PWA) e automação EXIF/GPS → PDF",
-    "lead": "Dois padrões técnicos leves em HTML/JS local criados para eliminar gargalos reais do monitoramento social quando falta sinal de internet.",
+    "lead": "Nenhuma nasceu para ser vendida como SaaS: surgiram para destravar dois gargalos reais da minha rotina em campo —perder rastreabilidade territorial e gastar dias montando relatórios fotográficos rurais— sem esperar meses por TI nem subir fotos sensíveis para a nuvem.",
     "ethT": "Nota ética e de independência (0 PII):",
-    "ethB": " o protótipo aberto <code>territory-ops-pwa</code> e os padrões documentados aqui são <strong>demonstrações independentes com dados 100% fictícios (0 PII)</strong>, sem afiliação oficial nem dados reais de qualquer ONG ou órgão público.",
+    "ethB": " as demos e padrões documentados aqui são <strong>recriações independentes com dados 100% sintéticos (0 PII)</strong>, ilustrando o método sem conter dados reais nem software oficial de qualquer ONG ou órgão público.",
     "h1c": "1. Padrão A — Roteamento territorial autogestionado (TerritoryOps PWA)",
     "p1": "Em operações de campo com centenas de famílias em vários setores, planilhas dispersas geram retrabalho. A arquitetura PWA leve organiza setores e acompanhamento de forma simples e offline-first.",
     "p1b": "Em experiência prévia gerindo acompanhamento de <strong>610 famílias em 17 setores</strong> (ver <a href=\"/portafolio/#h-exp\">CV</a>), fluxos unificados de autogestão ajudaram a elevar a conformidade de <strong>30% para 65% em 5 meses</strong>.",
@@ -334,7 +370,8 @@
     "r2": "Arquitetura estática offline-first (HTML/JS local) sem backend pesado.",
     "r3": "Contratações lentas de TI ou sistemas dependentes de internet contínua.",
     "goMeal": "← Voltar ao pilar MEAL",
-    "goContact": "Contato e consultoria →"
+    "goContact": "Contato e consultoria →",
+    "p2Status": "Status público: mecanismo documentado 100% local no navegador (sem upload). Demo aberta com fotos sintéticas de paisagem planejada no GitHub Pages."
   }
 };
   </script>
