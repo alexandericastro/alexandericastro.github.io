@@ -906,9 +906,14 @@
 
   /* Scroll Chrome + Blind-Spot-Free offsetTop Scroll-Spy (#257) */
   function initScrollChrome() {
+    var path = (window.location.pathname || '/').toLowerCase();
+    var showProgress =
+      path.indexOf('/big-five-ansiedad') !== -1 ||
+      path.indexOf('/tesis-utn-personalidad') !== -1 ||
+      path.indexOf('/datos/utn-bfq-277') !== -1;
     var header = document.querySelector('.site-header');
     var bar = document.getElementById('scroll-progress');
-    if (header && !bar) {
+    if (showProgress && header && !bar) {
       bar = document.createElement('div');
       bar.id = 'scroll-progress';
       bar.className = 'scroll-progress';

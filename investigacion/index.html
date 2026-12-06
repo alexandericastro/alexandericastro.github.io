@@ -56,7 +56,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206o" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206p" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -128,7 +128,7 @@
   }
   </script>
 </head>
-<body>
+<body class="theme-research">
   <a href="#main-content" class="skip-link" data-i18n="skipLink">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -188,11 +188,11 @@
   <main id="main-content">
     <section class="band">
       <div class="container-narrow">
-        <nav class="breadcrumb" aria-label="Ruta" data-i18n-aria="ariaBreadcrumb">
-          <ol class="breadcrumb-list">
-            <li><a href="/" data-i18n="navBio">Inicio</a></li>
-            <li><span aria-current="page" data-i18n="bcCur">Investigación</span></li>
-          </ol>
+        <nav class="pillar-switcher no-print" aria-label="Cambiar entre áreas de trabajo" data-i18n-aria="ariaPillarSwitch">
+          <a href="/" class="pillar-pill pillar-pill-home" data-i18n="swHome">← Inicio</a>
+          <a href="/ux-research/" class="pillar-pill pill-ux">UX Research</a>
+          <a href="/meal/" class="pillar-pill pill-meal">MEAL</a>
+          <a href="/investigacion/" class="pillar-pill pill-data" aria-current="page" data-i18n="swInv">Investigación</a>
         </nav>
 
         <p class="kicker" style="color:var(--accent-data);" data-i18n="kicker">Pilar de Especialidad · Psicometría, Conducta y Ciencia Abierta FAIR</p>
@@ -379,7 +379,10 @@
     "fq2q": "¿En qué temas participas en docencia, talleres o coautoría?",
     "fq2a": "Psicometría aplicada con Python/R/SPSS, diseño de encuestas sin sesgos de autoinforme, métodos mixtos UX/MEAL, ciencia abierta FAIR y análisis computacional de datos conductuales.",
     "goUx": "← Explorar pilar UX Research",
-    "goMeal": "Explorar pilar MEAL →"
+    "goMeal": "Explorar pilar MEAL →",
+    "ariaPillarSwitch": "Cambiar entre áreas de trabajo",
+    "swHome": "← Inicio",
+    "swInv": "Investigación"
   },
   "en": {
     "pageTitle": "Research & Open Science (Since 2022) — How I Research | Alexander Imbaquingo",
@@ -425,7 +428,10 @@
     "fq2q": "What topics do you cover in teaching, workshops, or co-authorship?",
     "fq2a": "Applied psychometrics in Python/R/SPSS, bias-aware survey design, mixed-methods UX/MEAL research, FAIR open science workflows, and computational behavioral analytics.",
     "goUx": "← Explore UX Research pillar",
-    "goMeal": "Explore MEAL pillar →"
+    "goMeal": "Explore MEAL pillar →",
+    "ariaPillarSwitch": "Switch between practice areas",
+    "swHome": "← Home",
+    "swInv": "Research"
   },
   "pt": {
     "pageTitle": "Pesquisa e Ciência Aberta (desde 2022) — Como pesquiso | Alexander Imbaquingo",
@@ -471,10 +477,13 @@
     "fq2q": "Em quais temas você atua em docência, oficinas ou coautoria?",
     "fq2a": "Psicometria aplicada em Python/R/SPSS, desenho de questionários sem viés, métodos mistos UX/MEAL, ciência aberta FAIR e análise de dados comportamentais.",
     "goUx": "← Explorar pilar UX Research",
-    "goMeal": "Explorar pilar MEAL →"
+    "goMeal": "Explorar pilar MEAL →",
+    "ariaPillarSwitch": "Alternar entre áreas de atuação",
+    "swHome": "← Início",
+    "swInv": "Pesquisa"
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206o" defer></script>
+  <script src="/assets/js/site.js?v=20261206p" defer></script>
 </body>
 </html>
