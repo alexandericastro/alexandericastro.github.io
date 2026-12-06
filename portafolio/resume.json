@@ -103,14 +103,6 @@
   ],
   "certificates": [
     {
-      "name": "UX Research",
-      "issuer": "University of Michigan"
-    },
-    {
-      "name": "Computational Social Science",
-      "issuer": "University of California, Davis"
-    },
-    {
       "name": "MEAL DPro (Monitoring, Evaluation, Accountability & Learning)",
       "issuer": "PM4NGOs"
     },

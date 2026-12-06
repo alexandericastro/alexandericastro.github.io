@@ -56,7 +56,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206n" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206o" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -182,7 +182,7 @@
         </nav>
 
         <p class="kicker" data-i18n="kicker">Caso de Estudio UX · SaaS / Tablet POS B2B · Quito</p>
-        <h1 data-i18n="h1">Qhatu POS — Auditoría heurística (43 láminas) y reglas UX de crédito informal</h1>
+        <h1 class="pillar-h1-ux" data-i18n="h1">Qhatu POS — Auditoría heurística (43 láminas) y reglas UX de crédito informal</h1>
         <p data-i18n="lead">
           Evaluación heurística y pruebas UAT independientes (seleccionadas por el equipo de producto de Dablab S.A.S.) sobre flujos de cobro en tablet POS para microcomercios latinoamericanos: diagnóstico de fallos de sincronización offline/online, escáner de códigos de barra y reglas de negocio para crédito informal («fiado»).
         </p>
@@ -201,7 +201,7 @@
     </section>
 
     <section class="band band-alt band-last">
-      <div class="container-narrow">
+      <div class="container-narrow case-body">
         <h2 id="frentes" data-i18n="h1c">1. Cuatro frentes críticos diagnosticados</h2>
         <ol class="claims-ol">
           <li><span class="claim-num">01</span><div><span data-i18n="f1" data-i18n-html="1"><strong>Caídas de sincronización offline/online:</strong> aislamiento de estados de fallo donde un corte momentáneo de internet en una tienda de barrio interrumpía el cobro o dejaba incertidumbre sobre si la venta quedó guardada.</span></div></li>
@@ -223,6 +223,14 @@
           <div class="case-col">
             <h3 style="font-size:0.82rem;text-transform:uppercase;color:var(--text-muted);" data-i18n="lblX">Descartado</h3>
             <p data-i18n="r3">Flujos rígidos 100 % dependientes de la nube que bloquean la caja en cuanto falla el Wi-Fi local.</p>
+          </div>
+        </div>
+
+        <div class="case-contact-box no-print">
+          <p data-i18n="ccTxt">¿Necesitas una auditoría heurística o diagnóstico UAT accionable para tu software o app B2B?</p>
+          <div class="inline-links" style="margin:0;">
+            <a href="mailto:alex.imba95@gmail.com?subject=Consulta%20Auditor%C3%ADa%20UX%20%2F%20UAT%20(Caso%20Qhatu%20POS)&amp;body=Hola%20Alexander%2C%0A%0AVi%20tu%20auditor%C3%ADa%20de%20Qhatu%20POS%20y%20me%20gustar%C3%ADa%20consultar%20sobre%3A%20" class="btn-sober btn-sober-primary" data-i18n="ccMail" data-i18n-href="ccHref">Consultar auditoría UX (correo) →</a>
+            <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmail">Copiar correo</button>
           </div>
         </div>
 
@@ -278,7 +286,10 @@
     "r2": "Mapeo de fallos de sincronización y flujos rápidos de cobro/fiado con visibilidad inmediata de saldos.",
     "r3": "Flujos rígidos 100 % dependientes de la nube que bloquean la caja en cuanto falla el Wi-Fi local.",
     "prevCase": "← Caso anterior: Oppia Foundation",
-    "nextCase": "Siguiente caso: Sistemas Offline-First →"
+    "nextCase": "Siguiente caso: Sistemas Offline-First →",
+    "ccTxt": "¿Necesitas una auditoría heurística o diagnóstico UAT accionable para tu software o app B2B?",
+    "ccMail": "Consultar auditoría UX (correo) →",
+    "ccHref": "mailto:alex.imba95@gmail.com?subject=Consulta%20Auditor%C3%ADa%20UX%20%2F%20UAT%20(Caso%20Qhatu%20POS)&body=Hola%20Alexander%2C%0A%0AVi%20tu%20auditor%C3%ADa%20de%20Qhatu%20POS%20y%20me%20gustar%C3%ADa%20consultar%20sobre%3A%20"
   },
   "en": {
     "pageTitle": "Case Study: Qhatu POS — 43-Slide Heuristic UX Audit | Alexander Imbaquingo",
@@ -305,7 +316,10 @@
     "r2": "Isolated sync failure points and designed low-tap checkout/credit flows with clear balance visibility.",
     "r3": "Rigid cloud-only flows that freeze checkout the moment store Wi-Fi drops.",
     "prevCase": "← Previous case: Oppia Foundation",
-    "nextCase": "Next case: Offline-First Field Systems →"
+    "nextCase": "Next case: Offline-First Field Systems →",
+    "ccTxt": "Need an actionable heuristic UX audit or UAT diagnostic for your SaaS or B2B app?",
+    "ccMail": "Email about a UX audit →",
+    "ccHref": "mailto:alex.imba95@gmail.com?subject=UX%20Audit%20%2F%20UAT%20Inquiry%20(Qhatu%20POS%20Case)&body=Hi%20Alexander%2C%0A%0AI%20reviewed%20your%20Qhatu%20POS%20audit%20case%20and%20would%20like%20to%20discuss%3A%20"
   },
   "pt": {
     "pageTitle": "Estudo de Caso: Qhatu POS — Auditoria Heurística (43 telas) | Alexander Imbaquingo",
@@ -332,10 +346,13 @@
     "r2": "Mapeamento de falhas de sync e fluxos rápidos com saldos transparentes.",
     "r3": "Fluxos rígidos 100% em nuvem que travam o caixa sem Wi-Fi.",
     "prevCase": "← Caso anterior: Oppia Foundation",
-    "nextCase": "Próximo caso: Sistemas Offline-First →"
+    "nextCase": "Próximo caso: Sistemas Offline-First →",
+    "ccTxt": "Precisa de uma auditoria heurística ou diagnóstico UAT acionável para seu software B2B?",
+    "ccMail": "Consultar auditoria UX (e-mail) →",
+    "ccHref": "mailto:alex.imba95@gmail.com?subject=Auditoria%20UX%20%2F%20UAT%20(Caso%20Qhatu%20POS)&body=Ol%C3%A1%20Alexander%2C%0A%0AVi%20sua%20auditoria%20do%20Qhatu%20POS%20e%20gostaria%20de%20conversar%20sobre%3A%20"
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206n" defer></script>
+  <script src="/assets/js/site.js?v=20261206o" defer></script>
 </body>
 </html>

@@ -981,7 +981,7 @@ details.inline-details[open] > summary { color: var(--accent); }
 .meta-grid dd { margin: 0; color: var(--text-primary); min-width: 0; }
 
 /* Numbered Editorial Claims */
-.claims-ol { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.8rem; }
+.claims-ol { list-style: none; padding: 0; margin: 1rem 0 1.75rem; display: grid; gap: 0.8rem; }
 .claims-ol li {
   background: var(--bg-card);
   border: 1px solid var(--border-hairline);
@@ -1339,46 +1339,71 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
 .route-card.route-meal .route-cta { color: var(--accent-meal); }
 .route-card.route-data .route-cta { color: var(--accent-data); }
 
-/* 3-Step Visual Approach Strip ("Sobre mi enfoque" — scannable, non-wall-of-text) */
-.approach-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin-top: 1.05rem;
+/* Calm, Box-Free Editorial Step List ("Sobre mi enfoque" — breaks card fatigue) */
+.editorial-steps {
+  list-style: none;
+  padding: 0;
+  margin: 1.15rem 0 0;
+  border-top: 1px solid var(--border-hairline);
 }
-.approach-card {
+.editorial-steps li {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--border-hairline);
+}
+.editorial-step-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+.editorial-steps li.step-data .editorial-step-num { color: var(--accent-data); }
+.editorial-steps li.step-meal .editorial-step-num { color: var(--accent-meal); }
+.editorial-step-body {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.58;
+}
+.editorial-step-body strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Pillar Semantic Title Accents (All WCAG 2.1 AAA >= 7.4:1 in Light & Dark) */
+.pillar-h1-ux { color: var(--accent); }
+.pillar-h1-meal { color: var(--accent-meal); }
+.pillar-h1-data { color: var(--accent-data); }
+
+/* Case Study Section Breathing Room & Closing Contextual CTA */
+.case-body h2 {
+  margin-top: 2.25rem;
+  margin-bottom: 0.7rem;
+}
+.case-body h2:first-child {
+  margin-top: 0;
+}
+.case-contact-box {
+  margin-top: 2rem;
+  padding: 1.15rem 1.3rem;
   background: var(--bg-card);
   border: 1px solid var(--border-hairline);
-  border-top: 2.5px solid var(--accent);
+  border-left: 3px solid var(--accent);
   border-radius: 10px;
-  padding: 1.05rem 1.1rem;
 }
-.approach-card.step-data { border-top-color: var(--accent-data); }
-.approach-card.step-meal { border-top-color: var(--accent-meal); }
-.approach-num {
-  display: inline-block;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  color: var(--accent);
-  margin-bottom: 0.3rem;
-}
-.approach-card.step-data .approach-num { color: var(--accent-data); }
-.approach-card.step-meal .approach-num { color: var(--accent-meal); }
-.approach-card h3 {
-  font-size: 0.96rem;
-  margin: 0 0 0.35rem;
-  color: var(--text-primary);
-}
-.approach-card p {
-  font-size: 0.85rem;
+.case-contact-box.case-contact-meal { border-left-color: var(--accent-meal); }
+.case-contact-box p {
+  font-size: 0.92rem;
+  margin: 0 0 0.75rem;
   color: var(--text-secondary);
-  margin: 0;
-  line-height: 1.5;
 }
+
 @media (max-width: 720px) {
-  .approach-grid, .route-grid-2 { grid-template-columns: minmax(0, 1fr); }
+  .route-grid-2 { grid-template-columns: minmax(0, 1fr); }
+  .editorial-steps li { grid-template-columns: 32px minmax(0, 1fr); gap: 0.55rem; }
 }
 
 /* Bidirectional Study Bridge Banner */
@@ -1969,7 +1994,7 @@ html[data-theme="dark"] figure.academic-fig img { filter: brightness(0.90) contr
 .author-box-body strong { color: var(--text-primary); display: block; margin-bottom: 0.2rem; font-size: 0.94rem; }
 
 /* 3-Axis Grouped Certifications Grid (#428) */
-.cert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; margin-top: 0.8rem; }
+.cert-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; margin-top: 0.8rem; }
 .cert-axis {
   font-family: 'IBM Plex Mono', 'IBM Plex Mono Fallback', monospace;
   font-size: 0.72rem;
@@ -2025,7 +2050,7 @@ html[data-theme="dark"] figure.academic-fig img { filter: brightness(0.90) contr
 .print-cv-name { font-size: 1.48rem; font-weight: 600; margin: 0 0 0.25rem; color: #111111; letter-spacing: -0.02em; }
 @media print {
   body { font-size: 9.8pt; line-height: 1.42; }
-  .cert-grid, .skills-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 0.7rem !important; }
+  .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 0.85rem !important; }
   .case-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 0.65rem !important; }
   .surface-block { padding: 0.65rem 0.75rem !important; margin-bottom: 0.65rem !important; }
   .code-block { background: #F6F6F4 !important; color: #111111 !important; border: 1px solid #CCCCCC !important; }

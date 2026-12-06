@@ -56,7 +56,7 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206n" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206o" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -182,7 +182,7 @@
         </nav>
 
         <p class="kicker" style="color:var(--accent-meal);" data-i18n="kicker">Caso Técnico · MEAL &amp; Tecnología Cívica Offline-First</p>
-        <h1 data-i18n="h1">Sistemas offline-first de campo: enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF</h1>
+        <h1 class="pillar-h1-meal" data-i18n="h1">Sistemas offline-first de campo: enrutamiento territorial (PWA) y automatización EXIF/GPS → PDF</h1>
         <p data-i18n="lead">
           Ninguna nació para venderse como software: surgieron para resolver dos cuellos de botella reales de mi operación diaria —perder trazabilidad territorial y gastar días armando reportes fotográficos rurales— sin esperar meses a TI ni subir evidencia sensible a la nube.
         </p>
@@ -195,7 +195,7 @@
     </section>
 
     <section class="band band-alt band-last">
-      <div class="container-narrow">
+      <div class="container-narrow case-body">
         <h2 id="patron-pwa" data-i18n="h1c">1. Patrón A — Enrutamiento territorial autogestionado (TerritoryOps PWA)</h2>
         <p data-i18n="p1">
           En operaciones de campo con cientos de familias distribuidas en múltiples sectores, depender de mensajes sueltos y hojas de cálculo genera duplicidades, pérdidas de seguimiento y baja visibilidad semanal. Como solución ligera sin esperar infraestructura TI compleja, diseñé una aplicación web progresiva (PWA) enfocada en organización por sectores, consulta rápida y trazabilidad de estado.
@@ -257,12 +257,20 @@
             <p data-i18n="r1">Conectividad rural inestable, dispositivos modestos y datos sensibles que no deben subirse a servicios de terceros.</p>
           </div>
           <div class="case-col">
-            <h3 style="font-size:0.82rem;text-transform:uppercase;color:var(--accent);" data-i18n="lblD">Decisión</h3>
+            <h3 style="font-size:0.82rem;text-transform:uppercase;color:var(--accent-meal);" data-i18n="lblD">Decisión</h3>
             <p data-i18n="r2">Arquitectura estática offline-first (HTML/JS sin backend pesado), procesamiento local y salida estandarizada.</p>
           </div>
           <div class="case-col">
             <h3 style="font-size:0.82rem;text-transform:uppercase;color:var(--text-muted);" data-i18n="lblX">Descartado</h3>
             <p data-i18n="r3">Esperar contrataciones TI de varios meses o depender de plataformas en la nube inoperables sin señal móvil.</p>
+          </div>
+        </div>
+
+        <div class="case-contact-box case-contact-meal no-print">
+          <p data-i18n="ccTxt">¿Tu equipo MEAL o de campo lidia con baja conectividad o reportes manuales lentos?</p>
+          <div class="inline-links" style="margin:0;">
+            <a href="mailto:alex.imba95@gmail.com?subject=Consultor%C3%ADa%20MEAL%20%2F%20Sistemas%20Offline-First&amp;body=Hola%20Alexander%2C%0A%0AVi%20tu%20caso%20de%20sistemas%20offline-first%20y%20me%20gustar%C3%ADa%20conversar%20sobre%3A%20" class="btn-sober btn-sober-primary" data-i18n="ccMail" data-i18n-href="ccHref">Consultar proyecto MEAL (correo) →</a>
+            <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmail">Copiar correo</button>
           </div>
         </div>
 
@@ -318,7 +326,10 @@
     "r3": "Esperar contrataciones TI de varios meses o depender de plataformas en la nube inoperables sin señal móvil.",
     "goMeal": "← Volver al pilar MEAL",
     "goContact": "Contacto y consultoría →",
-    "p2Status": "Estado público: mecanismo documentado (100 % local en navegador, sin subida a servidores). Demo abierta con fotografías sintéticas de paisaje planificada en GitHub Pages."
+    "p2Status": "Estado público: mecanismo documentado (100 % local en navegador, sin subida a servidores). Demo abierta con fotografías sintéticas de paisaje planificada en GitHub Pages.",
+    "ccTxt": "¿Tu equipo MEAL o de campo lidia con baja conectividad o reportes manuales lentos?",
+    "ccMail": "Consultar proyecto MEAL (correo) →",
+    "ccHref": "mailto:alex.imba95@gmail.com?subject=Consultor%C3%ADa%20MEAL%20%2F%20Sistemas%20Offline-First&body=Hola%20Alexander%2C%0A%0AVi%20tu%20caso%20de%20sistemas%20offline-first%20y%20me%20gustar%C3%ADa%20conversar%20sobre%3A%20"
   },
   "en": {
     "pageTitle": "Technical Case: Offline-First Field Systems (PWA & EXIF/GPS → PDF) | Alexander Imbaquingo",
@@ -345,7 +356,10 @@
     "r3": "Multi-month IT procurement cycles or cloud-only platforms unusable without mobile signal.",
     "goMeal": "← Back to MEAL pillar",
     "goContact": "Contact & consulting →",
-    "p2Status": "Public status: documented browser-local mechanism (zero server upload). Standalone open demo using synthetic landscape test photos planned on GitHub Pages."
+    "p2Status": "Public status: documented browser-local mechanism (zero server upload). Standalone open demo using synthetic landscape test photos planned on GitHub Pages.",
+    "ccTxt": "Is your MEAL or field team dealing with unstable connectivity or slow manual reporting?",
+    "ccMail": "Email about MEAL systems →",
+    "ccHref": "mailto:alex.imba95@gmail.com?subject=MEAL%20Consulting%20%2F%20Offline-First%20Field%20Systems&body=Hi%20Alexander%2C%0A%0AI%20read%20your%20offline-first%20field%20case%20study%20and%20would%20like%20to%20discuss%3A%20"
   },
   "pt": {
     "pageTitle": "Caso Técnico: Sistemas Offline-First em Campo (PWA & EXIF/GPS → PDF) | Alexander Imbaquingo",
@@ -372,10 +386,13 @@
     "r3": "Contratações lentas de TI ou sistemas dependentes de internet contínua.",
     "goMeal": "← Voltar ao pilar MEAL",
     "goContact": "Contato e consultoria →",
-    "p2Status": "Status público: mecanismo documentado 100% local no navegador (sem upload). Demo aberta com fotos sintéticas de paisagem planejada no GitHub Pages."
+    "p2Status": "Status público: mecanismo documentado 100% local no navegador (sem upload). Demo aberta com fotos sintéticas de paisagem planejada no GitHub Pages.",
+    "ccTxt": "Sua equipe MEAL ou de campo enfrenta baixa conectividade ou relatórios manuais lentos?",
+    "ccMail": "Consultar projeto MEAL (e-mail) →",
+    "ccHref": "mailto:alex.imba95@gmail.com?subject=Consultoria%20MEAL%20%2F%20Sistemas%20Offline-First&body=Ol%C3%A1%20Alexander%2C%0A%0ALi%20seu%20caso%20de%20sistemas%20offline-first%20e%20gostaria%20de%20conversar%20sobre%3A%20"
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206n" defer></script>
+  <script src="/assets/js/site.js?v=20261206o" defer></script>
 </body>
 </html>
