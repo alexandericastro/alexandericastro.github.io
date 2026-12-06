@@ -11,6 +11,20 @@
   <meta name="tdm-reservation" content="0" />
   <meta name="tdm-policy" content="https://creativecommons.org/licenses/by/4.0/" />
   <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+  <style>html,body{background:#FAF9F6;color:#161614}html[data-theme="dark"],html[data-theme="dark"] body{background:#111315;color:#ECECE8}</style>
+  <script>
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('site-theme'); } catch (e) {}
+      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var t = d ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
+      var m = document.getElementById('meta-theme-color');
+      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
+    })();
+  </script>
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
@@ -43,21 +57,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-  <script>
-    (function () {
-      var s = null;
-      try { s = localStorage.getItem('site-theme'); } catch (e) {}
-      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-      var t = d ? 'dark' : 'light';
-      document.documentElement.dataset.theme = t;
-      document.documentElement.style.colorScheme = t;
-      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
-      var m = document.getElementById('meta-theme-color');
-      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
-    })();
-  </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206w" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" /></noscript>
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -205,8 +208,10 @@
         </p>
 
         <div class="inline-links" style="margin-top:0.65rem;">
-          <a href="mailto:alex.imba95@gmail.com?subject=Consulta%20UX%20Research%20%2F%20Auditor%C3%ADa%20UX&amp;body=Hola%20Alexander%2C%0A%0AProducto%20o%20equipo%3A%20%0ANecesidad%20(rol%20remoto%20o%20auditor%C3%ADa%20UX)%3A%20%0AContexto%20breve%3A%20" class="btn-sober btn-sober-primary" data-i18n="ctaContact" data-i18n-href="ctaMailHref">Consultar rol o auditoría (correo) →</a>
-          <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmail">Copiar correo</button>
+          <span class="btn-split btn-split-primary">
+            <a href="mailto:alex.imba95@gmail.com?subject=Consulta%20UX%20Research%20%2F%20Auditor%C3%ADa%20UX&amp;body=Hola%20Alexander%2C%0A%0AProducto%20o%20equipo%3A%20%0ANecesidad%20(rol%20remoto%20o%20auditor%C3%ADa%20UX)%3A%20%0AContexto%20breve%3A%20" class="btn-split-main" data-i18n="ctaContact" data-i18n-href="ctaMailHref">Consultar rol o auditoría →</a>
+            <button type="button" class="btn-split-icon" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-copy-icon="1" aria-label="Copiar correo" title="Copiar correo" data-i18n-aria="copyEmail"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+          </span>
           <a href="#casos-ux" class="btn-sober" data-i18n="ctaCases">Ver casos de estudio ↓</a>
         </div>
 
@@ -369,7 +374,7 @@
     "h1": "UX Research aplicada a productos tecnológicos",
     "lead": "Investigo cómo las personas interactúan con software real bajo restricciones concretas —baja conectividad, dispositivos cotidianos, carga cognitiva o incertidumbre— para traducir evidencia conductual en decisiones priorizadas de producto, diseño e ingeniería.",
     "ctaCases": "Ver casos de estudio ↓",
-    "ctaContact": "Consultar rol o auditoría (correo) →",
+    "ctaContact": "Consultar rol o auditoría →",
     "hHow": "Cómo ejecuto UX Research (4 fases prácticas)",
     "s1": "<strong>Encuadre del problema y restricciones reales:</strong> antes de entrevistar o medir, alineo con Producto e Ingeniería qué decisión está en juego y qué restricciones del entorno importan (cortes de red, alfabetización digital, tiempo limitado en caja o estudio en paralelo al trabajo).",
     "s2": "<strong>Métodos mixtos con rigor psicométrico:</strong> combino pruebas de usabilidad, entrevistas contextuales y auditorías heurísticas (Nielsen) con medición cuantitativa limpia (escala SUS, control de sesgo de deseabilidad social y consistencia interna) para evitar conclusiones basadas en opiniones aisladas.",
@@ -518,6 +523,6 @@
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206v" defer></script>
+  <script src="/assets/js/site.js?v=20261206w" defer></script>
 </body>
 </html>

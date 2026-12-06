@@ -100,18 +100,6 @@ html[data-theme="dark"] body.theme-research {
   --accent-subtle: rgba(99, 203, 166, 0.11);
 }
 
-/* Cross-Document View Transitions (eliminates Opera/Chrome dark flash between pages) */
-@view-transition { navigation: auto; }
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation-duration: 130ms;
-  animation-timing-function: ease-out;
-}
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(root),
-  ::view-transition-new(root) { animation: none; }
-}
-
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
@@ -1598,6 +1586,48 @@ figure.academic-fig figcaption { margin-top: 0.65rem; font-size: 0.85rem; color:
 .btn-split-icon.is-copied {
   color: var(--accent-data);
   background: var(--accent-data-soft);
+}
+.btn-split.btn-split-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.btn-split.btn-split-primary:hover { border-color: var(--accent-hover); }
+.btn-split.btn-split-primary .btn-split-main,
+.btn-split.btn-split-primary .btn-split-icon {
+  color: #FFFFFF;
+}
+html[data-theme="dark"] .btn-split.btn-split-primary .btn-split-main,
+html[data-theme="dark"] .btn-split.btn-split-primary .btn-split-icon {
+  color: #0D1114;
+  font-weight: 600;
+}
+.btn-split.btn-split-primary .btn-split-icon {
+  border-left-color: rgba(255, 255, 255, 0.28);
+}
+html[data-theme="dark"] .btn-split.btn-split-primary .btn-split-icon {
+  border-left-color: rgba(13, 17, 20, 0.25);
+}
+.btn-split.btn-split-primary .btn-split-main:hover,
+.btn-split.btn-split-primary .btn-split-icon:hover {
+  background: var(--accent-hover);
+  color: #FFFFFF;
+}
+html[data-theme="dark"] .btn-split.btn-split-primary .btn-split-main:hover,
+html[data-theme="dark"] .btn-split.btn-split-primary .btn-split-icon:hover {
+  background: var(--accent-hover);
+  color: #0D1114;
+}
+.btn-split.btn-split-primary .btn-split-icon.is-copied {
+  background: var(--accent-data);
+  color: #FFFFFF;
+}
+html[data-theme="dark"] .btn-split.btn-split-primary .btn-split-icon.is-copied {
+  background: var(--accent-data);
+  color: #0D1114;
+}
+@media (max-width: 420px) {
+  .btn-split { max-width: 100%; }
+  .btn-split-main { white-space: normal; text-align: left; }
 }
 @media (pointer: coarse) {
   .btn-split-main, .btn-split-icon { min-height: 44px; }

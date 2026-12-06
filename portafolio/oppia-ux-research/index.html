@@ -11,6 +11,20 @@
   <meta name="tdm-reservation" content="0" />
   <meta name="tdm-policy" content="https://creativecommons.org/licenses/by/4.0/" />
   <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+  <style>html,body{background:#FAF9F6;color:#161614}html[data-theme="dark"],html[data-theme="dark"] body{background:#111315;color:#ECECE8}</style>
+  <script>
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('site-theme'); } catch (e) {}
+      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var t = d ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
+      var m = document.getElementById('meta-theme-color');
+      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
+    })();
+  </script>
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
@@ -43,21 +57,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-  <script>
-    (function () {
-      var s = null;
-      try { s = localStorage.getItem('site-theme'); } catch (e) {}
-      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-      var t = d ? 'dark' : 'light';
-      document.documentElement.dataset.theme = t;
-      document.documentElement.style.colorScheme = t;
-      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
-      var m = document.getElementById('meta-theme-color');
-      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
-    })();
-  </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206w" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" /></noscript>
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -239,8 +242,10 @@
         <div class="case-contact-box no-print">
           <p data-i18n="ccTxt">¿Buscas UX Research de métodos mixtos o ResearchOps para un producto digital distribuido?</p>
           <div class="inline-links" style="margin:0;">
-            <a href="mailto:alex.imba95@gmail.com?subject=Consulta%20UX%20Research%20%2F%20ResearchOps%20(Caso%20Oppia)&amp;body=Hola%20Alexander%2C%0A%0AVi%20tu%20caso%20de%20Oppia%20Foundation%20y%20me%20gustar%C3%ADa%20conversar%20sobre%3A%20" class="btn-sober btn-sober-primary" data-i18n="ccMail" data-i18n-href="ccHref">Escribir correo directo →</a>
-            <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmail">Copiar correo</button>
+            <span class="btn-split btn-split-primary">
+            <a href="mailto:alex.imba95@gmail.com?subject=Consulta%20UX%20Research%20%2F%20ResearchOps%20(Caso%20Oppia)&amp;body=Hola%20Alexander%2C%0A%0AVi%20tu%20caso%20de%20Oppia%20Foundation%20y%20me%20gustar%C3%ADa%20conversar%20sobre%3A%20" class="btn-split-main" data-i18n="ccMail" data-i18n-href="ccHref">Escribir correo directo →</a>
+            <button type="button" class="btn-split-icon" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-copy-icon="1" aria-label="Copiar correo" title="Copiar correo" data-i18n-aria="copyEmail"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+          </span>
           </div>
         </div>
 
@@ -365,6 +370,6 @@
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206v" defer></script>
+  <script src="/assets/js/site.js?v=20261206w" defer></script>
 </body>
 </html>

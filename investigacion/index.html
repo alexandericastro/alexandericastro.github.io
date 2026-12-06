@@ -11,6 +11,20 @@
   <meta name="tdm-reservation" content="0" />
   <meta name="tdm-policy" content="https://creativecommons.org/licenses/by/4.0/" />
   <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+  <style>html,body{background:#FAF9F6;color:#161614}html[data-theme="dark"],html[data-theme="dark"] body{background:#111315;color:#ECECE8}</style>
+  <script>
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('site-theme'); } catch (e) {}
+      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var t = d ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
+      var m = document.getElementById('meta-theme-color');
+      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
+    })();
+  </script>
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
@@ -43,21 +57,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-  <script>
-    (function () {
-      var s = null;
-      try { s = localStorage.getItem('site-theme'); } catch (e) {}
-      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-      var t = d ? 'dark' : 'light';
-      document.documentElement.dataset.theme = t;
-      document.documentElement.style.colorScheme = t;
-      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
-      var m = document.getElementById('meta-theme-color');
-      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
-    })();
-  </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206w" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" /></noscript>
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -207,8 +210,10 @@
         <div class="inline-links" style="margin-top:0.65rem;">
           <a href="/publicaciones/" class="btn-sober btn-sober-primary" data-i18n="ctaPub">Ver archivo de publicaciones y citas →</a>
           <a href="/datos/" class="btn-sober" data-i18n="ctaData">Abrir catálogo de datos FAIR →</a>
-          <a href="mailto:alex.imba95@gmail.com?subject=Colaboraci%C3%B3n%20Acad%C3%A9mica%20%2F%20Docencia%20%2F%20Investigaci%C3%B3n&amp;body=Hola%20Alexander%2C%0A%0AInstituci%C3%B3n%20o%20grupo%3A%20%0ATema%20(docencia%2C%20coautor%C3%ADa%2C%20ponencia%20o%20revisi%C3%B3n)%3A%20%0AFechas%20estimadas%3A%20" class="btn-sober" data-i18n="ctaMail" data-i18n-href="ctaMailHref">Consultar docencia o colaboración (correo) →</a>
-          <button type="button" class="btn-sober" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-i18n="copyEmail">Copiar correo</button>
+          <span class="btn-split">
+            <a href="mailto:alex.imba95@gmail.com?subject=Colaboraci%C3%B3n%20Acad%C3%A9mica%20%2F%20Docencia%20%2F%20Investigaci%C3%B3n&amp;body=Hola%20Alexander%2C%0A%0AInstituci%C3%B3n%20o%20grupo%3A%20%0ATema%20(docencia%2C%20coautor%C3%ADa%2C%20ponencia%20o%20revisi%C3%B3n)%3A%20%0AFechas%20estimadas%3A%20" class="btn-split-main" data-i18n="ctaMail" data-i18n-href="ctaMailHref">Consultar docencia o colaboración →</a>
+            <button type="button" class="btn-split-icon" data-copy-text="alex.imba95@gmail.com" data-copied-key="copiedEmail" data-copy-icon="1" aria-label="Copiar correo" title="Copiar correo" data-i18n-aria="copyEmail"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+          </span>
         </div>
 
         <div class="impact-strip" style="margin-top:1.5rem;" aria-label="Evidencia verificable de investigación y datos abiertos">
@@ -348,7 +353,7 @@
     "lead": "Investigo cómo interactúan los rasgos de personalidad, los sesgos de autoinforme (como la deseabilidad social) y los contextos digitales exigentes en la salud emocional y el desempeño humano — liberando siempre datos limpios (0 PII) y código reproducible para que cualquiera pueda auditar y reutilizar los hallazgos.",
     "ctaPub": "Ver archivo de publicaciones y citas →",
     "ctaData": "Abrir catálogo de datos FAIR →",
-    "ctaMail": "Consultar docencia o colaboración (correo) →",
+    "ctaMail": "Consultar docencia o colaboración →",
     "ctaMailHref": "mailto:alex.imba95@gmail.com?subject=Colaboraci%C3%B3n%20Acad%C3%A9mica%20%2F%20Docencia%20%2F%20Investigaci%C3%B3n&body=Hola%20Alexander%2C%0A%0AInstituci%C3%B3n%20o%20grupo%3A%20%0ATema%20(docencia%2C%20coautor%C3%ADa%2C%20ponencia%20o%20revisi%C3%B3n)%3A%20%0AFechas%20estimadas%3A%20",
     "iv1v": "97,2 % censo",
     "iv1d": "277 / 285 · UTN 2022",
@@ -492,6 +497,6 @@
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206v" defer></script>
+  <script src="/assets/js/site.js?v=20261206w" defer></script>
 </body>
 </html>

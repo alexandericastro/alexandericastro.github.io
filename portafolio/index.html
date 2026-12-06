@@ -11,6 +11,20 @@
   <meta name="tdm-reservation" content="0" />
   <meta name="tdm-policy" content="https://creativecommons.org/licenses/by/4.0/" />
   <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+  <style>html,body{background:#FAF9F6;color:#161614}html[data-theme="dark"],html[data-theme="dark"] body{background:#111315;color:#ECECE8}</style>
+  <script>
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('site-theme'); } catch (e) {}
+      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var t = d ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
+      var m = document.getElementById('meta-theme-color');
+      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
+    })();
+  </script>
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
@@ -44,21 +58,10 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-  <script>
-    (function () {
-      var s = null;
-      try { s = localStorage.getItem('site-theme'); } catch (e) {}
-      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-      var t = d ? 'dark' : 'light';
-      document.documentElement.dataset.theme = t;
-      document.documentElement.style.colorScheme = t;
-      document.documentElement.style.backgroundColor = d ? '#111315' : '#FAF9F6';
-      var m = document.getElementById('meta-theme-color');
-      if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
-    })();
-  </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206v" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206w" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" /></noscript>
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
@@ -173,15 +176,13 @@
   </aside>
 
   <main id="main-content">
-    
-    </div>
-    <!-- BAND 1: CABECERA PORTAFOLIO & CV -->
+<!-- BAND 1: CABECERA PORTAFOLIO & CV -->
     <section class="band">
       <div class="container-narrow">
         <nav class="breadcrumb no-print" aria-label="Ruta" data-i18n-aria="ariaBreadcrumb">
           <ol class="breadcrumb-list">
             <li><a href="/" data-i18n="navBio">Inicio</a></li>
-            <li><span aria-current="page" data-i18n="navPort">Portafolio y CV</span></li>
+            <li><span aria-current="page" data-i18n="navPort">Portafolio</span></li>
           </ol>
         </nav>
 
@@ -192,7 +193,7 @@
         </p>
 
         <div class="inline-links no-print">
-          <a href="/cv/" class="btn-sober btn-sober-primary" data-i18n="goCv">Ver CV imprimible →</a>
+          <a href="/cv/" class="btn-sober btn-sober-primary" data-i18n="goCv">Ver CV →</a>
           <a href="/contacto/" class="btn-sober" data-i18n="goContact">Contacto →</a>
         </div>
       </div>
@@ -383,6 +384,7 @@
         <a href="/" data-i18n="navBio">Inicio</a>
         <a href="/publicaciones/" data-i18n="navPub">Publicaciones</a>
         <a href="/datos/" data-i18n="navData">Datos y Código</a>
+        <a href="/cv/" data-i18n="navCv">CV</a>
         <a href="/contacto/" data-i18n="navContact">Contacto</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
         <a href="mailto:alex.imba95@gmail.com">alex.imba95@gmail.com</a>
@@ -398,7 +400,7 @@
     "pKicker": "Casos Aplicados · UX Research en Tecnología · MEAL Offline-First",
     "pTitle": "Portafolio de casos",
     "pLead": "Casos aplicados y verificables en <strong>UX Research para tecnología</strong> y <strong>sistemas MEAL offline-first</strong>. Cada caso abre su página detallada con decisiones y evidencia.",
-    "goCv": "Ver CV imprimible →",
+    "goCv": "Ver CV →",
     "goContact": "Contacto →",
     "hCases": "Casos de estudio seleccionados",
     "openDeepCase": "Leer caso de estudio completo →",
@@ -421,7 +423,7 @@
     "c2l1": "Demo 0 PII ↗",
     "c2l2": "GitHub ↗",
     "hContact": "¿Buscas mi trayectoria laboral completa o conversar sobre un proyecto?",
-    "cLead": "Mi experiencia laboral, formación académica y certificaciones verificadas están organizadas aparte en el CV imprimible.",
+    "cLead": "Mi experiencia laboral, formación académica y certificaciones verificadas están organizadas aparte en el CV.",
     "goCvFull": "Ver experiencia completa y CV →",
     "goContactPage": "Ir a Contacto →",
     "footLoc": "© 2022–2026 Jaime Alexander Imbaquingo Castro · Ecuador"
@@ -431,7 +433,7 @@
     "pKicker": "Applied Cases · Tech UX Research · Offline-First MEAL",
     "pTitle": "Case Study Portfolio",
     "pLead": "Applied, verifiable cases across <strong>UX Research in technology</strong> and <strong>offline-first MEAL systems</strong>. Each card opens its dedicated page with decisions and evidence.",
-    "goCv": "View printable CV →",
+    "goCv": "View CV →",
     "goContact": "Contact →",
     "hCases": "Selected Case Studies",
     "openDeepCase": "Read full case study →",
@@ -454,7 +456,7 @@
     "c2l1": "0-PII Demo ↗",
     "c2l2": "GitHub ↗",
     "hContact": "Looking for my full work history or want to discuss a project?",
-    "cLead": "My work experience, degrees, and verified certifications now live on their own clean printable CV page.",
+    "cLead": "My work experience, degrees, and verified certifications live on their own dedicated CV page.",
     "goCvFull": "View full experience & CV →",
     "goContactPage": "Go to Contact →",
     "footLoc": "© 2022–2026 Jaime Alexander Imbaquingo Castro · Ecuador"
@@ -464,7 +466,7 @@
     "pKicker": "Casos Aplicados · UX Research em Tecnologia · MEAL Offline-First",
     "pTitle": "Portfólio de casos",
     "pLead": "Casos aplicados e verificáveis em <strong>UX Research para tecnologia</strong> e <strong>sistemas MEAL offline-first</strong>. Cada cartão abre sua página dedicada com decisões e evidências.",
-    "goCv": "Ver CV imprimível →",
+    "goCv": "Ver CV →",
     "goContact": "Contato →",
     "hCases": "Estudos de caso selecionados",
     "openDeepCase": "Ler caso de estudo completo →",
@@ -487,13 +489,13 @@
     "c2l1": "Demo 0 PII ↗",
     "c2l2": "GitHub ↗",
     "hContact": "Procura meu histórico profissional completo ou quer falar sobre um projeto?",
-    "cLead": "Experiência profissional, formação acadêmica e certificações verificadas agora têm sua própria página limpa de CV imprimível.",
+    "cLead": "Experiência profissional, formação acadêmica e certificações verificadas ficam organizadas à parte no CV.",
     "goCvFull": "Ver experiência completa e CV →",
     "goContactPage": "Ir para Contato →",
     "footLoc": "© 2022–2026 Jaime Alexander Imbaquingo Castro · Equador"
   }
 };
   </script>
-  <script src="/assets/js/site.js?v=20261206v" defer></script>
+  <script src="/assets/js/site.js?v=20261206w" defer></script>
 </body>
 </html>
