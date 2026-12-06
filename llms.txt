@@ -22,7 +22,7 @@ He bridges human behavioral science with quantitative modeling (Python, SQL, R, 
 
 ## Academic Publications & Open Science
 1. **Imbaquingo Castro, J. A. (2022).** *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte.* B.S. Thesis, Universidad Técnica del Norte (UTN, ROR: https://ror.org/03f0t8b71), Ecuador.
-   - Official UTN Institutional Handle: http://repositorio.utn.edu.ec/handle/123456789/12800
+   - Official UTN Institutional Handle: https://repositorio.utn.edu.ec/handle/123456789/12800
    - Dedicated Verified Data Portal (ES / PT-BR / EN): https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/
    - Machine-Readable Markdown Mirror: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md
    - FAIR RO-Crate 1.2 Metadata: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json

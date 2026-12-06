@@ -36,7 +36,7 @@
         "FAIR Dataset"
       ],
       "hasPart": [
-        { "@id": "http://repositorio.utn.edu.ec/handle/123456789/12800" },
+        { "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800" },
         { "@id": "https://doi.org/10.5281/zenodo.24615508" },
         { "@id": "https://github.com/alexandericastro/utn-bfq-anxiety-study" },
         { "@id": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md" },
@@ -77,14 +77,14 @@
     },
     {
       "@type": "Thesis",
-      "@id": "http://repositorio.utn.edu.ec/handle/123456789/12800",
+      "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800",
       "name": "Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte",
       "author": { "@id": "https://orcid.org/0009-0001-3526-946X" },
       "sourceOrganization": { "@id": "https://ror.org/03f0t8b71" },
       "inSupportOf": "Licenciatura en Psicología",
       "datePublished": "2022-07-27",
       "inLanguage": "es",
-      "url": "http://repositorio.utn.edu.ec/handle/123456789/12800",
+      "url": "https://repositorio.utn.edu.ec/handle/123456789/12800",
       "description": "Estudio cuantitativo correlacional censal (N = 277 de 285 matriculados, 97,2 %) que aplica el Big Five Questionnaire (BFQ) y la Escala de Ansiedad de Hamilton. Hallazgos: 53,4 % presenta síntomas ansiosos (19,1 % grave); brecha femenina (60,2 % vs 37,0 %, 22,4 % grave vs 11,1 %); Tesón es la correlación inversa más fuerte con Hamilton (r = -0,508, p < 0,001), seguido de Energía (r = -0,261), Afabilidad (r = -0,215), Apertura Mental (r = -0,193) y Estabilidad Emocional (r = -0,177)."
     },
     {
@@ -96,7 +96,7 @@
       "inLanguage": "es",
       "identifier": "https://doi.org/10.5281/zenodo.24615508",
       "url": "https://doi.org/10.5281/zenodo.24615508",
-      "isBasedOn": { "@id": "http://repositorio.utn.edu.ec/handle/123456789/12800" },
+      "isBasedOn": { "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800" },
       "license": { "@id": "https://creativecommons.org/licenses/by/4.0/" },
       "description": "Reanálisis psicométrico FAIR sobre los 132 ítems del BFQ, escala Lie y 7 preguntas abiertas (N = 277). Variable criterio: reactividad ansiosa disposicional (Ce invertido; alpha = 0,867, omega = 0,893). Regresión jerárquica R^2 = 39,7 %; facetas R^2 = 44,7 % (Perseverancia beta = -0,416, p < 0,0001; Dinamismo beta = -0,158; Escrupulosidad/Orden p = 0,160 ns); mediación total Bootstrap de la edad (59,9 % vía Tesón y Energía); sesgo Lie beta = -0,296."
     },

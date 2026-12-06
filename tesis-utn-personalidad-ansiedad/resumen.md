@@ -25,7 +25,7 @@
 Para garantizar rigor psicométrico y evitar mezclas de variables en citas, revisiones sistemáticas o síntesis con IA, este portal separa explícitamente los dos trabajos derivados del levantamiento censal de enero de 2022 en la Carrera de Psicología en Línea de la UTN ($N = 277$ de 285 matriculados; cobertura del 97,2 %):
 
 1. **Estudio Primario — Tesis de Licenciatura UTN (julio de 2022):**  
-   - **Handle oficial institucional:** http://repositorio.utn.edu.ec/handle/123456789/12800  
+   - **Handle oficial institucional:** https://repositorio.utn.edu.ec/handle/123456789/12800  
    - **Instrumentos:** Cuestionario *Big Five* (**BFQ**, 132 ítems) + **Escala de Ansiedad de Hamilton** (14 ítems: ansiedad psíquica y somática; análisis en SPSS v25).  
    - **Aporte citable único:** Prevalencia sintomática clínica por sexo y edad (Escala de Hamilton) y correlaciones bivariadas de Pearson entre las 5 dimensiones del BFQ y los síntomas ansiosos de Hamilton.
 2. **Estudio Complementario — Reanálisis Psicométrico Open Science y Dataset Abierto (2026):**  
@@ -119,7 +119,7 @@ Para garantizar rigor psicométrico y evitar mezclas de variables en citas, revi
 ### 1. Tesis de Grado UTN (2022) — Para citar prevalencia con Escala de Hamilton y correlaciones BFQ × Hamilton
 
 **APA 7.ª edición:**
-> Imbaquingo Castro, J. A. (2022). *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte* [Tesis de licenciatura, Universidad Técnica del Norte]. Repositorio Digital UTN. http://repositorio.utn.edu.ec/handle/123456789/12800
+> Imbaquingo Castro, J. A. (2022). *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte* [Tesis de licenciatura, Universidad Técnica del Norte]. Repositorio Digital UTN. https://repositorio.utn.edu.ec/handle/123456789/12800
 
 **BibTeX:**
 ```bibtex
@@ -130,7 +130,7 @@ Para garantizar rigor psicométrico y evitar mezclas de variables en citas, revi
   address = {Ibarra, Ecuador},
   year    = {2022},
   type    = {Tesis de licenciatura},
-  url     = {http://repositorio.utn.edu.ec/handle/123456789/12800}
+  url     = {https://repositorio.utn.edu.ec/handle/123456789/12800}
 }
 ```
 

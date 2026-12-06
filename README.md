@@ -23,7 +23,7 @@ Explore interactive case studies in **Network Analysis & Big Data (FLACSO Ecuado
 
 ### 📚 Open Science & Replication Repositories
 
-* **UTN Thesis (2022) & Big Five / Anxiety Open-Science Reanalysis ($N = 277$):** [Verified Data Portal (ES / PT-BR / EN)](https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/) · [UTN Repository Handle](http://repositorio.utn.edu.ec/handle/123456789/12800) · [Zenodo Concept DOI (10.5281/zenodo.24615508)](https://doi.org/10.5281/zenodo.24615508) · [GitHub Replication Suite](https://github.com/alexandericastro/utn-bfq-anxiety-study)
+* **UTN Thesis (2022) & Big Five / Anxiety Open-Science Reanalysis ($N = 277$):** [Verified Data Portal (ES / PT-BR / EN)](https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/) · [UTN Repository Handle](https://repositorio.utn.edu.ec/handle/123456789/12800) · [Zenodo Concept DOI (10.5281/zenodo.24615508)](https://doi.org/10.5281/zenodo.24615508) · [GitHub Replication Suite](https://github.com/alexandericastro/utn-bfq-anxiety-study)
 * **Longitudinal Discord Peer-Support Network Analysis (216,206 messages, FLACSO Ecuador):** [GitHub Replication Repo](https://github.com/alexandericastro/flacso-discord-network-analysis)
 
 ---
