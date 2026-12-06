@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Datos Abiertos FAIR y Código Reproducible — Alexander Imbaquingo</title>
-  <meta name="description" content="Data Card FAIR (0 PII, CC BY 4.0) y manifiesto MLCommons Croissant 1.0: matriz BFQ de 132 ítems + escala Lie en universitarios en línea (277 filas × 155 columnas), vista previa real y código Python/R." />
+  <title>Datos Abiertos FAIR y Código Reproducible (Catálogo) — Alexander Imbaquingo</title>
+  <meta name="description" content="Catálogo de datasets abiertos anonimizados (0 PII, CC BY 4.0, MLCommons Croissant 1.0) y código reproducible en Python, R y PWA offline-first de Alexander Imbaquingo." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="author" content="Jaime Alexander Imbaquingo Castro" />
@@ -27,20 +27,21 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Alexander Imbaquingo" />
   <meta property="og:locale" content="es_EC" />
-  <meta property="og:title" content="Datos Abiertos FAIR y Código Reproducible — Alexander Imbaquingo" />
-  <meta property="og:description" content="Data Card FAIR (0 PII, CC BY 4.0) y manifiesto MLCommons Croissant 1.0: matriz BFQ-132 + escala Lie (277 filas × 155 columnas) y código Python/R." />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:title" content="Catálogo de Datos Abiertos FAIR y Código — Alexander Imbaquingo" />
+  <meta property="og:description" content="Entra en cada dataset o repositorio abierto para revisar muestra real, diccionario de variables, integridad SHA-256 y código reproducible." />
   <meta property="og:url" content="https://alexandericastro.github.io/datos/" />
   <meta property="og:image" content="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" />
   <meta property="og:image:width" content="1400" />
   <meta property="og:image:height" content="1210" />
   <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:alt" content="Matriz de correlaciones del dataset abierto BFQ-132 (N = 277, CC BY 4.0)" />
+  <meta property="og:image:alt" content="Catálogo de datos abiertos FAIR y código reproducible de Alexander Imbaquingo" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Datos Abiertos FAIR y Código — Alexander Imbaquingo" />
-  <meta name="twitter:description" content="Dataset abierto anonimizado BFQ-132 (N = 277, 0 PII, CC BY 4.0) con manifiesto Croissant 1.0 y carga en 3 líneas Python/R." />
+  <meta name="twitter:title" content="Catálogo de Datos Abiertos FAIR y Código — Alexander Imbaquingo" />
+  <meta name="twitter:description" content="Datasets abiertos 0 PII (CC BY 4.0, Croissant 1.0) y repositorios reproducibles." />
   <meta name="twitter:image" content="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" />
 
-  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
@@ -56,11 +57,10 @@
       if (m) m.setAttribute('content', d ? '#111315' : '#FAF9F6');
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206j" />
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206k" />
   <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\.(bib|json|md|png|webp|csv|xml|txt)$"}}]},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">
-  
   {
     "@context": "https://schema.org",
     "@graph": [
@@ -68,133 +68,50 @@
         "@type": "Person",
         "@id": "https://alexandericastro.github.io/#person",
         "name": "Jaime Alexander Imbaquingo Castro",
-        "alternateName": [
-          "Alexander Imbaquingo",
-          "J. A. Imbaquingo Castro"
-        ],
+        "alternateName": ["Alexander Imbaquingo", "J. A. Imbaquingo Castro"],
         "url": "https://alexandericastro.github.io/",
-        "sameAs": [
-          "https://orcid.org/0009-0001-3526-946X"
-        ]
+        "sameAs": ["https://orcid.org/0009-0001-3526-946X"]
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://alexandericastro.github.io/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Datos y Código",
-            "item": "https://alexandericastro.github.io/datos/"
-          }
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://alexandericastro.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Datos y Código", "item": "https://alexandericastro.github.io/datos/" }
         ]
       },
       {
-        "@type": "Dataset",
-        "@id": "https://alexandericastro.github.io/datos/#utn-bfq-277",
-        "name": "Dataset abierto anonimizado Big Five Questionnaire (BFQ, 132 ítems + Escala Lie) en estudiantes nativos de educación superior en línea (UTN Ecuador, N = 277)",
-        "description": "Matriz psicométrica estructurada y anonimizada (277 filas x 155 columnas, 120.914 bytes, 0 valores perdidos, 0 PII) con los 132 ítems Likert del BFQ, 5 dimensiones, 10 facetas, escala de deseabilidad social Lie, reactividad ansiosa disposicional (Ce inv.), perfil K-Means y variables sociodemográficas. Las 7 narrativas cualitativas permanecen sintetizadas en el preprint para preservar 0 PII.",
-        "version": "2.0.0",
-        "datePublished": "2026-11-27",
-        "creator": {
-          "@id": "https://alexandericastro.github.io/#person"
-        },
-        "license": "https://creativecommons.org/licenses/by/4.0/",
-        "isAccessibleForFree": true,
-        "identifier": "https://doi.org/10.5281/zenodo.24615508",
-        "citation": "https://doi.org/10.5281/zenodo.24615508",
-        "isBasedOn": {
-          "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800"
-        },
-        "measurementTechnique": "Big Five Questionnaire (BFQ, 132 items, 5-point Likert scale) including Lie social desirability scale",
-        "url": "https://alexandericastro.github.io/datos/#utn-bfq-277",
-        "sameAs": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
-        "variableMeasured": [
-          {
-            "@type": "PropertyValue",
-            "name": "ID_Estudiante",
-            "description": "Anonymous participant identifier (EST_001 to EST_277)"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Sexo",
-            "description": "Gender category"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Rango_Edad",
-            "description": "Age bracket"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Perfil_Ocupacional",
-            "description": "Work or caregiving status alongside online university study"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Teson",
-            "description": "Big Five Conscientiousness mean (24 items, alpha = 0.842)"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Pe_mean",
-            "description": "Perseverance facet mean (Conscientiousness)"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Es_mean",
-            "description": "Scrupulousness / Orderliness facet mean (Conscientiousness)"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Sintomatologia_Ansiosa",
-            "description": "Dispositional Anxious Reactivity (inverted Ce subscale, 12 items, alpha = 0.867)"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Distorsion_Lie",
-            "description": "Social desirability bias scale (12 items, alpha = 0.713)"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "Cluster_Perfil",
-            "description": "Unsupervised K-Means (k=3) latent Big Five profile"
-          },
-          {
-            "@type": "PropertyValue",
-            "name": "BFQ_001–BFQ_132",
-            "description": "132 raw BFQ Likert items (1–5 integer responses, 0 missing values)"
-          }
-        ],
-        "distribution": [
-          {
-            "@type": "DataDownload",
-            "encodingFormat": "text/csv",
-            "contentSize": "120914 B",
-            "name": "Same-origin CSV Mirror (UTN BFQ N=277)",
-            "contentUrl": "https://alexandericastro.github.io/datos/utn_bfq_anxiety_anonymized_N277.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "encodingFormat": "text/csv",
-            "contentSize": "120914 B",
-            "name": "GitHub Raw CSV (UTN BFQ N=277)",
-            "contentUrl": "https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv"
-          },
-          {
-            "@type": "DataDownload",
-            "encodingFormat": "application/ld+json",
-            "name": "MLCommons Croissant 1.0 Metadata",
-            "contentUrl": "https://alexandericastro.github.io/datos/utn-bfq-277-croissant.json"
-          }
-        ],
-        "spatialCoverage": "Ibarra, Ecuador",
-        "temporalCoverage": "2022-01"
+        "@type": "CollectionPage",
+        "@id": "https://alexandericastro.github.io/datos/",
+        "name": "Catálogo de Datos Abiertos FAIR y Código — Alexander Imbaquingo",
+        "url": "https://alexandericastro.github.io/datos/",
+        "dateModified": "2026-12-06",
+        "author": { "@id": "https://alexandericastro.github.io/#person" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Dataset",
+                "name": "utn-bfq-anxiety-study (N = 277 × 155 columnas · BFQ-132 + Lie · CC BY 4.0)",
+                "url": "https://alexandericastro.github.io/datos/utn-bfq-277/",
+                "identifier": "https://doi.org/10.5281/zenodo.24615508",
+                "license": "https://creativecommons.org/licenses/by/4.0/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "territory-ops-pwa (PWA offline-first para monitoreo territorial y MEAL)",
+                "codeRepository": "https://github.com/alexandericastro/territory-ops-pwa",
+                "url": "https://alexandericastro.github.io/territory-ops-pwa/"
+              }
+            }
+          ]
+        }
       }
     ]
   }
@@ -260,8 +177,7 @@
   </aside>
 
   <main id="main-content">
-    <!-- BAND 1: DATA CARD HEADER (5-SECOND ORIENTATION) -->
-    <section class="band" id="utn-bfq-277">
+    <section class="band">
       <div class="container-narrow">
         <nav class="breadcrumb" aria-label="Ruta" data-i18n-aria="ariaBreadcrumb">
           <ol class="breadcrumb-list">
@@ -270,263 +186,76 @@
           </ol>
         </nav>
 
-        <p class="kicker" style="color:var(--accent-data);" data-i18n="dKicker">Ciencia Abierta · Estándar FAIR &amp; MLCommons Croissant 1.0 · 0 PII</p>
-        <h1 data-i18n="dTitle">Datos abiertos y código reproducible</h1>
-        <p data-i18n="dLead">
-          Data Cards estructuradas para humanos y agentes de ciencia de datos: vista previa real de registros, diccionario de variables, casos de uso explícitos, código copiable en Python/R y metadatos legibles por máquina (Croissant 1.0 + RO-Crate).
+        <p class="kicker" style="color:var(--accent-data);" data-i18n="catKicker">Catálogo Abierto · Estándar FAIR &amp; Código Reproducible · 0 PII</p>
+        <h1 data-i18n="catTitle">Datos abiertos y código</h1>
+        <p data-i18n="catLead">
+          Selecciona un conjunto de datos o repositorio para abrir su ficha técnica dedicada (muestra real, diccionario de variables, código Python/R, verificación SHA-256 y citas).
         </p>
+      </div>
+    </section>
 
-        <div class="surface-block surface-data" style="margin-top:1.35rem;">
+    <section class="band band-alt band-last" aria-labelledby="h-cat-ds">
+      <div class="container-narrow">
+        <div class="section-heading">
+          <h2 id="h-cat-ds" data-i18n="hCatDs">Conjuntos de datos abiertos (Datasets FAIR)</h2>
+          <span class="mono" style="font-size:0.76rem;color:var(--text-muted);" data-i18n="catCount1">1 dataset publicado</span>
+        </div>
+
+        <article class="surface-block surface-data" id="utn-bfq-277">
           <span class="mono-tag" style="color:var(--accent-data);">DATASET #01 · v2.0.0 · DOI 10.5281/zenodo.24615508</span>
-          <h2 style="margin-top:0.4rem;font-size:1.25rem;" data-i18n="dcTitle">utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 ítems) + Escala Lie en educación en línea (Ecuador)</h2>
+          <h3 style="margin-top:0.35rem;font-size:1.18rem;">
+            <a href="/datos/utn-bfq-277/" style="color:var(--text-primary);text-decoration:none;" data-i18n="ds1Title">utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 ítems) + Escala Lie en educación en línea (N = 277)</a>
+          </h3>
 
-          <div class="dc-badges" aria-label="Especificaciones verificadas del CSV">
+          <div class="dc-badges" aria-label="Resumen técnico del dataset">
             <span class="dc-badge badge-ok" data-i18n="bdRows">N = 277 filas</span>
             <span class="dc-badge" data-i18n="bdCols">155 columnas</span>
             <span class="dc-badge badge-ok" data-i18n="bdMiss">0 % perdidos</span>
             <span class="dc-badge badge-ok">0 PII</span>
-            <span class="dc-badge">118 KB CSV</span>
             <span class="dc-badge">CC BY 4.0</span>
             <span class="dc-badge">Croissant 1.0</span>
           </div>
 
-          <p style="font-size:0.9rem;margin-bottom:0.85rem;" data-i18n="dcDesc" data-i18n-html="1">
-            Matriz estrictamente numérica y categórica (277 estudiantes de Psicología en Línea UTN × 155 variables: 5 sociodemográficas, 5 dimensiones Big Five, 10 facetas, Reactividad Ansiosa disposicional <em>Ce</em> inv., escala <em>Lie</em>, perfil K-Means e ítems crudos <code>BFQ_001–BFQ_132</code>). Las 7 preguntas abiertas se sintetizan en el preprint y quedan fuera del CSV para blindar 0 PII.
+          <p style="font-size:0.92rem;margin-bottom:0.9rem;" data-i18n="ds1Short">
+            Cohorte censal de estudiantes nativos de Psicología en Línea (UTN Ecuador): 132 ítems Likert del Big Five Questionnaire, 10 facetas, reactividad ansiosa disposicional, sesgo Lie y perfil K-Means. Incluye vista previa real, diccionario completo, carga en 3 líneas Python/R y Datasheet de 7 secciones.
           </p>
 
           <div class="inline-links" style="margin-top:0.25rem;margin-bottom:0;">
-            <a class="btn-sober btn-sober-primary" href="./utn_bfq_anxiety_anonymized_N277.csv" download="utn_bfq_anxiety_anonymized_N277.csv" data-i18n="btnDlCsv">Descargar CSV (118 KB) ↓</a>
-            <a class="btn-sober" href="./utn-bfq-277-croissant.json" target="_blank" rel="noopener noreferrer">Croissant 1.0 JSON-LD ↗</a>
-            <a class="btn-sober" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer" data-i18n="btnGh">Código Python (GitHub) ↗</a>
-            <a class="btn-sober" href="/big-five-ansiedad-educacion-en-linea-2026/" data-i18n="btnPre">Ver Preprint 2026 →</a>
+            <a class="btn-sober btn-sober-primary" href="/datos/utn-bfq-277/" data-i18n="openCard">Abrir ficha del dataset (diccionario, código y muestra) →</a>
+            <a class="btn-sober" href="./utn_bfq_anxiety_anonymized_N277.csv" download="utn_bfq_anxiety_anonymized_N277.csv" data-i18n="btnDlCsv">Descargar CSV (118 KB) ↓</a>
+            <a class="btn-sober" href="./utn-bfq-277-croissant.json" target="_blank" rel="noopener noreferrer">Croissant 1.0 ↗</a>
+            <a class="btn-sober" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>
+        </article>
 
-          <div class="dc-hash">
-            <span>SHA-256: <code>8655b578…a3789924</code></span>
-            <button type="button" class="btn-sober btn-sm" data-copy-text="8655b5782be4c7c910b29782ca3eb179293b81cd43c203b8a2200398a3789924" data-copied-key="copiedSha" data-i18n="btnHash">Copiar SHA-256</button>
-            <button type="button" class="btn-sober btn-sm" data-copy-text="echo 8655b5782be4c7c910b29782ca3eb179293b81cd43c203b8a2200398a3789924  utn_bfq_anxiety_anonymized_N277.csv | sha256sum -c" data-copied-key="copiedShaCmd">sha256sum</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 2 (TINTED): 4 CONCRETE USE CASES (WHAT IS THIS DATASET FOR?) -->
-    <section class="band band-alt" aria-labelledby="h-usos">
-      <div class="container-narrow">
-        <div class="section-heading">
-          <h2 id="h-usos" data-i18n="hUses">¿Para qué sirve este conjunto de datos? (4 casos de uso verificables)</h2>
-        </div>
-        <div class="dc-uses">
-          <article class="dc-use">
-            <span class="pillar-num">01</span>
-            <h3 data-i18n="u1t">Metaanálisis de datos individuales (IPD)</h3>
-            <p data-i18n="u1d">Aporta microdatos ítem por ítem de población universitaria en línea latinoamericana no-WEIRD (95,7 % trabaja o cuida), permitiendo armonizar efectos por faceta sin depender de correlaciones agregadas.</p>
-          </article>
-          <article class="dc-use">
-            <span class="pillar-num">02</span>
-            <h3 data-i18n="u2t">Docencia en psicometría, R y Python</h3>
-            <p data-i18n="u2d">Matriz lista para laboratorio (0 valores perdidos, VIF 1,02–1,93, residuales normales W = 0,996) ideal para enseñar α vs. ω de McDonald, AFC/AFE, regresión jerárquica, mediación Bootstrap y K-Means.</p>
-          </article>
-          <article class="dc-use">
-            <span class="pillar-num">03</span>
-            <h3 data-i18n="u3t">Benchmark de sesgo de deseabilidad social (Lie)</h3>
-            <p data-i18n="u3d">Cuantifica cuánto atenúa la distorsión positiva el autoinforme de ansiedad (r = −0,411; β = −0,296) y permite probar filtros de sensibilidad (Lie &lt; 3,5; n = 263) en encuestas digitales.</p>
-          </article>
-          <article class="dc-use">
-            <span class="pillar-num">04</span>
-            <h3 data-i18n="u4t">Auditoría FAIR e ingestión ML / Agentes IA</h3>
-            <p data-i18n="u4d">Caso de referencia para verificar integridad SHA-256, anonimización irreversible (0 PII), control de respuesta plana (0 straight-lining) y carga estructurada vía MLCommons Croissant 1.0.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 3: REAL CSV PREVIEW (5 ROWS) + 155-COLUMN SCHEMA DICTIONARY -->
-    <section class="band" aria-labelledby="h-preview">
-      <div class="container">
-        <div class="section-heading">
-          <h2 id="h-preview" data-i18n="hPrev">Vista previa real del CSV y diccionario de 155 variables</h2>
+        <div class="section-heading" style="margin-top:2.2rem;">
+          <h2 id="h-cat-code" data-i18n="hCatCode">Repositorios de código y tecnología cívica</h2>
+          <span class="mono" style="font-size:0.76rem;color:var(--text-muted);" data-i18n="catCount2">2 repositorios activos</span>
         </div>
 
-        <div data-cite-group="ds-preview">
-          <div class="cite-tabs" role="tablist">
-            <button type="button" role="tab" id="tab-tab-rows" aria-selected="true" aria-controls="panel-tab-rows" tabindex="0" class="cite-tab active" data-cite-target="tab-rows" data-i18n="tabRows">Muestra real (5 primeras filas)</button>
-            <button type="button" role="tab" id="tab-tab-schema" aria-selected="false" aria-controls="panel-tab-schema" tabindex="-1" class="cite-tab" data-cite-target="tab-schema" data-i18n="tabSchema">Esquema completo (155 columnas)</button>
+        <article class="surface-block surface-accent" id="territory-ops-pwa">
+          <span class="mono-tag">SOFTWARE #01 · PWA Offline-First · MEAL &amp; Operaciones de Campo</span>
+          <h3 style="margin-top:0.35rem;font-size:1.12rem;" data-i18n="sw1Title">territory-ops-pwa — Aplicación web offline-first de enrutamiento territorial y seguimiento MEAL</h3>
+          <p style="font-size:0.92rem;margin-bottom:0.85rem;" data-i18n="sw1Desc">
+            Arquitectura ligera HTML/JS sin backend pensada para campo de baja conectividad: enrutamiento de 610 familias en 17 sectores (cumplimiento 30 % → 65 %) y automatización de reportes fotográficos con metadatos EXIF/GPS.
+          </p>
+          <div class="inline-links" style="margin-top:0.2rem;margin-bottom:0;">
+            <a class="btn-sober" href="/portafolio/#meal" data-i18n="sw1Case">Ver caso de estudio →</a>
+            <a class="btn-sober" href="https://alexandericastro.github.io/territory-ops-pwa/" target="_blank" rel="noopener noreferrer" data-i18n="sw1Demo">Demo PWA en vivo ↗</a>
+            <a class="btn-sober" href="https://github.com/alexandericastro/territory-ops-pwa" target="_blank" rel="noopener noreferrer" data-i18n="sw1Repo">Código en GitHub ↗</a>
           </div>
+        </article>
 
-          <div data-cite-panel="tab-rows" role="tabpanel" id="panel-tab-rows" aria-labelledby="tab-tab-rows">
-            <p class="table-hint" data-i18n="tHint">← Desliza la tabla horizontalmente →</p>
-            <div class="table-wrap" role="region" aria-label="Primeras 5 filas verificadas del CSV" tabindex="0">
-              <table class="booktabs table-wide">
-                <caption data-i18n="capRows">Tabla 1. Primeros 5 registros reales de utn_bfq_anxiety_anonymized_N277.csv (9 columnas clave + 146 columnas adicionales en el archivo completo)</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">ID_Estudiante</th>
-                    <th scope="col">Sexo</th>
-                    <th scope="col">Rango_Edad</th>
-                    <th scope="col">Perfil_Ocupacional</th>
-                    <th scope="col" class="num">Teson</th>
-                    <th scope="col" class="num">Pe_mean</th>
-                    <th scope="col" class="num">Sintomatologia_Ansiosa</th>
-                    <th scope="col" class="num">Distorsion_Lie</th>
-                    <th scope="col" class="num">Cluster_Perfil</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td class="mono">EST_001</td><td>Femenino</td><td>17 a 22</td><td>Trabaja_Activo</td><td class="num">4.4167</td><td class="num">4.7500</td><td class="num">2.1667</td><td class="num">2.5833</td><td class="num">1</td></tr>
-                  <tr><td class="mono">EST_002</td><td>Femenino</td><td>17 a 22</td><td>Hogar_Cuidados</td><td class="num">4.5000</td><td class="num">4.1667</td><td class="num">3.0833</td><td class="num">2.5833</td><td class="num">2</td></tr>
-                  <tr><td class="mono">EST_003</td><td>Masculino</td><td>35 a 40</td><td>Trabaja_Activo</td><td class="num">4.6667</td><td class="num">4.5833</td><td class="num">2.6667</td><td class="num">1.9167</td><td class="num">1</td></tr>
-                  <tr><td class="mono">EST_004</td><td>Femenino</td><td>23 a 28</td><td>Trabaja_Activo</td><td class="num">3.8750</td><td class="num">3.8333</td><td class="num">1.8333</td><td class="num">2.8333</td><td class="num">1</td></tr>
-                  <tr><td class="mono">EST_005</td><td>Masculino</td><td>29 a 34</td><td>Trabaja_Activo</td><td class="num">4.1250</td><td class="num">4.0833</td><td class="num">2.0833</td><td class="num">2.4167</td><td class="num">2</td></tr>
-                </tbody>
-              </table>
-            </div>
+        <article class="surface-block" id="tools-suite">
+          <span class="mono-tag">SOFTWARE #02 · Herramientas Abiertas en el Navegador · 0 Cookies</span>
+          <h3 style="margin-top:0.35rem;font-size:1.12rem;" data-i18n="sw2Title">Calculadoras interactivas de Muestreo MEAL (Cochran/DEFF) y Usabilidad SUS (α de Cronbach)</h3>
+          <p style="font-size:0.92rem;margin-bottom:0.85rem;" data-i18n="sw2Desc">
+            Utilidades prácticas gratuitas para equipos UX, consultores MEAL y docentes: calculan tamaños muestrales con población finita, DEFF y estratos, y auditan lotes SUS desde Excel con IC 95 %, consistencia interna y detección de respuesta plana.
+          </p>
+          <div class="inline-links" style="margin-top:0.2rem;margin-bottom:0;">
+            <a class="btn-sober" href="/herramientas/" data-i18n="sw2Open">Abrir herramientas gratuitas →</a>
           </div>
-
-          <div class="hidden" data-cite-panel="tab-schema" role="tabpanel" id="panel-tab-schema" aria-labelledby="tab-tab-schema" hidden>
-            <div class="table-wrap" role="region" aria-label="Diccionario de grupos de variables" tabindex="0">
-              <table class="booktabs">
-                <caption data-i18n="capSchema">Tabla 2. Diccionario estructurado de las 155 columnas del archivo CSV (0 valores perdidos)</caption>
-                <thead>
-                  <tr>
-                    <th scope="col" data-i18n="scG">Grupo</th>
-                    <th scope="col" class="num" data-i18n="scN">Cols</th>
-                    <th scope="col" data-i18n="scV">Columnas exactas en CSV</th>
-                    <th scope="col" data-i18n="scT">Tipo / Rango</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td data-i18n="g1">Sociodemográficas e ID</td><td class="num">5</td><td><code>ID_Estudiante</code>, <code>Sexo</code>, <code>Rango_Edad</code>, <code>Semestre</code>, <code>Perfil_Ocupacional</code></td><td>Texto / Categórico</td></tr>
-                  <tr><td data-i18n="g2">Dimensiones Big Five</td><td class="num">5</td><td><code>Energia</code>, <code>Afabilidad</code>, <code>Teson</code>, <code>Estabilidad_Emocional</code>, <code>Apertura_Mental</code></td><td>Float (1.0–5.0)</td></tr>
-                  <tr class="emphasis"><td data-i18n="g3">Criterio y validez (Lie)</td><td class="num">2</td><td><code>Sintomatologia_Ansiosa</code> (<em>Ce</em> inv., α = 0,867), <code>Distorsion_Lie</code> (α = 0,713)</td><td>Float (1.0–5.0)</td></tr>
-                  <tr><td data-i18n="g4">10 Facetas BFQ</td><td class="num">10</td><td><code>Di_mean</code>, <code>Do_mean</code>, <code>Cp_mean</code>, <code>Co_mean</code>, <code>Es_mean</code>, <code>Pe_mean</code>, <code>Ce_mean</code>, <code>Ci_mean</code>, <code>Ac_mean</code>, <code>Ae_mean</code></td><td>Float (1.0–5.0)</td></tr>
-                  <tr><td data-i18n="g5">Perfil latente K-Means</td><td class="num">1</td><td><code>Cluster_Perfil</code> (k = 3: 26 % vulnerable, 43 % moderado, 31 % resiliente)</td><td>Entero (0, 1, 2)</td></tr>
-                  <tr><td data-i18n="g6">Ítems crudos BFQ</td><td class="num">132</td><td><code>BFQ_001</code> … <code>BFQ_132</code> (incluye los 12 ítems de la escala Lie)</td><td>Entero Likert (1–5)</td></tr>
-                </tbody>
-                <tfoot><tr><td data-i18n="gTot">Total verificado</td><td class="num"><strong>155</strong></td><td colspan="2" data-i18n="gTotD">277 filas · 0 valores perdidos · 0 PII · SHA-256 verificado</td></tr></tfoot>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BAND 4 (TINTED): 3-LINE QUICKSTART CODE + 7-SECTION DATASHEET + CITATION -->
-    <section class="band band-alt band-last" aria-labelledby="h-code">
-      <div class="container-narrow">
-        <div class="section-heading">
-          <h2 id="h-code" data-i18n="hCode">Cargar el dataset en 3 líneas (Python / R / Croissant)</h2>
-        </div>
-
-        <div data-cite-group="ds-code">
-          <div class="cite-tabs" role="tablist">
-            <button type="button" role="tab" id="tab-code-py" aria-selected="true" aria-controls="panel-code-py" tabindex="0" class="cite-tab active" data-cite-target="code-py">Python (pandas)</button>
-            <button type="button" role="tab" id="tab-code-r" aria-selected="false" aria-controls="panel-code-r" tabindex="-1" class="cite-tab" data-cite-target="code-r">R (base)</button>
-            <button type="button" role="tab" id="tab-code-cr" aria-selected="false" aria-controls="panel-code-cr" tabindex="-1" class="cite-tab" data-cite-target="code-cr">MLCommons Croissant</button>
-          </div>
-
-          <div data-cite-panel="code-py" role="tabpanel" id="panel-code-py" aria-labelledby="tab-code-py">
-            <div class="code-block" tabindex="0"><pre id="snip-py">import pandas as pd
-url = "https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv"
-df = pd.read_csv(url)
-print(df[["Sintomatologia_Ansiosa", "Pe_mean", "Es_mean", "Distorsion_Lie"]].corr().round(3))</pre></div>
-            <button type="button" class="btn-sober" data-copy-target="snip-py" data-copied-key="copiedCode" data-i18n="copyPy">Copiar Python</button>
-          </div>
-
-          <div class="hidden" data-cite-panel="code-r" role="tabpanel" id="panel-code-r" aria-labelledby="tab-code-r" hidden>
-            <div class="code-block" tabindex="0"><pre id="snip-r">url &lt;- "https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv"
-df &lt;- read.csv(url, stringsAsFactors = FALSE)
-round(cor(df[, c("Sintomatologia_Ansiosa", "Pe_mean", "Es_mean", "Distorsion_Lie")]), 3)</pre></div>
-            <button type="button" class="btn-sober" data-copy-target="snip-r" data-copied-key="copiedCode" data-i18n="copyR">Copiar R</button>
-          </div>
-
-          <div class="hidden" data-cite-panel="code-cr" role="tabpanel" id="panel-code-cr" aria-labelledby="tab-code-cr" hidden>
-            <div class="code-block" tabindex="0"><pre id="snip-cr">import mlcroissant as mlc
-ds = mlc.Dataset("https://alexandericastro.github.io/datos/utn-bfq-277-croissant.json")
-records = list(ds.records(record_set="utn_bfq_students"))
-print(len(records), records[0]["ID_Estudiante"])</pre></div>
-            <button type="button" class="btn-sober" data-copy-target="snip-cr" data-copied-key="copiedCode" data-i18n="copyCr">Copiar Croissant</button>
-          </div>
-        </div>
-
-        <details class="doc-details" style="margin-top:1.5rem;">
-          <summary data-i18n="sumDs7">Datasheet for Datasets (Gebru et al., 2021 — 7 secciones estándar)</summary>
-          <div class="details-body">
-            <dl class="meta-grid">
-              <dt data-i18n="ds1t">1. Motivación</dt>
-              <dd data-i18n="ds1d">Permitir reproducibilidad abierta del censo UTN 2022 y contrastar facetas del Big Five (Perseverancia vs. Escrupulosidad) y sesgo Lie en educación en línea latinoamericana.</dd>
-              <dt data-i18n="ds2t">2. Composición</dt>
-              <dd data-i18n="ds2d">277 estudiantes × 155 columnas estrictamente numéricas/categóricas (120.914 bytes). Sin texto libre en el CSV para evitar cualquier riesgo de reidentificación.</dd>
-              <dt data-i18n="ds3t">3. Recolección</dt>
-              <dd data-i18n="ds3d">Enero de 2022 en 1.º–3.º semestre de Psicología en Línea (UTN, Ibarra, Ecuador). Cobertura censal del 97,2 % (277 de 285 matriculados).</dd>
-              <dt data-i18n="ds4t">4. Preprocesamiento</dt>
-              <dd data-i18n="ds4d">Remoción irreversible de correos y timestamps, códigos EST_001–EST_277, exclusión de 1 envío de prueba del autor, 0 valores faltantes y 0 casos de respuesta plana (straight-lining).</dd>
-              <dt data-i18n="ds5t">5. Usos NO recomendados</dt>
-              <dd data-i18n="ds5d">NO usar para diagnóstico psiquiátrico clínico, NO equiparar Sintomatologia_Ansiosa (subescala Ce inv. del BFQ) con la Escala de Hamilton (Tesis 2022), ni extrapolar enero 2022 como tasa actual sin réplica.</dd>
-              <dt data-i18n="ds6t">6. Distribución y licencia</dt>
-              <dd data-i18n="ds6d">Zenodo Concept DOI (10.5281/zenodo.24615508) + GitHub + Croissant 1.0 bajo licencia CC BY 4.0 con política tdm-reservation: 0 (abierto a minería de texto/datos e IA).</dd>
-              <dt data-i18n="ds7t">7. Mantenimiento</dt>
-              <dd data-i18n="ds7d">Versión 2.0.0 mantenida por Jaime Alexander Imbaquingo Castro (ORCID 0009-0001-3526-946X · alex.imba95@gmail.com).</dd>
-            </dl>
-          </div>
-        </details>
-
-        <details class="doc-details">
-          <summary data-i18n="sumRepro">Replicación completa en 1 línea (CLI / Git + Python)</summary>
-          <div class="details-body">
-            <div class="code-block" tabindex="0"><pre id="snip-cli">git clone https://github.com/alexandericastro/utn-bfq-anxiety-study.git && cd utn-bfq-anxiety-study && python scripts/advanced_criteria_utn.py</pre></div>
-            <button type="button" class="btn-sober" data-copy-target="snip-cli" data-copied-key="copiedCode" data-i18n="btnCopyCli">Copiar comando CLI</button>
-          </div>
-        </details>
-
-        <details class="doc-details">
-          <summary data-i18n="sumDsCite">Cómo citar este conjunto de datos (APA 7 / BibTeX / RIS)</summary>
-          <div class="details-body">
-            <div data-cite-group="ds-cite">
-              <div class="cite-tabs" role="tablist">
-                <button type="button" role="tab" id="tab-ds-apa-p" aria-selected="true" aria-controls="panel-ds-apa-p" tabindex="0" class="cite-tab active" data-cite-target="ds-apa-p">APA 7</button>
-                <button type="button" role="tab" id="tab-ds-bib-p" aria-selected="false" aria-controls="panel-ds-bib-p" tabindex="-1" class="cite-tab" data-cite-target="ds-bib-p">BibTeX</button>
-                <button type="button" role="tab" id="tab-ds-ris-p" aria-selected="false" aria-controls="panel-ds-ris-p" tabindex="-1" class="cite-tab" data-cite-target="ds-ris-p">RIS</button>
-              </div>
-              <div data-cite-panel="ds-apa-p" role="tabpanel" id="panel-ds-apa-p" aria-labelledby="tab-ds-apa-p">
-                <div class="code-block code-wrap" tabindex="0"><pre id="ds-apa">Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Conjunto de datos y código]. Zenodo. https://doi.org/10.5281/zenodo.24615508</pre></div>
-                <button type="button" class="btn-sober" data-copy-target="ds-apa" data-copied-key="copiedApa" data-i18n="btnCopy">Copiar cita APA 7</button>
-              </div>
-              <div class="hidden" data-cite-panel="ds-bib-p" role="tabpanel" id="panel-ds-bib-p" aria-labelledby="tab-ds-bib-p" hidden>
-                <div class="code-block" tabindex="0"><pre id="ds-bib">@misc{imbaquingo2026utndataset,
-  author       = {Imbaquingo Castro, Jaime Alexander},
-  title        = {utn-bfq-anxiety-study: Anonymized Big Five Questionnaire (BFQ, 132 items + Lie scale) Dataset (N = 277) and Python Replication Suite},
-  year         = {2026},
-  howpublished = {GitHub / Zenodo},
-  doi          = {10.5281/zenodo.24615508},
-  url          = {https://github.com/alexandericastro/utn-bfq-anxiety-study}
-}</pre></div>
-                <div class="inline-links" style="margin-top:0.5rem;">
-                  <button type="button" class="btn-sober" data-copy-target="ds-bib" data-copied-key="copiedBib" data-i18n="btnCopyBib">Copiar BibTeX</button>
-                  <button type="button" class="btn-sober" data-download-target="ds-bib" data-download-name="imbaquingo2026utndataset.bib">.bib ↓</button>
-                </div>
-              </div>
-              <div class="hidden" data-cite-panel="ds-ris-p" role="tabpanel" id="panel-ds-ris-p" aria-labelledby="tab-ds-ris-p" hidden>
-                <div class="code-block" tabindex="0"><pre id="ds-ris">TY  - DATA
-AU  - Imbaquingo Castro, Jaime Alexander
-TI  - utn-bfq-anxiety-study: Anonymized Big Five Questionnaire (BFQ, 132 items + Lie scale) Dataset (N = 277)
-PB  - Zenodo
-PY  - 2026
-DO  - 10.5281/zenodo.24615508
-UR  - https://doi.org/10.5281/zenodo.24615508
-ER  -</pre></div>
-                <div class="inline-links" style="margin-top:0.5rem;">
-                  <button type="button" class="btn-sober" data-copy-target="ds-ris" data-copied-key="copiedRis" data-i18n="btnCopyRis">Copiar RIS</button>
-                  <button type="button" class="btn-sober" data-download-target="ds-ris" data-download-name="imbaquingo2026utndataset.ris">.ris ↓</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </details>
-        <nav class="study-next-bar no-print" aria-label="Continuar navegando">
-          <a href="/herramientas/" data-i18n="nextToolsDs">Probar calculadoras MEAL y SUS →</a>
-          <a href="/portafolio/#contacto" data-i18n="nextPortDs">Portafolio UX, MEAL y contacto →</a>
-        </nav>
+        </article>
       </div>
     </section>
   </main>
@@ -540,7 +269,7 @@ ER  -</pre></div>
         <a href="/herramientas/" data-i18n="navTools">Herramientas</a>
         <a href="/portafolio/" data-i18n="navPort">Portafolio y CV</a>
         <a href="/privacidad/" data-i18n="navPriv">Privacidad y aviso</a>
-        <a href="./utn-bfq-277-croissant.json">Croissant JSON</a>
+        <a href="/llms.txt">llms.txt</a>
       </div>
     </div>
   </footer>
@@ -549,112 +278,61 @@ ER  -</pre></div>
   <script>
     window.PAGE_I18N = {
       es: {
-        pageTitle: 'Datos Abiertos FAIR y Código Reproducible — Alexander Imbaquingo',
-        gTot: 'Total verificado', gTotD: '277 filas · 0 valores perdidos · 0 PII · SHA-256 verificado',
-        sumRepro: 'Replicación completa en 1 línea (CLI / Git + Python)', btnCopyCli: 'Copiar comando CLI',
-        btnCopyBib: 'Copiar BibTeX', btnCopyRis: 'Copiar RIS',
-        dKicker: 'Ciencia Abierta · Estándar FAIR & MLCommons Croissant 1.0 · 0 PII',
-        dTitle: 'Datos abiertos y código reproducible',
-        dLead: 'Data Cards estructuradas para humanos y agentes de ciencia de datos: vista previa real de registros, diccionario de variables, casos de uso explícitos, código copiable en Python/R y metadatos legibles por máquina (Croissant 1.0 + RO-Crate).',
-        dcTitle: 'utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 ítems) + Escala Lie en educación en línea (Ecuador)',
+        pageTitle: 'Datos Abiertos FAIR y Código Reproducible (Catálogo) — Alexander Imbaquingo',
+        catKicker: 'Catálogo Abierto · Estándar FAIR & Código Reproducible · 0 PII',
+        catTitle: 'Datos abiertos y código',
+        catLead: 'Selecciona un conjunto de datos o repositorio para abrir su ficha técnica dedicada (muestra real, diccionario de variables, código Python/R, verificación SHA-256 y citas).',
+        hCatDs: 'Conjuntos de datos abiertos (Datasets FAIR)', catCount1: '1 dataset publicado',
+        ds1Title: 'utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 ítems) + Escala Lie en educación en línea (N = 277)',
         bdRows: 'N = 277 filas', bdCols: '155 columnas', bdMiss: '0 % perdidos',
-        dcDesc: 'Matriz estrictamente numérica y categórica (277 estudiantes de Psicología en Línea UTN × 155 variables: 5 sociodemográficas, 5 dimensiones Big Five, 10 facetas, Reactividad Ansiosa disposicional <em>Ce</em> inv., escala <em>Lie</em>, perfil K-Means e ítems crudos <code>BFQ_001–BFQ_132</code>). Las 7 preguntas abiertas se sintetizan en el preprint y quedan fuera del CSV para blindar 0 PII.',
-        btnDlCsv: 'Descargar CSV (118 KB) ↓', btnGh: 'Código Python (GitHub) ↗', btnPre: 'Ver Preprint 2026 →', btnHash: 'Copiar SHA-256',
-        hUses: '¿Para qué sirve este conjunto de datos? (4 casos de uso verificables)',
-        u1t: 'Metaanálisis de datos individuales (IPD)', u1d: 'Aporta microdatos ítem por ítem de población universitaria en línea latinoamericana no-WEIRD (95,7 % trabaja o cuida), permitiendo armonizar efectos por faceta sin depender de correlaciones agregadas.',
-        u2t: 'Docencia en psicometría, R y Python', u2d: 'Matriz lista para laboratorio (0 valores perdidos, VIF 1,02–1,93, residuales normales W = 0,996) ideal para enseñar α vs. ω de McDonald, AFC/AFE, regresión jerárquica, mediación Bootstrap y K-Means.',
-        u3t: 'Benchmark de sesgo de deseabilidad social (Lie)', u3d: 'Cuantifica cuánto atenúa la distorsión positiva el autoinforme de ansiedad (r = −0,411; β = −0,296) y permite probar filtros de sensibilidad (Lie < 3,5; n = 263) en encuestas digitales.',
-        u4t: 'Auditoría FAIR e ingestión ML / Agentes IA', u4d: 'Caso de referencia para verificar integridad SHA-256, anonimización irreversible (0 PII), control de respuesta plana (0 straight-lining) y carga estructurada vía MLCommons Croissant 1.0.',
-        hPrev: 'Vista previa real del CSV y diccionario de 155 variables',
-        tabRows: 'Muestra real (5 primeras filas)', tabSchema: 'Esquema completo (155 columnas)',
-        capRows: 'Tabla 1. Primeros 5 registros reales de utn_bfq_anxiety_anonymized_N277.csv (9 columnas clave + 146 columnas adicionales en el archivo completo)',
-        capSchema: 'Tabla 2. Diccionario estructurado de las 155 columnas del archivo CSV (0 valores perdidos)',
-        scG: 'Grupo', scN: 'Cols', scV: 'Columnas exactas en CSV', scT: 'Tipo / Rango',
-        g1: 'Sociodemográficas e ID', g2: 'Dimensiones Big Five', g3: 'Criterio y validez (Lie)', g4: '10 Facetas BFQ', g5: 'Perfil latente K-Means', g6: 'Ítems crudos BFQ',
-        hCode: 'Cargar el dataset en 3 líneas (Python / R / Croissant)',
-        copyPy: 'Copiar Python', copyR: 'Copiar R', copyCr: 'Copiar Croissant',
-        sumDs7: 'Datasheet for Datasets (Gebru et al., 2021 — 7 secciones estándar)',
-        ds1t: '1. Motivación', ds1d: 'Permitir reproducibilidad abierta del censo UTN 2022 y contrastar facetas del Big Five (Perseverancia vs. Escrupulosidad) y sesgo Lie en educación en línea latinoamericana.',
-        ds2t: '2. Composición', ds2d: '277 estudiantes × 155 columnas estrictamente numéricas/categóricas (120.914 bytes). Sin texto libre en el CSV para evitar cualquier riesgo de reidentificación.',
-        ds3t: '3. Recolección', ds3d: 'Enero de 2022 en 1.º–3.º semestre de Psicología en Línea (UTN, Ibarra, Ecuador). Cobertura censal del 97,2 % (277 de 285 matriculados).',
-        ds4t: '4. Preprocesamiento', ds4d: 'Remoción irreversible de correos y timestamps, códigos EST_001–EST_277, exclusión de 1 envío de prueba del autor, 0 valores faltantes y 0 casos de respuesta plana (straight-lining).',
-        ds5t: '5. Usos NO recomendados', ds5d: 'NO usar para diagnóstico psiquiátrico clínico, NO equiparar Sintomatologia_Ansiosa (subescala Ce inv. del BFQ) con la Escala de Hamilton (Tesis 2022), ni extrapolar enero 2022 como tasa actual sin réplica.',
-        ds6t: '6. Distribución y licencia', ds6d: 'Zenodo Concept DOI (10.5281/zenodo.24615508) + GitHub + Croissant 1.0 bajo licencia CC BY 4.0 con política tdm-reservation: 0 (abierto a minería de texto/datos e IA).',
-        ds7t: '7. Mantenimiento', ds7d: 'Versión 2.0.0 mantenida por Jaime Alexander Imbaquingo Castro (ORCID 0009-0001-3526-946X · alex.imba95@gmail.com).',
-        tHint: '← Desliza la tabla horizontalmente →', nextToolsDs: 'Probar calculadoras MEAL y SUS →', nextPortDs: 'Portafolio UX, MEAL y contacto →', sumDsCite: 'Cómo citar este conjunto de datos (APA 7 / BibTeX / RIS)', btnCopy: 'Copiar cita APA 7'
+        ds1Short: 'Cohorte censal de estudiantes nativos de Psicología en Línea (UTN Ecuador): 132 ítems Likert del Big Five Questionnaire, 10 facetas, reactividad ansiosa disposicional, sesgo Lie y perfil K-Means. Incluye vista previa real, diccionario completo, carga en 3 líneas Python/R y Datasheet de 7 secciones.',
+        openCard: 'Abrir ficha del dataset (diccionario, código y muestra) →', btnDlCsv: 'Descargar CSV (118 KB) ↓',
+        hCatCode: 'Repositorios de código y tecnología cívica', catCount2: '2 repositorios activos',
+        sw1Title: 'territory-ops-pwa — Aplicación web offline-first de enrutamiento territorial y seguimiento MEAL',
+        sw1Desc: 'Arquitectura ligera HTML/JS sin backend pensada para campo de baja conectividad: enrutamiento de 610 familias en 17 sectores (cumplimiento 30 % → 65 %) y automatización de reportes fotográficos con metadatos EXIF/GPS.',
+        sw1Case: 'Ver caso de estudio →', sw1Demo: 'Demo PWA en vivo ↗', sw1Repo: 'Código en GitHub ↗',
+        sw2Title: 'Calculadoras interactivas de Muestreo MEAL (Cochran/DEFF) y Usabilidad SUS (α de Cronbach)',
+        sw2Desc: 'Utilidades prácticas gratuitas para equipos UX, consultores MEAL y docentes: calculan tamaños muestrales con población finita, DEFF y estratos, y auditan lotes SUS desde Excel con IC 95 %, consistencia interna y detección de respuesta plana.',
+        sw2Open: 'Abrir herramientas gratuitas →'
       },
       en: {
-        pageTitle: 'FAIR Open Data & Reproducible Code — Alexander Imbaquingo',
-        gTot: 'Verified total', gTotD: '277 rows · 0 missing values · 0 PII · SHA-256 verified',
-        sumRepro: '1-Line Full Replication (CLI / Git + Python)', btnCopyCli: 'Copy CLI command',
-        btnCopyBib: 'Copy BibTeX', btnCopyRis: 'Copy RIS',
-        dKicker: 'Open Science · FAIR & MLCommons Croissant 1.0 · 0 PII',
-        dTitle: 'Open Data & Reproducible Code',
-        dLead: 'Structured Data Cards built for both humans and data/AI agents: real row previews, full 155-column dictionary, explicit reuse cases, copyable Python/R quickstarts, and machine-readable Croissant 1.0 metadata.',
-        dcTitle: 'utn-bfq-anxiety-study — BFQ Psychometric Matrix (132 items) + Lie Scale in Online Undergraduates (Ecuador)',
+        pageTitle: 'FAIR Open Data & Reproducible Code Catalog — Alexander Imbaquingo',
+        catKicker: 'Open Catalog · FAIR Data & Reproducible Code · 0 PII',
+        catTitle: 'Open Data & Code',
+        catLead: 'Select any dataset or open repository below to open its dedicated Data Card (live preview, variable dictionary, Python/R code, SHA-256 checksum, and citations).',
+        hCatDs: 'Open Datasets (FAIR Data Cards)', catCount1: '1 published dataset',
+        ds1Title: 'utn-bfq-anxiety-study — BFQ Psychometric Matrix (132 items) + Lie Scale in Online Undergraduates (N = 277)',
         bdRows: 'N = 277 rows', bdCols: '155 columns', bdMiss: '0% missing',
-        dcDesc: 'Strictly numeric/categorical matrix (277 UTN Online Psychology students × 155 columns: 5 demographics, 5 Big Five dimensions, 10 facets, Dispositional Anxious Reactivity <em>Ce</em> inv., <em>Lie</em> scale, K-Means cluster, and raw items <code>BFQ_001–BFQ_132</code>). Qualitative open-ended themes are synthesized in the preprint and excluded from the CSV to guarantee 0 PII.',
-        btnDlCsv: 'Download CSV (118 KB) ↓', btnGh: 'Python Code (GitHub) ↗', btnPre: 'View 2026 Preprint →', btnHash: 'Copy SHA-256',
-        hUses: 'What is this dataset for? (4 verifiable reuse cases)',
-        u1t: 'Individual Participant Data (IPD) Meta-Analyses', u1d: 'Provides item- and facet-level microdata from a non-WEIRD Latin American online university cohort (95.7% working or caregiving) without relying solely on aggregated correlations.',
-        u2t: 'Psychometrics, R & Python Teaching Labs', u2d: 'Clean classroom-ready matrix (zero missing values, VIF 1.02–1.93, normal residuals W = 0.996) built for α vs. ω reliability, CFA/EFA, hierarchical regression, Bootstrap mediation, and K-Means.',
-        u3t: 'Social Desirability Bias (Lie) Benchmark', u3d: 'Quantifies how positive self-presentation attenuates anxiety self-reports (r = −0.411; β = −0.296) and enables sensitivity filtering (Lie < 3.5; n = 263) in digital surveys.',
-        u4t: 'FAIR Auditing & ML / AI Agent Ingestion', u4d: 'Reference package for SHA-256 verification, irreversible anonymization (0 PII), zero straight-lining QA, and automated ingestion via MLCommons Croissant 1.0.',
-        hPrev: 'Live CSV Sample & 155-Variable Schema Dictionary',
-        tabRows: 'Real sample (first 5 rows)', tabSchema: 'Full schema (155 columns)',
-        capRows: 'Table 1. First 5 verified records from utn_bfq_anxiety_anonymized_N277.csv (9 key columns + 146 additional columns in the full file)',
-        capSchema: 'Table 2. Structured dictionary of all 155 CSV columns (zero missing values)',
-        scG: 'Group', scN: 'Cols', scV: 'Exact CSV columns', scT: 'Type / Range',
-        g1: 'Demographics & ID', g2: 'Big Five Dimensions', g3: 'Criterion & Validity (Lie)', g4: '10 BFQ Facets', g5: 'K-Means Latent Profile', g6: 'Raw BFQ Items',
-        hCode: 'Load the dataset in 3 lines (Python / R / Croissant)',
-        copyPy: 'Copy Python', copyR: 'Copy R', copyCr: 'Copy Croissant',
-        sumDs7: 'Datasheet for Datasets (Gebru et al., 2021 — 7 standard sections)',
-        ds1t: '1. Motivation', ds1d: 'Enable open reproducibility of the UTN 2022 census and test Big Five facets (Perseverance vs. Orderliness) and Lie bias in Latin American online higher education.',
-        ds2t: '2. Composition', ds2d: '277 students × 155 strictly numeric/categorical columns (120,914 bytes). Zero free-text fields in the CSV to prevent re-identification.',
-        ds3t: '3. Collection', ds3d: 'January 2022 across Semesters 1–3 of Online Psychology (UTN, Ibarra, Ecuador). 97.2% near-census coverage (277 of 285 enrolled).',
-        ds4t: '4. Preprocessing', ds4d: 'Emails and timestamps permanently stripped, EST_001–EST_277 codes, 1 author test entry removed, 0 missing values, 0 straight-lining cases.',
-        ds5t: '5. Out-of-Scope Uses', ds5d: 'Do NOT use for clinical psychiatric diagnosis, do NOT equate Sintomatologia_Ansiosa (BFQ Ce inv.) with the Hamilton clinical score (2022 Thesis), and do NOT extrapolate Jan 2022 prevalence as current rates without replication.',
-        ds6t: '6. Distribution & License', ds6d: 'Zenodo Concept DOI (10.5281/zenodo.24615508) + GitHub + Croissant 1.0 under CC BY 4.0 with tdm-reservation: 0 (open to text/data mining & AI).',
-        ds7t: '7. Maintenance', ds7d: 'Version 2.0.0 maintained by Jaime Alexander Imbaquingo Castro (ORCID 0009-0001-3526-946X · alex.imba95@gmail.com).',
-        tHint: '← Swipe table horizontally →', nextToolsDs: 'Try MEAL & SUS calculators →', nextPortDs: 'UX Portfolio, MEAL & contact →', sumDsCite: 'How to cite this dataset (APA 7 / BibTeX / RIS)', btnCopy: 'Copy APA 7 citation'
+        ds1Short: 'Near-census cohort of native Online Psychology undergraduates (UTN Ecuador): 132 BFQ Likert items, 10 facets, dispositional anxious reactivity, Lie bias, and K-Means profile. Open the dedicated card for sample rows, full schema, Python/R loaders, and 7-section Datasheet.',
+        openCard: 'Open dataset card (schema, code & preview) →', btnDlCsv: 'Download CSV (118 KB) ↓',
+        hCatCode: 'Open-Source Code & Civic Tech Repositories', catCount2: '2 active repositories',
+        sw1Title: 'territory-ops-pwa — Offline-First Field Routing & MEAL Tracking Web App',
+        sw1Desc: 'Zero-backend HTML/JS PWA built for low-connectivity field teams: sector routing for 610 families across 17 sectors (30% → 65% compliance lift) and automated EXIF/GPS photo reporting.',
+        sw1Case: 'Read case study →', sw1Demo: 'Live PWA Demo ↗', sw1Repo: 'GitHub Code ↗',
+        sw2Title: 'Browser-Local MEAL Sampling (Cochran/DEFF) & SUS Psychometric Calculators',
+        sw2Desc: 'Free zero-cookie utilities for UX researchers, MEAL teams, and educators: finite-population/DEFF sample sizing plus batch SUS auditing with 95% CI, Cronbach alpha, and straight-lining checks.',
+        sw2Open: 'Open free tools →'
       },
       pt: {
-        pageTitle: 'Dados Abertos FAIR e Código Reprodutível — Alexander Imbaquingo',
-        gTot: 'Total verificado', gTotD: '277 linhas · 0 valores ausentes · 0 PII · SHA-256 verificado',
-        sumRepro: 'Replicação completa em 1 linha (CLI / Git + Python)', btnCopyCli: 'Copiar comando CLI',
-        btnCopyBib: 'Copiar BibTeX', btnCopyRis: 'Copiar RIS',
-        dKicker: 'Ciência Aberta · Padrão FAIR & MLCommons Croissant 1.0 · 0 PII',
-        dTitle: 'Dados abertos e código reprodutível',
-        dLead: 'Data Cards estruturados para humanos e agentes de ciência de dados: prévia real de registros, dicionário das 155 variáveis, casos de uso explícitos, código copiável em Python/R e metadados Croissant 1.0.',
-        dcTitle: 'utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 itens) + Escala Lie no EAD (Equador)',
+        pageTitle: 'Catálogo de Dados Abertos FAIR e Código — Alexander Imbaquingo',
+        catKicker: 'Catálogo Aberto · Padrão FAIR & Código Reprodutível · 0 PII',
+        catTitle: 'Dados abertos e código',
+        catLead: 'Selecione um conjunto de dados ou repositório abaixo para abrir sua ficha dedicada (amostra real, dicionário de variáveis, código Python/R, SHA-256 e citações).',
+        hCatDs: 'Conjuntos de dados abertos (Datasets FAIR)', catCount1: '1 dataset publicado',
+        ds1Title: 'utn-bfq-anxiety-study — Matriz psicométrica BFQ (132 itens) + Escala Lie no EAD (N = 277)',
         bdRows: 'N = 277 linhas', bdCols: '155 colunas', bdMiss: '0% ausentes',
-        dcDesc: 'Matriz estritamente numérica e categórica (277 estudantes de Psicologia EAD UTN × 155 variáveis: 5 sociodemográficas, 5 dimensões Big Five, 10 facetas, Reatividade Ansiosa disposicional <em>Ce</em> inv., escala <em>Lie</em>, perfil K-Means e itens brutos <code>BFQ_001–BFQ_132</code>). Narrativas abertas permanecem sintetizadas no preprint fora do CSV para garantir 0 PII.',
-        btnDlCsv: 'Baixar CSV (118 KB) ↓', btnGh: 'Código Python (GitHub) ↗', btnPre: 'Ver Preprint 2026 →', btnHash: 'Copiar SHA-256',
-        hUses: 'Para que serve este conjunto de dados? (4 casos de uso verificáveis)',
-        u1t: 'Metanálises de dados individuais (IPD)', u1d: 'Fornece microdados item a item de coorte universitária EAD latino-americana não-WEIRD (95,7% trabalha ou cuida), permitindo harmonizar efeitos por faceta.',
-        u2t: 'Ensino de psicometria, R e Python', u2d: 'Matriz pronta para laboratório (0 ausentes, VIF 1,02–1,93, resíduos normais W = 0,996) ideal para α vs. ω de McDonald, AFC/AFE, regressão hierárquica, mediação Bootstrap e K-Means.',
-        u3t: 'Benchmark de desejabilidade social (Lie)', u3d: 'Quantifica quanto a distorção positiva atenua o autorrelato de ansiedade (r = −0,411; β = −0,296) e permite filtros de sensibilidade (Lie < 3,5; n = 263).',
-        u4t: 'Auditoria FAIR e ingestão ML / Agentes IA', u4d: 'Caso de referência para verificação SHA-256, anonimização irreversível (0 PII), zero straight-lining e ingestão automatizada via MLCommons Croissant 1.0.',
-        hPrev: 'Prévia real do CSV e dicionário de 155 variáveis',
-        tabRows: 'Amostra real (5 primeiras linhas)', tabSchema: 'Esquema completo (155 colunas)',
-        capRows: 'Tabela 1. Primeiros 5 registros reais de utn_bfq_anxiety_anonymized_N277.csv (9 colunas-chave + 146 colunas adicionais no arquivo completo)',
-        capSchema: 'Tabela 2. Dicionário estruturado das 155 colunas do arquivo CSV (zero dados ausentes)',
-        scG: 'Grupo', scN: 'Cols', scV: 'Colunas exatas no CSV', scT: 'Tipo / Faixa',
-        g1: 'Sociodemográficas e ID', g2: 'Dimensões Big Five', g3: 'Critério e validade (Lie)', g4: '10 Facetas BFQ', g5: 'Perfil latente K-Means', g6: 'Itens brutos BFQ',
-        hCode: 'Carregar o dataset em 3 linhas (Python / R / Croissant)',
-        copyPy: 'Copiar Python', copyR: 'Copiar R', copyCr: 'Copiar Croissant',
-        sumDs7: 'Datasheet for Datasets (Gebru et al., 2021 — 7 seções padrão)',
-        ds1t: '1. Motivação', ds1d: 'Permitir reprodutibilidade aberta do censo UTN 2022 e testar facetas do Big Five (Perseverança vs. Escrupulosidade) e viés Lie no EAD latino-americano.',
-        ds2t: '2. Composição', ds2d: '277 estudantes × 155 colunas numéricas/categóricas (120.914 bytes). Sem texto livre no CSV para impedir reidentificação.',
-        ds3t: '3. Coleta', ds3d: 'Janeiro de 2022 no 1.º–3.º semestre de Psicologia EAD (UTN, Ibarra, Equador). Cobertura censitária de 97,2% (277 de 285 matriculados).',
-        ds4t: '4. Pré-processamento', ds4d: 'Remoção irreversível de e-mails e horários, códigos EST_001–EST_277, 0 ausentes e 0 casos de resposta plana.',
-        ds5t: '5. Usos NÃO recomendados', ds5d: 'NÃO usar para diagnóstico psiquiátrico clínico, NÃO equiparar Sintomatologia_Ansiosa (BFQ Ce inv.) à Escala de Hamilton (Tese 2022), nem extrapolar janeiro de 2022 como taxa atual sem réplica.',
-        ds6t: '6. Distribuição e licença', ds6d: 'Zenodo Concept DOI (10.5281/zenodo.24615508) + GitHub + Croissant 1.0 sob CC BY 4.0 com tdm-reservation: 0.',
-        ds7t: '7. Manutenção', ds7d: 'Versão 2.0.0 mantida por Jaime Alexander Imbaquingo Castro (ORCID 0009-0001-3526-946X · alex.imba95@gmail.com).',
-        tHint: '← Deslize a tabela horizontalmente →', nextToolsDs: 'Testar calculadoras MEAL e SUS →', nextPortDs: 'Portfólio UX, MEAL e contato →', sumDsCite: 'Como citar este conjunto de dados (APA 7 / BibTeX / RIS)', btnCopy: 'Copiar citação APA 7'
+        ds1Short: 'Coorte censitária de estudantes de Psicologia EAD (UTN Equador): 132 itens BFQ, 10 facetas, reatividade ansiosa disposicional, viés Lie e perfil K-Means. Abra a ficha para ver amostra, dicionário, código Python/R e Datasheet.',
+        openCard: 'Abrir ficha do dataset (dicionário, código e amostra) →', btnDlCsv: 'Baixar CSV (118 KB) ↓',
+        hCatCode: 'Repositórios de código e tecnologia cívica', catCount2: '2 repositórios ativos',
+        sw1Title: 'territory-ops-pwa — Aplicação web offline-first de roteamento territorial e MEAL',
+        sw1Desc: 'Arquitetura leve HTML/JS sem backend para campo sem internet estável: gestão de 610 famílias em 17 setores (30% → 65%) e relatórios fotográficos EXIF/GPS.',
+        sw1Case: 'Ver estudo de caso →', sw1Demo: 'Demo PWA ao vivo ↗', sw1Repo: 'Código no GitHub ↗',
+        sw2Title: 'Calculadoras interativas de Amostragem MEAL (Cochran/DEFF) e Usabilidade SUS (α de Cronbach)',
+        sw2Desc: 'Ferramentas gratuitas sem cookies para UX, MEAL e docência: cálculo amostral com população finita/DEFF e auditoria SUS em lote com IC 95%, alfa de Cronbach e straight-lining.',
+        sw2Open: 'Abrir ferramentas gratuitas →'
       }
     };
   </script>
-  <script src="/assets/js/site.js?v=20261206j" defer></script>
+  <script src="/assets/js/site.js?v=20261206k" defer></script>
 </body>
 </html>

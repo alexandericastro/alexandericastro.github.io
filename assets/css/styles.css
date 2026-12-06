@@ -1576,7 +1576,8 @@ html[data-theme="dark"] .btn-sober-primary:hover { color: #0D1114; }
   .nav-desktop { display: none; }
   .menu-toggle { display: inline-flex; }
   .theme-lbl { display: none; }
-  .bio-grid { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
+  .bio-grid { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .bio-grid > picture { order: -1; display: block; width: 112px; }
   .bio-photo { width: 112px; height: 112px; order: -1; }
   .pub-item { grid-template-columns: minmax(0, 1fr); gap: 0.65rem; }
   .pub-rail { flex-direction: row; align-items: center; gap: 0.45rem; }
@@ -1592,8 +1593,8 @@ html[data-theme="dark"] .btn-sober-primary:hover { color: #0D1114; }
   .table-hint { display: block; }
 }
 
-@media (max-width: 560px) {
-  .header-controls .lang-switch a, .header-controls .lang-switch button { padding: 0 0.36rem; font-size: 0.69rem; min-width: 28px; }
+@media (max-width: 640px) {
+  .header-controls .lang-switch { display: none; }
 }
 
 @media (max-width: 380px) {
@@ -1693,7 +1694,9 @@ h2:focus-within .heading-anchor,
 
 /* Pure CSS Horizontal Scroll Shadows & Row Hover on Scientific Tables (#028, #029, #046, #078) */
 .table-wrap {
-  overscroll-behavior: contain;
+  overscroll-behavior-x: contain;
+  overscroll-behavior-y: auto;
+  touch-action: pan-x pan-y;
   scrollbar-width: thin;
   scrollbar-color: var(--border-strong) transparent;
   background:
@@ -1797,11 +1800,10 @@ html[data-theme="dark"] a, html[data-theme="dark"] button, html[data-theme="dark
 }
 .toc-copy-link button:hover { color: var(--accent); text-decoration: underline; }
 
-/* Content-Visibility for Below-the-Fold Bands (#156) */
-.band:nth-of-type(n+2),
+/* Smooth vertical touch scrolling without layout containment jumps */
 .site-footer {
   content-visibility: auto;
-  contain-intrinsic-size: auto 480px;
+  contain-intrinsic-size: auto 120px;
 }
 
 @media (min-width: 1400px) {
@@ -1994,6 +1996,21 @@ html[data-theme="dark"] figure.academic-fig img { filter: brightness(0.90) contr
   .surface-block { padding: 0.65rem 0.75rem !important; margin-bottom: 0.65rem !important; }
   .code-block { background: #F6F6F4 !important; color: #111111 !important; border: 1px solid #CCCCCC !important; }
   .code-block pre { white-space: pre-wrap !important; color: #111111 !important; }
+}
+
+/* Hardened Mobile Header & Scroll Chaining Guard (320px–640px) */
+.site-brand { min-width: 0; overflow: hidden; }
+.site-brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.header-controls { flex-shrink: 0; }
+.code-block { overscroll-behavior-x: contain; overscroll-behavior-y: auto; touch-action: pan-x pan-y; }
+@media (max-width: 640px) {
+  .header-inner { gap: 0.5rem; }
+  .header-controls .lang-switch { display: none !important; }
+  .site-brand span { font-size: 0.92rem; }
+}
+@media (max-width: 360px) {
+  .site-brand span { font-size: 0.85rem; }
+  .header-controls { gap: 0.35rem; }
 }
 
 /* WCAG 2.2 SC 2.3.3 — Respect reduced motion preference */
