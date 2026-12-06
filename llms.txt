@@ -12,6 +12,8 @@ He bridges human behavioral science with quantitative modeling (Python, SQL, R, 
 - Academic / Legal Name: Jaime Alexander Imbaquingo Castro
 - Location: Ecuador (Remote / Global · Native Spanish & Professional English)
 - Official Portfolio: https://alexandericastro.github.io/
+- Publications, Theses & Open Data Hub: https://alexandericastro.github.io/publicaciones/
+- Master BibTeX File: https://alexandericastro.github.io/publicaciones/publications.bib
 - Email: alex.imba95@gmail.com
 - LinkedIn: https://www.linkedin.com/in/jaimealexanderimbaquingocastro/
 - GitHub: https://github.com/alexandericastro

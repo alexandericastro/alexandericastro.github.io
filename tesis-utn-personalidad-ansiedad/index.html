@@ -41,6 +41,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
+  <script src="/theme.js"></script>
 
   <script type="application/ld+json">
   {
@@ -215,19 +216,30 @@
         </a>
         <div class="nav-right">
           <nav class="nav-links" aria-label="Secciones del estudio">
+            <a href="/publicaciones/">Publicaciones</a>
             <a href="#hallazgos">Hallazgos</a>
-            <a href="#tesis-2022">Tesis UTN 2022</a>
+            <a href="#tesis-2022">Tesis 2022</a>
             <a href="#reanalisis-2026">Reanálisis 2026</a>
-            <a href="#figuras">Figuras CC BY</a>
-            <a href="#citar">Cómo citar</a>
+            <a href="#citar">Citar</a>
           </nav>
           <nav class="lang-nav" aria-label="Idioma">
             <a href="./" class="active" hreflang="es">ES</a>
             <a href="./pt/" hreflang="pt-BR">PT</a>
             <a href="./en/" hreflang="en">EN</a>
           </nav>
+          <button type="button" class="theme-btn" data-theme-toggle aria-label="Cambiar tema claro u oscuro">
+            <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-lbl">Oscuro</span>
+          </button>
         </div>
       </div>
+      <nav class="mobile-nav" aria-label="Navegación móvil">
+        <a href="/publicaciones/">← Publicaciones</a>
+        <a href="#hallazgos">Hallazgos</a>
+        <a href="#tesis-2022">Tesis 2022</a>
+        <a href="#reanalisis-2026">Reanálisis 2026</a>
+        <a href="#figuras">Figuras</a>
+        <a href="#citar">Citar</a>
+      </nav>
     </div>
   </header>
 
@@ -235,7 +247,9 @@
     <nav class="breadcrumb" aria-label="Ruta de navegación">
       <a href="/">Inicio</a>
       <span>/</span>
-      <span>Tesis UTN (2022) &amp; Reanálisis Open Science (2026) — BFQ y Ansiedad</span>
+      <a href="/publicaciones/">Publicaciones</a>
+      <span>/</span>
+      <span>Tesis UTN (2022) &amp; Reanálisis Open Science (2026)</span>
     </nav>
 
     <!-- HERO -->

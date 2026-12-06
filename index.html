@@ -39,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="/theme.js"></script>
 
   <script type="application/ld+json">
   {
@@ -150,6 +151,30 @@
       --amber-soft: #FFFBEB;
       --indigo: #4338CA;
       --indigo-soft: #EEF2FF;
+      --header-bg: rgba(245, 245, 242, 0.92);
+      --toggle-bg: #E6E6DF;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0F1012;
+      --surface: #17181C;
+      --ink: #F3F4F6;
+      --ink-2: #C7CAD1;
+      --mute: #9499A6;
+      --line: #2A2D35;
+      --dark: #1E2026;
+      --dark-surface: #14161A;
+      --dark-line: #2F333D;
+      --blue: #60A5FA;
+      --blue-soft: rgba(59, 130, 246, 0.14);
+      --teal: #2DD4BF;
+      --teal-soft: rgba(20, 184, 166, 0.14);
+      --amber: #FBBF24;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --indigo: #A5B4FC;
+      --indigo-soft: rgba(99, 102, 241, 0.16);
+      --header-bg: rgba(15, 16, 18, 0.90);
+      --toggle-bg: #23262E;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -520,8 +545,44 @@
       50% { opacity: 0.4; transform: scale(1.4); }
     }
     .nav-bar, header {
+      background: var(--header-bg);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
+    }
+    .lang-toggle { background: var(--toggle-bg); }
+    .theme-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      height: 32px; padding: 0 10px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+      font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 600;
+      cursor: pointer; flex-shrink: 0; transition: border-color 0.15s, background-color 0.15s;
+    }
+    .theme-btn:hover { border-color: var(--ink); }
+    .nav-pub-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: var(--teal-soft); color: var(--teal) !important;
+      border: 1px solid rgba(15, 118, 110, 0.28);
+      padding: 4px 11px; border-radius: 999px; font-weight: 600;
+    }
+    html[data-theme="dark"] .status-pill { border-color: rgba(96, 165, 250, 0.35); }
+    html[data-theme="dark"] .btn-primary { background: #F3F4F6; color: #111110; border-color: #F3F4F6; }
+    html[data-theme="dark"] .filter-btn.active, html[data-theme="dark"] .filter-btn:hover,
+    html[data-theme="dark"] .open-case-btn:hover { background: #F3F4F6; color: #111110; border-color: #F3F4F6; }
+    html[data-theme="dark"] .stage-blue { background: linear-gradient(180deg, rgba(29,78,216,0.22) 0%, rgba(23,24,28,0.95) 100%); }
+    html[data-theme="dark"] .stage-teal { background: linear-gradient(180deg, rgba(15,118,110,0.22) 0%, rgba(23,24,28,0.95) 100%); }
+    html[data-theme="dark"] .stage-amber { background: linear-gradient(180deg, rgba(180,83,9,0.22) 0%, rgba(23,24,28,0.95) 100%); }
+    html[data-theme="dark"] .stage-indigo { background: linear-gradient(180deg, rgba(67,56,202,0.24) 0%, rgba(23,24,28,0.95) 100%); }
+    html[data-theme="dark"] .ib-blue { background: rgba(59,130,246,0.22); }
+    html[data-theme="dark"] .ib-teal { background: rgba(20,184,166,0.22); }
+    html[data-theme="dark"] .ib-amber { background: rgba(245,158,11,0.22); }
+    html[data-theme="dark"] .ib-indigo { background: rgba(99,102,241,0.24); }
+    html[data-theme="dark"] .mini-pills { background: rgba(255,255,255,0.08); }
+    html[data-theme="dark"] .bar-track { background: rgba(255,255,255,0.12); }
+    html[data-theme="dark"] #publications figure { background: var(--surface) !important; }
+    html[data-theme="dark"] .detail-visual svg text { fill: #E5E7EB; }
+    @media (max-width: 820px) {
+      .theme-lbl { display: none; }
+      .nav-right { gap: 8px; }
     }
 
   </style>
@@ -537,6 +598,7 @@
         <div class="nav-right">
           <nav class="nav-links" aria-label="Primary navigation">
             <a href="#work" id="nav-work">Work</a>
+            <a href="/publicaciones/" id="nav-pub" class="nav-pub-pill">Publications</a>
             <a href="#experience" id="nav-exp">Experience</a>
             <a href="#about" id="nav-about">About</a>
             <a href="#faq" id="nav-faq">FAQ</a>
@@ -545,10 +607,14 @@
             <button type="button" class="lang-btn active" id="btn-en">EN</button>
             <button type="button" class="lang-btn" id="btn-es">ES</button>
           </div>
+          <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle dark or light theme">
+            <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-lbl">Oscuro</span>
+          </button>
         </div>
       </div>
       <nav class="mobile-nav" aria-label="Mobile navigation">
         <a href="#work" id="mnav-work">Work</a>
+        <a href="/publicaciones/" id="mnav-pub" class="nav-pub-pill">Publications</a>
         <a href="#experience" id="mnav-exp">Experience</a>
         <a href="#about" id="mnav-about">About</a>
         <a href="#faq" id="mnav-faq">FAQ</a>
@@ -772,7 +838,10 @@
           </div>
         </div>
         <div class="panel" style="margin-top: 16px;" id="publications">
-          <h3>Publications &amp; Open Science</h3>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;">
+            <h3 style="margin:0;">Publications &amp; Open Science</h3>
+            <a href="/publicaciones/" class="btn-link" style="min-height:36px;padding:6px 14px;font-size:13px;font-weight:600;" id="pub-hub-cta">Open Full Publications Hub (Preprints, Theses &amp; Code) →</a>
+          </div>
           <ul style="margin: 10px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; line-height: 1.65;">
             <li style="margin-bottom: 10px;">
               <strong>Imbaquingo Castro, J. A. (2026).</strong> <em>Rasgos y Facetas del Big Five, Deseabilidad Social y Reactividad Ansiosa en Estudiantes Nativos de Educación Superior en Línea: Un Reanálisis Empírico Mixto (N = 277).</em> Zenodo Open Preprint (v2).
@@ -883,7 +952,8 @@
   <script>
     const I18N = {
       en: {
-        navWork: 'Work', navExp: 'Experience', navAbout: 'About', navFaq: 'FAQ',
+        navWork: 'Work', navPub: 'Publications', navExp: 'Experience', navAbout: 'About', navFaq: 'FAQ',
+        pubHubCta: 'Open Full Publications Hub (Preprints, Theses & Code) →',
         status: 'Ecuador · Remote / Global · Mixed-Methods UXR & Data',
         h1: 'Alexander Imbaquingo — UX Research &amp; <span>Network Data</span>',
         bio: 'I\'m <span class="notranslate" translate="no">Alexander Imbaquingo</span> (<span class="notranslate" translate="no">Jaime Alexander Imbaquingo Castro</span>). I co-lead UX Research at Oppia Foundation, specialize in Network Analysis & Big Data at FLACSO Ecuador, and hold an M.S. in Clinical Psychology (UNEMI).',
@@ -1024,7 +1094,8 @@
         }
       },
       es: {
-        navWork: 'Casos', navExp: 'Experiencia', navAbout: 'Perfil', navFaq: 'Preguntas',
+        navWork: 'Casos', navPub: 'Publicaciones', navExp: 'Experiencia', navAbout: 'Perfil', navFaq: 'Preguntas',
+        pubHubCta: 'Abrir Hub Completo de Publicaciones (Preprints, Tesis y Código) →',
         status: 'Ecuador · Remoto / Global · UX Research & Datos',
         h1: 'Alexander Imbaquingo — Investigación UX &amp; <span>Datos de Redes</span>',
         bio: 'Soy <span class="notranslate" translate="no">Alexander Imbaquingo</span> (<span class="notranslate" translate="no">Jaime Alexander Imbaquingo Castro</span>). Colidero UX Research en Oppia Foundation, curso la Especialización en Política, Análisis de Redes y Big Data en FLACSO Ecuador y tengo una Maestría en Psicología Clínica (UNEMI).',
@@ -1310,6 +1381,9 @@
       document.getElementById('btn-es').classList.toggle('active', lang === 'es');
 
       ['nav-work', 'mnav-work'].forEach(id => document.getElementById(id).textContent = t.navWork);
+      ['nav-pub', 'mnav-pub'].forEach(id => document.getElementById(id).textContent = t.navPub);
+      const pubCta = document.getElementById('pub-hub-cta');
+      if (pubCta) pubCta.textContent = t.pubHubCta;
       ['nav-exp', 'mnav-exp'].forEach(id => document.getElementById(id).textContent = t.navExp);
       ['nav-about', 'mnav-about'].forEach(id => document.getElementById(id).textContent = t.navAbout);
       ['nav-faq', 'mnav-faq'].forEach(id => document.getElementById(id).textContent = t.navFaq);

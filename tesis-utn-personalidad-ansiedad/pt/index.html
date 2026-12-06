@@ -38,6 +38,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
+  <script src="/theme.js"></script>
 
   <script type="application/ld+json">
   {
@@ -113,24 +114,36 @@
         </a>
         <div class="nav-right">
           <nav class="nav-links" aria-label="Navegação da página">
-            <a href="#resultados-2022">Tese UTN 2022</a>
+            <a href="/publicaciones/">Publicações</a>
+            <a href="#resultados-2022">Tese 2022</a>
             <a href="#reanalise-2026">Reanálise 2026</a>
-            <a href="#figuras">Figuras CC BY</a>
-            <a href="#citar">Como citar (ABNT/APA)</a>
+            <a href="#citar">Citar (ABNT/APA)</a>
           </nav>
           <nav class="lang-nav" aria-label="Idioma">
             <a href="../" hreflang="es">ES</a>
             <a href="./" class="active" hreflang="pt-BR">PT</a>
             <a href="../en/" hreflang="en">EN</a>
           </nav>
+          <button type="button" class="theme-btn" data-theme-toggle aria-label="Alternar tema claro ou escuro">
+            <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-lbl">Escuro</span>
+          </button>
         </div>
       </div>
+      <nav class="mobile-nav" aria-label="Navegação móvel">
+        <a href="/publicaciones/">← Publicações</a>
+        <a href="#resultados-2022">Tese 2022</a>
+        <a href="#reanalise-2026">Reanálise 2026</a>
+        <a href="#figuras">Figuras</a>
+        <a href="#citar">Citar (ABNT)</a>
+      </nav>
     </div>
   </header>
 
   <main class="wrap">
     <nav class="breadcrumb" aria-label="Caminho">
       <a href="/">Início</a>
+      <span>/</span>
+      <a href="/publicaciones/">Publicações</a>
       <span>/</span>
       <a href="../">Tese UTN (ES)</a>
       <span>/</span>
