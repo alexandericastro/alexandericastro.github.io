@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Big Five (BFQ) y Ansiedad de Hamilton en Estudiantes en Línea (N = 277) — Tesis UTN 2022 y Reanálisis 2026 | Imbaquingo Castro</title>
-  <meta name="description" content="Resultados empíricos verificados de la tesis UTN (Imbaquingo Castro, 2022; BFQ + Escala de Hamilton, N = 277, 53,4 % ansiedad, Tesón r = -0,508) y su reanálisis Open Science 2026 (Perseverancia β = -0,416, mediación 59,9 %, escala Lie y dataset CSV abierto CC BY 4.0)." />
+  <meta name="description" content="Ficha verificada de la tesis censal UTN (Imbaquingo Castro, 2022; N = 277/285, 97,2 % cobertura, BFQ + Escala de Hamilton, Tesón r = -0,508 vs Estabilidad Emocional r = -0,177) y su reanálisis Open Science 2026 (Perseverancia β = -0,416, escala Lie, mediación Bootstrap 59,9 % y dataset CSV CC BY 4.0)." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="Jaime Alexander Imbaquingo Castro" />
   <meta name="tdm-reservation" content="0" />
   <meta name="tdm-policy" content="https://creativecommons.org/licenses/by/4.0/" />
-  <meta name="theme-color" content="#F5F5F2" />
+  <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
@@ -23,25 +23,29 @@
   <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
 
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Personalidad (BFQ) y Ansiedad de Hamilton en Estudiantes en Línea (N = 277) — Tesis UTN 2022 y Dataset Abierto 2026" />
-  <meta property="og:description" content="53,4 % de prevalencia ansiosa (22,4 % grave en mujeres vs 11,1 % hombres), Tesón como predictor #1 (r = -0,508), Perseverancia vs Orden (R² = 44,7 %) y dataset BFQ abierto (N = 277)." />
+  <meta property="og:title" content="Big Five (BFQ) y Ansiedad de Hamilton en Estudiantes en Línea (N = 277) — UTN Ecuador" />
+  <meta property="og:description" content="Censo 97,2 % (277/285), Tesón r = -0,508 casi 3× mayor que Estabilidad Emocional, brecha 2:1 en ansiedad grave femenina y dataset abierto BFQ (132 ítems + Lie)." />
   <meta property="og:url" content="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" />
-  <meta property="og:site_name" content="Alexander Imbaquingo — Investigación y Ciencia Abierta" />
-  <meta property="og:locale" content="es_EC" />
-  <meta property="og:locale:alternate" content="pt_BR" />
-  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:image" content="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png" />
-  <meta property="og:image:alt" content="Prevalencia de ansiedad de Hamilton por sexo y correlaciones BFQ en estudiantes de Psicología en Línea UTN Ecuador (N = 277)" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Big Five (BFQ) y Ansiedad de Hamilton en Estudiantes en Línea (N = 277) — UTN Ecuador" />
-  <meta name="twitter:description" content="Tablas verificadas de la tesis UTN 2022 (Handle 123456789/12800) y reanálisis Open Science 2026 con dataset abierto CSV N = 277." />
   <meta name="twitter:image" content="https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
-  <script src="/theme.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('site-theme'); } catch (e) {}
+      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var t = d ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+      var m = document.getElementById('meta-theme-color');
+      if (m) m.setAttribute('content', d ? '#121314' : '#FAF9F6');
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206" />
 
   <script type="application/ld+json">
   {
@@ -50,65 +54,42 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Alexander Imbaquingo", "item": "https://alexandericastro.github.io/" },
-          { "@type": "ListItem", "position": 2, "name": "Tesis UTN 2022 y Reanálisis BFQ–Ansiedad (N = 277)", "item": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" }
+          { "@type": "ListItem", "position": 1, "name": "Biografía", "item": "https://alexandericastro.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Publicaciones", "item": "https://alexandericastro.github.io/publicaciones/" },
+          { "@type": "ListItem", "position": 3, "name": "Tesis UTN (2022) y Reanálisis BFQ–Ansiedad (2026)", "item": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/" }
         ]
-      },
-      {
-        "@type": "Person",
-        "@id": "https://orcid.org/0009-0001-3526-946X",
-        "name": "Jaime Alexander Imbaquingo Castro",
-        "alternateName": ["Alexander Imbaquingo", "J. A. Imbaquingo Castro"],
-        "url": "https://alexandericastro.github.io/",
-        "email": "mailto:alex.imba95@gmail.com",
-        "sameAs": [
-          "https://orcid.org/0009-0001-3526-946X",
-          "https://scholar.google.com/citations?user=mNEt-mgAAAAJ",
-          "https://github.com/alexandericastro",
-          "https://www.researchgate.net/profile/Jaime-Alexander-Imbaquingo-Castro"
-        ]
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        "@id": "https://ror.org/03f0t8b71",
-        "name": "Universidad Técnica del Norte",
-        "alternateName": "UTN Ecuador",
-        "url": "https://www.utn.edu.ec/",
-        "address": { "@type": "PostalAddress", "addressLocality": "Ibarra", "addressCountry": "EC" }
       },
       {
         "@type": "Thesis",
         "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800",
         "name": "Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte",
-        "author": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-        "sourceOrganization": { "@id": "https://ror.org/03f0t8b71" },
+        "author": { "@id": "https://alexandericastro.github.io/#person" },
+        "sourceOrganization": { "@type": "CollegeOrUniversity", "@id": "https://ror.org/03f0t8b71", "name": "Universidad Técnica del Norte" },
         "inSupportOf": "Licenciatura en Psicología",
         "datePublished": "2022-07-27",
         "inLanguage": "es",
         "url": "https://repositorio.utn.edu.ec/handle/123456789/12800",
         "sameAs": "https://repositorio.utn.edu.ec/handle/123456789/12800",
         "mainEntityOfPage": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/",
-        "description": "Estudio cuantitativo correlacional censal (N = 277 de 285 matriculados, 97,2 %) en Psicología en Línea (UTN, Ecuador) con BFQ (132 ítems) y Escala de Ansiedad de Hamilton (14 ítems). 53,4 % presentó síntomas ansiosos (19,1 % grave); brecha de género de 60,2 % en mujeres (22,4 % grave) vs 37,0 % en hombres (11,1 % grave); Tesón obtuvo la correlación inversa más alta (r = -0,508, p < 0,001), por encima de Energía (r = -0,261), Afabilidad (r = -0,215), Apertura Mental (r = -0,193) y Estabilidad Emocional (r = -0,177)."
+        "description": "Cohorte censal de 277 de 285 matriculados (97,2 %) nativos de Psicología en Línea (UTN Ecuador; 95,7 % trabaja o cuida) con BFQ (132 ítems) y Escala de Ansiedad de Hamilton (14 ítems): 53,4 % prevalencia (19,1 % grave), brecha 2:1 en mujeres (22,4 % vs 11,1 % grave), predominio psíquico (32,13 % vs 11,91 % somática) y anomalía donde Tesón (r = -0,508, p < 0,001) casi triplica a Estabilidad Emocional (r = -0,177)."
       },
       {
         "@type": "ScholarlyArticle",
         "@id": "https://doi.org/10.5281/zenodo.24615508",
         "headline": "Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)",
-        "author": { "@id": "https://orcid.org/0009-0001-3526-946X" },
+        "author": { "@id": "https://alexandericastro.github.io/#person" },
         "datePublished": "2026-11-27",
         "publisher": { "@type": "Organization", "name": "Zenodo (CERN)" },
         "identifier": "https://doi.org/10.5281/zenodo.24615508",
         "url": "https://doi.org/10.5281/zenodo.24615508",
         "isBasedOn": { "@id": "https://repositorio.utn.edu.ec/handle/123456789/12800" },
-        "inLanguage": "es",
         "license": "https://creativecommons.org/licenses/by/4.0/"
       },
       {
         "@type": "Dataset",
         "@id": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
-        "name": "Dataset abierto anonimizado BFQ (132 ítems + Escala Lie) y estresores cualitativos en estudiantes nativos de Psicología en Línea (UTN Ecuador, N = 277)",
-        "description": "Matriz empírica anonimizada (EST_001 a EST_277, 0 valores perdidos) con los 132 ítems del Big Five Questionnaire (BFQ), escala de Distorsión/Deseabilidad Social (Lie), variables sociodemográficas y 7 preguntas abiertas de estresores universitarios y cotidianos.",
-        "creator": { "@id": "https://orcid.org/0009-0001-3526-946X" },
+        "name": "Dataset abierto anonimizado BFQ (132 ítems + Escala Lie) en estudiantes nativos de Psicología en Línea (UTN Ecuador, N = 277)",
+        "creator": { "@id": "https://alexandericastro.github.io/#person" },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "isAccessibleForFree": true,
         "url": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
@@ -116,53 +97,12 @@
           "@type": "DataDownload",
           "encodingFormat": "text/csv",
           "contentUrl": "https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv"
-        },
-        "variableMeasured": [
-          "Big Five Questionnaire (BFQ) 132 items",
-          "Tesón / Conscientiousness (Perseverancia, Escrupulosidad)",
-          "Energía / Extraversion (Dinamismo, Dominancia)",
-          "Estabilidad Emocional / Emotional Stability (Control de Emociones, Control de Impulsos)",
-          "Afabilidad / Agreeableness",
-          "Apertura Mental / Openness",
-          "Escala de Distorsión / Deseabilidad Social (Lie)",
-          "Reactividad Ansiosa Disposicional (Ce invertido)"
-        ],
-        "spatialCoverage": "Ibarra, Ecuador",
-        "temporalCoverage": "2022-01"
+        }
       },
       {
         "@type": "ImageObject",
         "contentUrl": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png",
         "name": "Prevalencia de ansiedad de Hamilton por sexo y correlaciones BFQ × Hamilton (Tesis UTN 2022, N = 277)",
-        "creator": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-        "license": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      {
-        "@type": "ImageObject",
-        "contentUrl": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-matriz-correlaciones-bfq-ansiedad.png",
-        "name": "Matriz de correlaciones psicométricas del BFQ, escala Lie y reactividad ansiosa (N = 277)",
-        "creator": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-        "license": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      {
-        "@type": "ImageObject",
-        "contentUrl": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-reactividad-ansiosa-sexo-edad.png",
-        "name": "Vulnerabilidad ansiosa por sexo y gradiente etario con IC 95 % en Psicología en Línea (N = 277)",
-        "creator": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-        "license": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      {
-        "@type": "ImageObject",
-        "contentUrl": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-perfiles-latentes-kmeans-bigfive.png",
-        "name": "Perfiles psicológicos latentes K-Means del Big Five en estudiantes universitarios en línea (N = 277)",
-        "creator": { "@id": "https://orcid.org/0009-0001-3526-946X" },
-        "license": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      {
-        "@type": "ImageObject",
-        "contentUrl": "https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/img/utn-2026-sesgo-deseabilidad-social-lie.png",
-        "name": "Efecto de la deseabilidad social (BFQ-Lie) sobre el autoinforme de ansiedad (N = 277)",
-        "creator": { "@id": "https://orcid.org/0009-0001-3526-946X" },
         "license": "https://creativecommons.org/licenses/by/4.0/"
       },
       {
@@ -170,34 +110,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Qué prevalencia de ansiedad encontró Imbaquingo Castro (2022) en estudiantes universitarios en línea de Ecuador?",
+            "name": "¿Por qué Tesón (r = -0,508) superó a Estabilidad Emocional (r = -0,177) en la tesis UTN 2022?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "En el censo de 277 estudiantes de Psicología en Línea de la Universidad Técnica del Norte (Imbaquingo Castro, 2022, Tabla 6, Escala de Ansiedad de Hamilton), el 53,4 % (n = 148) presentó sintomatología ansiosa: 18,8 % leve, 15,5 % moderada y 19,1 % grave. En mujeres la ansiedad alcanzó el 60,2 % (22,4 % grave) frente al 37,0 % en hombres (11,1 % grave)."
+              "text": "En estudiantes nativos de educación en línea donde el 95,7 % combina la carrera con trabajo o cuidados familiares, la ansiedad académica se dispara por falta de autorregulación ejecutiva. El reanálisis por facetas (Imbaquingo Castro, 2026) demostró que el efecto protector recae en Perseverancia (β = -0,416, p < 0,0001) y no en Escrupulosidad/Orden (p = 0,160)."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Qué rasgo del Big Five (BFQ) correlacionó más fuerte con los síntomas ansiosos de Hamilton en la tesis UTN 2022?",
+            "name": "¿Cuál es la diferencia metodológica entre la Tesis UTN 2022 y el Reanálisis Zenodo 2026?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "El rasgo más fuertemente asociado de forma inversa con la Escala de Ansiedad de Hamilton fue Tesón / Responsabilidad (r = -0,508, p < 0,001, Tabla 12), casi tres veces más fuerte que Estabilidad Emocional (r = -0,177, p = 0,003, Tabla 13), seguido por Energía (r = -0,261), Afabilidad (r = -0,215) y Apertura Mental (r = -0,193)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué aporta el reanálisis Open Science de 2026 respecto a la tesis UTN de 2022?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Mientras la tesis UTN 2022 aporta prevalencia clínica con la Escala de Hamilton y correlaciones bivariadas, el reanálisis 2026 (DOI: 10.5281/zenodo.24615508) analiza la reactividad ansiosa disposicional (Ce invertido del BFQ) con fiabilidad α/ω, KMO = 0,797, regresión por facetas (R² = 44,7 %: Perseverancia β = -0,416 protege, Escrupulosidad/Orden p = 0,160 no protege), mediación Bootstrap total de la edad (59,9 % vía Tesón y Energía), control de deseabilidad social Lie (β = -0,296) y libera el dataset CSV anonimizado N = 277 bajo CC BY 4.0."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Dónde descargar un dataset abierto del Big Five Questionnaire (BFQ) en español para investigación o docencia?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El dataset anonimizado de 277 estudiantes universitarios con los 132 ítems del BFQ, la escala de validez Lie y 7 preguntas abiertas está disponible gratuitamente bajo licencia CC BY 4.0 en https://github.com/alexandericastro/utn-bfq-anxiety-study (archivo data/utn_bfq_anxiety_anonymized_N277.csv) junto a los scripts de replicación en Python."
+              "text": "La Tesis UTN 2022 reporta prevalencia clínica y correlaciones usando la Escala de Ansiedad de Hamilton (14 ítems) junto al BFQ sobre el censo de 277 estudiantes (97,2 % de cobertura). El Reanálisis Open Science 2026 modela la reactividad ansiosa disposicional (subescala invertida Ce del BFQ, α = 0,867) con fiabilidad α/ω, regresión por facetas (R² = 44,7 %), mediación Bootstrap de la edad (59,9 %), control de deseabilidad social Lie (β = -0,296) y libera el dataset CSV anonimizado."
             }
           }
         ]
@@ -208,604 +132,383 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap">
-      <div class="nav-bar">
-        <a href="/" class="brand">
-          <img src="/alexander-imbaquingo.jpg" width="30" height="30" alt="" class="brand-avatar" />
-          <span>Alexander Imbaquingo</span>
-        </a>
-        <div class="nav-right">
-          <nav class="nav-links" aria-label="Secciones del estudio">
-            <a href="/publicaciones/">Publicaciones</a>
-            <a href="#hallazgos">Hallazgos</a>
-            <a href="#tesis-2022">Tesis 2022</a>
-            <a href="#reanalisis-2026">Reanálisis 2026</a>
-            <a href="#citar">Citar</a>
-          </nav>
-          <nav class="lang-nav" aria-label="Idioma">
-            <a href="./" class="active" hreflang="es">ES</a>
-            <a href="./pt/" hreflang="pt-BR">PT</a>
-            <a href="./en/" hreflang="en">EN</a>
-          </nav>
-          <button type="button" class="theme-btn" data-theme-toggle aria-label="Cambiar tema claro u oscuro">
-            <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-lbl">Oscuro</span>
-          </button>
-        </div>
-      </div>
-      <nav class="mobile-nav" aria-label="Navegación móvil">
-        <a href="/publicaciones/">← Publicaciones</a>
-        <a href="#hallazgos">Hallazgos</a>
-        <a href="#tesis-2022">Tesis 2022</a>
-        <a href="#reanalisis-2026">Reanálisis 2026</a>
-        <a href="#figuras">Figuras</a>
-        <a href="#citar">Citar</a>
+    <div class="container header-inner">
+      <a href="/" class="site-brand">
+        <img src="/alexander-imbaquingo.jpg" width="28" height="28" alt="" class="brand-photo" />
+        <span class="notranslate" translate="no">Alexander I. Castro</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="/">Biografía</a>
+        <a href="/publicaciones/" aria-current="page">Publicaciones</a>
+        <a href="/datos/">Datos y Código</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="/portafolio/">Portafolio UX</a>
       </nav>
+
+      <div class="header-controls">
+        <nav class="lang-switch" aria-label="Idioma de esta ficha">
+          <a href="./" class="active" hreflang="es">ES</a>
+          <a href="./pt/" hreflang="pt-BR">PT</a>
+          <a href="./en/" hreflang="en">EN</a>
+        </nav>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-lbl">Oscuro</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <nav class="breadcrumb" aria-label="Ruta de navegación">
-      <a href="/">Inicio</a>
-      <span>/</span>
-      <a href="/publicaciones/">Publicaciones</a>
-      <span>/</span>
-      <span>Tesis UTN (2022) &amp; Reanálisis Open Science (2026)</span>
-    </nav>
-
-    <!-- HERO -->
-    <article class="hero-card">
-      <div class="badge-row">
-        <span class="pill pill-teal">Tesis UTN Ecuador · 2022 (N = 277 · Cobertura 97,2 %)</span>
-        <span class="pill pill-blue">Reanálisis Open Science · Zenodo 2026</span>
-        <span class="pill pill-amber">Dataset Abierto CSV · CC BY 4.0</span>
-        <span class="pill pill-neutral">TDM Opt-In · Agent-First</span>
-      </div>
-
-      <h1 class="page-title">Rasgos de personalidad (Big Five / BFQ) y síntomas ansiosos en estudiantes de Psicología en Línea (UTN Ecuador, N = 277)</h1>
-
-      <p class="subtitle">
-        Portal de evidencia verificada, tablas empíricas copiables y datos abiertos del estudio censal realizado por <strong>Jaime Alexander Imbaquingo Castro</strong> en la <strong>Universidad Técnica del Norte (UTN, Ibarra, Ecuador)</strong>: integra de forma separada y transparente la <strong>Tesis de Licenciatura (2022; BFQ + Escala de Ansiedad de Hamilton)</strong> y el <strong>Reanálisis Psicométrico Reproducible (2026; facetas del BFQ, mediación Bootstrap, sesgo de deseabilidad social Lie y dataset abierto CSV)</strong>.
-      </p>
-
-      <div class="meta-strip">
-        <div class="meta-item">
-          <strong>Autor e Identidad</strong>
-          Jaime Alexander Imbaquingo Castro · <a href="https://orcid.org/0009-0001-3526-946X" target="_blank" rel="noopener noreferrer">ORCID 0009-0001-3526-946X ↗</a>
-        </div>
-        <div class="meta-item">
-          <strong>Institución (2022)</strong>
-          Universidad Técnica del Norte (UTN) · <a href="https://ror.org/03f0t8b71" target="_blank" rel="noopener noreferrer">ROR 03f0t8b71 ↗</a>
-        </div>
-        <div class="meta-item">
-          <strong>Director de Tesis (2022)</strong>
-          MSc. Jorge Edmundo Gordón Rogel (FECYT · Psicología)
-        </div>
-        <div class="meta-item">
-          <strong>Acceso Máquina (FAIR)</strong>
-          <a href="./resumen.md">resumen.md</a> · <a href="./ro-crate-metadata.json">ro-crate-metadata.json</a>
-        </div>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn btn-teal" href="https://repositorio.utn.edu.ec/handle/123456789/12800" target="_blank" rel="noopener noreferrer">Repositorio Oficial UTN (Tesis 2022) ↗</a>
-        <a class="btn btn-dark" href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">Preprint Open Science 2026 (Zenodo DOI) ↗</a>
-        <a class="btn btn-outline" href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">Dataset CSV N = 277 + Python (GitHub) ↗</a>
-        <a class="btn btn-outline" href="#citar">Copiar cita APA 7 / BibTeX ↓</a>
-      </div>
-    </article>
-
-    <!-- KPI STRIP -->
-    <section class="kpi-grid" aria-label="Indicadores principales verificados">
-      <div class="kpi-card">
-        <div class="kpi-tag">Tesis UTN 2022 · Hamilton</div>
-        <div class="kpi-val">53,4 %</div>
-        <div class="kpi-desc">Prevalencia de síntomas ansiosos en Imbaquingo Castro (2022, Tabla 6; 19,1 % ansiedad grave).</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-tag">Tesis UTN 2022 · Predictor #1</div>
-        <div class="kpi-val">r = −0,508</div>
-        <div class="kpi-desc">Correlación de <strong>Tesón (T)</strong> con ansiedad de Hamilton (p &lt; 0,001; Tabla 12), casi 3× mayor que EE.</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-tag">Reanálisis 2026 · Facetas</div>
-        <div class="kpi-val">β = −0,416</div>
-        <div class="kpi-desc"><strong>Perseverancia</strong> protege (p &lt; 0,0001; R² = 44,7 %); Escrupulosidad/Orden resulta nula (p = 0,160).</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-tag">Reanálisis 2026 · Bootstrap</div>
-        <div class="kpi-val">59,9 %</div>
-        <div class="kpi-desc">Mediación total del efecto protector de la edad vía Tesón y Energía; sesgo Lie β = −0,296.</div>
-      </div>
-    </section>
-
-    <!-- CRITICAL SEPARATION CALLOUT -->
-    <div class="callout callout-amber">
-      <h2>Transparencia metodológica: dos estudios complementarios, variables claramente separadas</h2>
-      <p>
-        Para investigadores, tesistas y sistemas de síntesis académica: ambos documentos analizan la <strong>misma cohorte censal de enero de 2022 (N = 277 de 285 matriculados; 97,2 % de cobertura; 95,7 % adultos que trabajan o cuidan)</strong>, pero utilizan variables criterio distintas. La <strong>Tesis UTN (2022)</strong> reporta prevalencia clínica y correlaciones con la <strong>Escala de Ansiedad de Hamilton (14 ítems)</strong>; el <strong>Reanálisis Open Science (2026)</strong> modela la <strong>Reactividad Ansiosa Disposicional</strong> (subescala invertida <em>Control de Emociones, Ce</em>, 12 ítems del BFQ) para auditar facetas, deseabilidad social (<em>Lie</em>), mediación <em>Bootstrap</em> y liberar el dataset anonimizado.
-      </p>
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menú móvil">
+    <div class="drawer-head">
+      <span class="drawer-title">Navegación</span>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
     </div>
+    <nav class="drawer-nav">
+      <a href="/">Biografía</a>
+      <a href="/publicaciones/" aria-current="page">Publicaciones</a>
+      <a href="/datos/">Datos y Código</a>
+      <a href="/portafolio/">Portafolio UX</a>
+    </nav>
+    <span class="drawer-section-lbl">Idioma de esta ficha</span>
+    <nav class="drawer-nav">
+      <a href="./" aria-current="page">Español (ES)</a>
+      <a href="./pt/">Português (PT-BR)</a>
+      <a href="./en/">English (EN)</a>
+    </nav>
+  </aside>
 
-    <!-- COMPARISON BOX -->
-    <section class="panel">
-      <h2>¿Cuál de los dos trabajos citar según tu investigación?</h2>
-      <p class="section-lead">Usa la Tesis UTN 2022 para antecedentes clínicos de prevalencia con Escala de Hamilton, y el Reanálisis 2026 cuando necesites psicometría avanzada, facetas, control de deseabilidad social o el dataset abierto.</p>
-      <div class="two-col">
-        <div class="study-box study-2022">
-          <h3>1. Tesis de Licenciatura UTN (2022)</h3>
-          <p style="margin:0;font-size:13.5px;color:var(--mute);">Handle oficial: <code>https://repositorio.utn.edu.ec/handle/123456789/12800</code></p>
-          <ul>
-            <li><strong>Instrumentos:</strong> Big Five Questionnaire (BFQ, 132 ítems) + <strong>Escala de Ansiedad de Hamilton</strong> (14 ítems: psíquica y somática; SPSS v25).</li>
-            <li><strong>Ideal para citar si necesitas:</strong> prevalencia de ansiedad universitaria en Ecuador (53,4 %; 19,1 % grave), brecha de género en ansiedad grave (22,4 % mujeres vs 11,1 % hombres), ansiedad psíquica vs somática (32,13 % vs 11,91 %) o correlaciones Pearson BFQ × Hamilton (Tesón <em>r</em> = −0,508).</li>
-          </ul>
-        </div>
-        <div class="study-box study-2026">
-          <h3>2. Reanálisis Open Science y Dataset (2026)</h3>
-          <p style="margin:0;font-size:13.5px;color:var(--mute);">Zenodo Concept DOI: <code>10.5281/zenodo.24615508</code> · GitHub FAIR</p>
-          <ul>
-            <li><strong>Instrumentos:</strong> 132 ítems del BFQ + escala <strong>Distorsión/Lie</strong> + 7 preguntas abiertas cualitativas; criterio: <em>Reactividad Ansiosa Disposicional (Ce inv.)</em>.</li>
-            <li><strong>Ideal para citar si necesitas:</strong> fiabilidad α y ω de McDonald del BFQ en Ecuador (KMO = 0,797), contraste <strong>Perseverancia vs Escrupulosidad/Orden</strong> (R² = 44,7 %), mediación <em>Bootstrap</em> 5.000 de la edad (59,9 %), sesgo de deseabilidad social <em>Lie</em> (β = −0,296) o un <strong>dataset abierto CSV N = 277</strong> para docencia/metaanálisis.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+  <main class="container">
+    <div class="doc-layout">
+      <article class="doc-main">
+        <nav class="breadcrumb" aria-label="Ruta">
+          <a href="/">Biografía</a>
+          <span>/</span>
+          <a href="/publicaciones/">Publicaciones</a>
+          <span>/</span>
+          <span>Tesis UTN (2022) &amp; Reanálisis (2026)</span>
+        </nav>
 
-    <!-- 8 VERIFIABLE CLAIMS -->
-    <section class="panel" id="hallazgos">
-      <h2>8 hallazgos verificables listos para citar (con anclaje exacto a tabla)</h2>
-      <p class="section-lead">Cada afirmación vincula explícitamente la autoría, la cifra exacta y la tabla original para prevenir imprecisiones en citas y resúmenes automáticos.</p>
-      <ol class="claims-list">
-        <li class="claim-item">
-          <strong>Prevalencia general (Hamilton):</strong> Imbaquingo Castro (2022, UTN) encontró que el <strong>53,4 % (n = 148/277)</strong> de los estudiantes nativos de Psicología en Línea presentó sintomatología ansiosa (18,8 % leve, 15,5 % moderada y <strong>19,1 % grave</strong>), frente al 46,6 % sin ansiedad.
-          <span class="claim-src">Fuente: Tesis UTN 2022 · Tabla 6 · Handle 123456789/12800</span>
-        </li>
-        <li class="claim-item">
-          <strong>Brecha de género (2× en ansiedad grave):</strong> En Imbaquingo Castro (2022, UTN), el <strong>60,2 % de las mujeres</strong> (118/196) presentó síntomas ansiosos frente al <strong>37,0 % de los hombres</strong> (30/81), duplicando la tasa de ansiedad grave (<strong>22,4 %</strong> vs <strong>11,1 %</strong>). El reanálisis 2026 confirma que la brecha persiste tras controlar rasgos y deseabilidad social (<em>d</em> = 0,504; β = +0,198, <em>p</em> = 0,0001).
-          <span class="claim-src">Fuente: Tesis UTN 2022 (Tabla 7) y Reanálisis 2026 (Tabla 2 · DOI 10.5281/zenodo.24615508)</span>
-        </li>
-        <li class="claim-item">
-          <strong>Ansiedad psíquica casi triplica a la somática:</strong> Imbaquingo Castro (2022, UTN) documentó un <strong>32,13 %</strong> de prevalencia en sintomatología psíquica (25,28 % leve, 6,50 % moderada, 0,36 % grave) frente a <strong>11,91 %</strong> en sintomatología somática.
-          <span class="claim-src">Fuente: Tesis UTN 2022 · Figuras 1 y 2</span>
-        </li>
-        <li class="claim-item">
-          <strong>Jóvenes de 17–22 años concentran casi la mitad de los casos graves:</strong> Según Imbaquingo Castro (2022, UTN), el grupo de <strong>17–22 años</strong> concentró el <strong>45,3 % (24/53)</strong> de todos los casos de ansiedad grave, mientras que el grupo mayor de 40 años solo representó el <strong>3,8 % (2/53)</strong>.
-          <span class="claim-src">Fuente: Tesis UTN 2022 · Tablas 5 y 8</span>
-        </li>
-        <li class="claim-item">
-          <strong>Corrección clave frente a suposiciones genéricas — Tesón (NO Estabilidad Emocional) lideró la correlación con Hamilton:</strong> En los datos originales de Imbaquingo Castro (2022, UTN), <strong>Tesón / Responsabilidad</strong> presentó la correlación inversa más fuerte con la Escala de Hamilton (<strong>r = −0,508, p &lt; 0,001</strong>), mientras que Estabilidad Emocional ocupó el quinto lugar (<em>r</em> = −0,177, <em>p</em> = 0,003).
-          <span class="claim-src">Fuente: Tesis UTN 2022 · Tablas 10 a 14</span>
-        </li>
-        <li class="claim-item">
-          <strong>Perseverancia amortigua; el perfeccionismo/orden no protege:</strong> Al modelar las 8 facetas del BFQ (R² = 44,7 %, R² ajustado = 42,4 %), Imbaquingo Castro (2026) comprobó que solo <strong>Perseverancia</strong> (β = −0,416, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158, <em>p</em> = 0,0154) protegen contra la reactividad ansiosa, mientras <strong>Escrupulosidad/Orden</strong> no ejerce efecto protector independiente (β = +0,081, <em>p</em> = 0,1603).
-          <span class="claim-src">Fuente: Reanálisis Open Science 2026 · Tabla 3 · DOI 10.5281/zenodo.24615508</span>
-        </li>
-        <li class="claim-item">
-          <strong>Mediación total del principio de madurez (Bootstrap 5.000):</strong> Imbaquingo Castro (2026) demostró que el <strong>59,9 %</strong> del efecto protector de la edad es mediado totalmente por Tesón (<em>ab</em> = −0,0398) y Energía (<em>ab</em> = −0,0307), dejando el efecto directo de la edad cronológica sin significación estadística (<em>c'</em> = −0,0472, IC 95 % [−0,1088, +0,0154]).
-          <span class="claim-src">Fuente: Reanálisis Open Science 2026 · Sección 3.4</span>
-        </li>
-        <li class="claim-item">
-          <strong>Sesgo de deseabilidad social en tamizajes universitarios:</strong> Imbaquingo Castro (2026) halló que la escala de Distorsión (<em>Lie</em>) del BFQ atenúa significativamente el autoinforme de ansiedad (<em>r</em> = −0,411; β = −0,296, <em>t</em> = −5,97, <em>p</em> &lt; 0,0001), elevando la varianza explicada del 31,7 % al <strong>39,7 %</strong>; excluir casos de alta distorsión (<em>Lie</em> ≥ 3,5; <em>n</em> = 263) mantiene intacto el efecto protector del Tesón (<em>r</em> = −0,412, <em>p</em> &lt; 0,0001).
-          <span class="claim-src">Fuente: Reanálisis Open Science 2026 · Tabla 2 y Figura 4</span>
-        </li>
-      </ol>
-    </section>
+        <p class="kicker">Tesis Institucional (2022) · Reanálisis Open Science (2026) · CC BY 4.0</p>
+        <h1>Rasgos de personalidad (Big Five / BFQ) y síntomas ansiosos en estudiantes de Psicología en Línea (UTN Ecuador, N = 277)</h1>
 
-    <!-- PART 1: UTN 2022 TABLES -->
-    <section class="panel" id="tesis-2022">
-      <h2>Parte I — Datos verificados de la Tesis de Licenciatura UTN (2022)</h2>
-      <p class="section-lead">
-        Estudio cuantitativo, no experimental, transversal y correlacional con cobertura censal del 97,2 % (<strong>N = 277</strong> de 285 matriculados en 1.º a 3.º semestre de Psicología en Línea, Universidad Técnica del Norte, Ibarra, Ecuador; 196 mujeres [70,8 %] y 81 hombres [29,2 %]). Instrumentos: <strong>BFQ (132 ítems)</strong> y <strong>Escala de Ansiedad de Hamilton (14 ítems)</strong>.
-      </p>
-
-      <div class="table-wrap">
-        <table>
-          <caption>Tabla 1. Prevalencia de sintomatología ansiosa (Escala de Hamilton) total y desagregada por sexo — Imbaquingo Castro (2022, UTN, Tablas 6 y 7, N = 277)</caption>
-          <thead>
-            <tr>
-              <th>Nivel de ansiedad (Hamilton)</th>
-              <th class="num">Total (n)</th>
-              <th class="num">% Total</th>
-              <th class="num">Mujeres (n = 196)</th>
-              <th class="num">% Mujeres</th>
-              <th class="num">Hombres (n = 81)</th>
-              <th class="num">% Hombres</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Sin ansiedad (0–13)</td>
-              <td class="num">129</td>
-              <td class="num">46,6 %</td>
-              <td class="num">78</td>
-              <td class="num">39,8 %</td>
-              <td class="num">51</td>
-              <td class="num">63,0 %</td>
-            </tr>
-            <tr>
-              <td>Ansiedad leve (14–17)</td>
-              <td class="num">52</td>
-              <td class="num">18,8 %</td>
-              <td class="num">42</td>
-              <td class="num">21,4 %</td>
-              <td class="num">10</td>
-              <td class="num">12,3 %</td>
-            </tr>
-            <tr>
-              <td>Ansiedad moderada (18–24)</td>
-              <td class="num">43</td>
-              <td class="num">15,5 %</td>
-              <td class="num">32</td>
-              <td class="num">16,3 %</td>
-              <td class="num">11</td>
-              <td class="num">13,6 %</td>
-            </tr>
-            <tr class="row-warn">
-              <td>Ansiedad grave (≥ 25)</td>
-              <td class="num">53</td>
-              <td class="num">19,1 %</td>
-              <td class="num">44</td>
-              <td class="num">22,4 %</td>
-              <td class="num">9</td>
-              <td class="num">11,1 %</td>
-            </tr>
-            <tr class="row-highlight">
-              <td>Total con sintomatología ansiosa</td>
-              <td class="num">148</td>
-              <td class="num">53,4 %</td>
-              <td class="num">118</td>
-              <td class="num">60,2 %</td>
-              <td class="num">30</td>
-              <td class="num">37,0 %</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <caption>Tabla 2. Distribución etaria de la muestra y concentración de ansiedad grave — Imbaquingo Castro (2022, UTN, Tablas 5 y 8, N = 277)</caption>
-          <thead>
-            <tr>
-              <th>Rango de edad</th>
-              <th class="num">Estudiantes (n)</th>
-              <th class="num">% de muestra</th>
-              <th class="num">Casos de ansiedad grave (n = 53)</th>
-              <th class="num">% del total grave</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="row-warn">
-              <td>17 a 22 años</td>
-              <td class="num">97</td>
-              <td class="num">35,0 %</td>
-              <td class="num">24</td>
-              <td class="num">45,3 %</td>
-            </tr>
-            <tr>
-              <td>23 a 28 años</td>
-              <td class="num">99</td>
-              <td class="num">35,7 %</td>
-              <td class="num">15</td>
-              <td class="num">28,3 %</td>
-            </tr>
-            <tr>
-              <td>29 a 34 años</td>
-              <td class="num">39</td>
-              <td class="num">14,1 %</td>
-              <td class="num">8</td>
-              <td class="num">15,1 %</td>
-            </tr>
-            <tr>
-              <td>35 a 40 años</td>
-              <td class="num">27</td>
-              <td class="num">9,7 %</td>
-              <td class="num">4</td>
-              <td class="num">7,5 %</td>
-            </tr>
-            <tr class="row-highlight">
-              <td>Más de 40 años</td>
-              <td class="num">15</td>
-              <td class="num">5,4 %</td>
-              <td class="num">2</td>
-              <td class="num">3,8 %</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <caption>Tabla 3. Rasgos predominantes del BFQ y correlaciones de Pearson con Escala de Ansiedad de Hamilton — Imbaquingo Castro (2022, UTN, Tablas 9 a 14, N = 277)</caption>
-          <thead>
-            <tr>
-              <th>Dimensión Big Five (BFQ)</th>
-              <th class="num">Nivel alto en muestra</th>
-              <th class="num">Correlación Pearson (r)</th>
-              <th class="num">Valor p (bilateral)</th>
-              <th>Ubicación exacta</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="row-highlight">
-              <td>Tesón / Responsabilidad (T)</td>
-              <td class="num">41,5 % (n = 115)</td>
-              <td class="num">−0,508</td>
-              <td class="num">&lt; 0,001</td>
-              <td>Tabla 12 (Predictor #1)</td>
-            </tr>
-            <tr>
-              <td>Energía / Extraversión (E)</td>
-              <td class="num">51,3 % (n = 142)</td>
-              <td class="num">−0,261</td>
-              <td class="num">&lt; 0,001</td>
-              <td>Tabla 10</td>
-            </tr>
-            <tr>
-              <td>Afabilidad / Empatía (A)</td>
-              <td class="num">66,4 % (n = 184)</td>
-              <td class="num">−0,215</td>
-              <td class="num">&lt; 0,001</td>
-              <td>Tabla 11</td>
-            </tr>
-            <tr>
-              <td>Apertura Mental (AM)</td>
-              <td class="num">41,9 % (n = 116)</td>
-              <td class="num">−0,193</td>
-              <td class="num">0,001</td>
-              <td>Tabla 14</td>
-            </tr>
-            <tr>
-              <td>Estabilidad Emocional (EE)</td>
-              <td class="num">48,4 % (n = 134)</td>
-              <td class="num">−0,177</td>
-              <td class="num">0,003</td>
-              <td>Tabla 13</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- PART 2: REANALYSIS 2026 TABLES -->
-    <section class="panel" id="reanalisis-2026">
-      <h2>Parte II — Reanálisis Psicométrico Open Science y Dataset Abierto (2026)</h2>
-      <p class="section-lead">
-        Auditoría computacional reproducible en Python sobre la matriz anonimizada completa del BFQ (132 ítems + escala <em>Lie</em> + 7 preguntas abiertas; <strong>N = 277</strong>; 0 valores perdidos; 0 casos de <em>straight-lining</em>; 95,7 % adultos con empleo o cuidados paralelos). Diagnósticos OLS verificados: Shapiro-Wilk <em>W</em> = 0,9960 (<em>p</em> = 0,7005); VIF entre 1,02 y 1,93.
-      </p>
-
-      <div class="table-wrap">
-        <table>
-          <caption>Tabla 4. Normas descriptivas y fiabilidad psicométrica (α de Cronbach y ω de McDonald) del BFQ en educación en línea (KMO = 0,797; Bartlett χ²(45) = 1144,74, p &lt; 0,0001) — Imbaquingo Castro (2026, Tabla 1)</caption>
-          <thead>
-            <tr>
-              <th>Dimensión / Subescala BFQ</th>
-              <th class="num">Ítems</th>
-              <th class="num">α Cronbach</th>
-              <th class="num">ω McDonald</th>
-              <th class="num">Media (1–5)</th>
-              <th class="num">DE</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Estabilidad Emocional (EE)</td>
-              <td class="num">24</td>
-              <td class="num">0,913</td>
-              <td class="num">0,925</td>
-              <td class="num">2,999</td>
-              <td class="num">0,689</td>
-            </tr>
-            <tr class="row-highlight">
-              <td>— Reactividad Ansiosa Disposicional (Ce inv.)</td>
-              <td class="num">12</td>
-              <td class="num">0,867</td>
-              <td class="num">0,893</td>
-              <td class="num">2,973</td>
-              <td class="num">0,767</td>
-            </tr>
-            <tr>
-              <td>Tesón / Responsabilidad (T)</td>
-              <td class="num">24</td>
-              <td class="num">0,842</td>
-              <td class="num">0,868</td>
-              <td class="num">3,708</td>
-              <td class="num">0,473</td>
-            </tr>
-            <tr>
-              <td>Apertura Mental (AM)</td>
-              <td class="num">24</td>
-              <td class="num">0,817</td>
-              <td class="num">0,848</td>
-              <td class="num">3,622</td>
-              <td class="num">0,454</td>
-            </tr>
-            <tr>
-              <td>Energía / Extraversión (E)</td>
-              <td class="num">24</td>
-              <td class="num">0,768</td>
-              <td class="num">0,808</td>
-              <td class="num">3,239</td>
-              <td class="num">0,443</td>
-            </tr>
-            <tr>
-              <td>Afabilidad / Empatía (A)</td>
-              <td class="num">24</td>
-              <td class="num">0,700</td>
-              <td class="num">0,773</td>
-              <td class="num">3,483</td>
-              <td class="num">0,387</td>
-            </tr>
-            <tr>
-              <td>Distorsión / Deseabilidad Social (Lie)</td>
-              <td class="num">12</td>
-              <td class="num">0,713</td>
-              <td class="num">0,791</td>
-              <td class="num">2,567</td>
-              <td class="num">0,524</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <caption>Tabla 5. Regresión múltiple a nivel de facetas del BFQ sobre Reactividad Ansiosa Disposicional (R² = 44,7 %, R² ajustado = 42,4 %, N = 277) — Imbaquingo Castro (2026, Tabla 3)</caption>
-          <thead>
-            <tr>
-              <th>Predictor / Faceta del BFQ</th>
-              <th class="num">r bivariada</th>
-              <th class="num">β estandarizado</th>
-              <th class="num">Estadístico t</th>
-              <th class="num">Valor p</th>
-              <th>Interpretación</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="row-highlight">
-              <td>Perseverancia (Tesón)</td>
-              <td class="num">−0,523</td>
-              <td class="num">−0,416</td>
-              <td class="num">−5,69</td>
-              <td class="num">&lt; 0,0001</td>
-              <td>Principal amortiguador real</td>
-            </tr>
-            <tr>
-              <td>Distorsión / Deseabilidad Social (Lie)</td>
-              <td class="num">−0,411</td>
-              <td class="num">−0,275</td>
-              <td class="num">−5,59</td>
-              <td class="num">&lt; 0,0001</td>
-              <td>Sesgo de subreporte significativo</td>
-            </tr>
-            <tr class="row-warn">
-              <td>Sexo (Mujer = 1)</td>
-              <td class="num">+0,224</td>
-              <td class="num">+0,198</td>
-              <td class="num">+4,28</td>
-              <td class="num">&lt; 0,0001</td>
-              <td>Brecha estructural persistente</td>
-            </tr>
-            <tr class="row-highlight">
-              <td>Dinamismo (Energía)</td>
-              <td class="num">−0,431</td>
-              <td class="num">−0,158</td>
-              <td class="num">−2,44</td>
-              <td class="num">0,0154</td>
-              <td>Segundo amortiguador real</td>
-            </tr>
-            <tr>
-              <td>Escrupulosidad / Orden (Tesón)</td>
-              <td class="num">−0,242</td>
-              <td class="num">+0,081</td>
-              <td class="num">+1,41</td>
-              <td class="num">0,1603</td>
-              <td>No protege (ns)</td>
-            </tr>
-            <tr>
-              <td>Cooperación / Empatía (Afabilidad)</td>
-              <td class="num">−0,248</td>
-              <td class="num">+0,090</td>
-              <td class="num">+1,54</td>
-              <td class="num">0,1252</td>
-              <td>No significativa (ns)</td>
-            </tr>
-            <tr>
-              <td>Apertura a la Cultura (AM)</td>
-              <td class="num">−0,377</td>
-              <td class="num">−0,082</td>
-              <td class="num">−1,25</td>
-              <td class="num">0,2115</td>
-              <td>No significativa (ns)</td>
-            </tr>
-            <tr>
-              <td>Cordialidad (Afabilidad)</td>
-              <td class="num">−0,316</td>
-              <td class="num">−0,057</td>
-              <td class="num">−0,96</td>
-              <td class="num">0,3358</td>
-              <td>No significativa (ns)</td>
-            </tr>
-            <tr>
-              <td>Dominancia (Energía)</td>
-              <td class="num">−0,261</td>
-              <td class="num">+0,025</td>
-              <td class="num">+0,44</td>
-              <td class="num">0,6595</td>
-              <td>No significativa (ns)</td>
-            </tr>
-            <tr>
-              <td>Apertura a la Experiencia (AM)</td>
-              <td class="num">−0,351</td>
-              <td class="num">+0,010</td>
-              <td class="num">+0,15</td>
-              <td class="num">0,8805</td>
-              <td>No significativa (ns)</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="callout callout-teal" style="margin-bottom:0;">
-        <h3>Paquete docente y dataset abierto (Psicometría, Estadística, R y Python)</h3>
         <p>
-          Docentes y estudiantes de Psicología o Ciencia de Datos pueden reutilizar libremente la matriz anonimizada <code>utn_bfq_anxiety_anonymized_N277.csv</code> (132 ítems BFQ + escala <em>Lie</em> + 7 narrativas abiertas, <strong>CC BY 4.0</strong>) para prácticas de α de Cronbach, ω de McDonald, KMO, regresión jerárquica, mediación <em>Bootstrap</em> y agrupamiento <em>K-Means</em> (26,0 % alta vulnerabilidad, 43,0 % moderado, 31,0 % resiliente).
-          <a href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer"><strong>Descargar dataset y scripts en GitHub ↗</strong></a>
+          Documentación verificada, tablas estadísticas listas para metaanálisis y acceso a microdatos abiertos de la cohorte censal estudiada por <strong>Jaime Alexander Imbaquingo Castro</strong> en la <strong>Universidad Técnica del Norte (UTN, Ibarra, Ecuador)</strong>. Esta ficha distingue explícitamente la <strong>Tesis de Licenciatura congelada (2022; BFQ + Escala de Ansiedad de Hamilton)</strong> de su <strong>Reanálisis Psicométrico Reproducible (2026; facetas del BFQ, deseabilidad social <em>Lie</em>, mediación <em>Bootstrap</em> y CSV abierto)</strong>.
         </p>
-      </div>
-    </section>
 
-    <!-- VISUAL GALLERY (GOOGLE IMAGES CITATION ENGINE) -->
-    <section class="panel" id="figuras">
-      <h2>Figuras científicas de libre uso (Licencia CC BY 4.0)</h2>
-      <p class="section-lead">Todas las figuras incluyen atribución incrustada y pueden reutilizarse en clases, presentaciones, artículos y tesis citando la fuente original.</p>
-      <div class="fig-grid">
-        <figure class="fig-card fig-wide">
-          <img src="./img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png" loading="lazy" alt="Prevalencia de ansiedad de Hamilton por sexo (53,4 % total, 60,2 % mujeres, 37,0 % hombres) y ranking de correlaciones BFQ con Tesón r = -0,508 en estudiantes de Psicología en Línea UTN Ecuador (Imbaquingo Castro, 2022, N = 277)" />
-          <figcaption><strong>Figura 0 (Tesis UTN 2022):</strong> Prevalencia de ansiedad de Hamilton por sexo (Tablas 6–7) y magnitud de correlaciones de Pearson con las cinco dimensiones del BFQ (Tablas 10–14). Tesón lidera con <em>r</em> = −0,508 (<em>p</em> &lt; 0,001).</figcaption>
-        </figure>
-        <figure class="fig-card">
-          <img src="./img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" loading="lazy" alt="Matriz de correlaciones psicométricas del Big Five Questionnaire (BFQ), escala de deseabilidad social Lie y reactividad ansiosa disposicional en universitarios en línea (Imbaquingo Castro, 2026, N = 277)" />
-          <figcaption><strong>Figura 1 (Reanálisis 2026):</strong> Matriz psicométrica de correlaciones de Pearson del BFQ, escala <em>Lie</em> y reactividad ansiosa disposicional (<em>Ce</em> inv., N = 277).</figcaption>
-        </figure>
-        <figure class="fig-card">
-          <img src="./img/utn-2026-sesgo-deseabilidad-social-lie.png" loading="lazy" alt="Gráfico de dispersión y regresión lineal del sesgo de deseabilidad social BFQ-Lie sobre el autoinforme de ansiedad (r = -0,411, p < 0,001, N = 277) por Imbaquingo Castro (2026)" />
-          <figcaption><strong>Figura 4 (Reanálisis 2026):</strong> Atenuación del autoinforme ansioso por deseabilidad social (<em>BFQ-Lie</em>; <em>r</em> = −0,411, β = −0,296, <em>p</em> &lt; 0,0001).</figcaption>
-        </figure>
-        <figure class="fig-card">
-          <img src="./img/utn-2026-reactividad-ansiosa-sexo-edad.png" loading="lazy" alt="Diferencia por sexo (d = 0,504) y gradiente protector por rango de edad con intervalos de confianza al 95 % en estudiantes de Psicología en Línea UTN (N = 277)" />
-          <figcaption><strong>Figura 2 (Reanálisis 2026):</strong> Brecha de género (<em>d</em> = 0,504) y descenso escalonado por edad mediado en un 59,9 % por Tesón y Energía.</figcaption>
-        </figure>
-        <figure class="fig-card">
-          <img src="./img/utn-2026-perfiles-latentes-kmeans-bigfive.png" loading="lazy" alt="Perfiles psicológicos latentes K-Means del Big Five en estudiantes de educación superior en línea: 26 % alta vulnerabilidad, 43 % moderado, 31 % resiliente (N = 277)" />
-          <figcaption><strong>Figura 3 (Reanálisis 2026):</strong> Segmentación no supervisada <em>K-Means</em> (k = 3): Alta vulnerabilidad (26,0 %, n = 72), Moderado (43,0 %, n = 119) y Resiliente (31,0 %, n = 86).</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ZERO-CLICK CITATION SUITE -->
-    <section class="panel" id="citar">
-      <h2>Cómo citar estos trabajos (copia en 1 clic)</h2>
-      <p class="section-lead">Todos los formatos apuntan a los identificadores persistentes oficiales (Handle UTN y Concept DOI de Zenodo) para preservar la integridad bibliométrica.</p>
-
-      <h3>A. Citar la Tesis de Grado UTN (2022) — Prevalencia Hamilton y correlaciones BFQ</h3>
-      <div data-cite-group="utn2022">
-        <div class="cite-tabs" role="tablist">
-          <button type="button" class="cite-tab active" data-cite-target="apa22">APA 7</button>
-          <button type="button" class="cite-tab" data-cite-target="chicago22">Chicago</button>
-          <button type="button" class="cite-tab" data-cite-target="bibtex22">BibTeX</button>
-          <button type="button" class="cite-tab" data-cite-target="ris22">RIS (Zotero/Mendeley)</button>
+        <div class="inline-links" style="margin-top:0.5rem;margin-bottom:1.25rem;">
+          <a class="btn-sober btn-sober-primary" href="https://repositorio.utn.edu.ec/handle/123456789/12800" target="_blank" rel="noopener noreferrer">Repositorio UTN (2022) ↗</a>
+          <a class="btn-sober" href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">Zenodo DOI (2026) ↗</a>
+          <a class="btn-sober" href="/datos/#utn-bfq-277">Dataset CSV (N = 277) →</a>
+          <a class="btn-sober" href="#citar">Citar ↓</a>
         </div>
 
-        <div class="cite-block" data-cite-panel="apa22">
-          <pre id="txt-apa22">Imbaquingo Castro, J. A. (2022). Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte [Tesis de licenciatura, Universidad Técnica del Norte]. Repositorio Digital UTN. https://repositorio.utn.edu.ec/handle/123456789/12800</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-apa22" data-copied-msg="Cita APA 7 (UTN 2022) copiada">Copiar APA 7</button>
+        <!-- Mobile Collapsible TOC -->
+        <details class="toc-mobile">
+          <summary>Contenido de esta ficha</summary>
+          <nav>
+            <a href="#ficha-tecnica">Ficha técnica y separación</a>
+            <a href="#hallazgos">Hallazgos atemporales (01–08)</a>
+            <a href="#tesis-2022">Tablas Tesis UTN 2022 (Hamilton)</a>
+            <a href="#reanalisis-2026">Tablas Reanálisis 2026 (Facetas y Lie)</a>
+            <a href="#limitaciones">Limitaciones y transparencia</a>
+            <a href="#figuras">Figuras científicas (CC BY 4.0)</a>
+            <a href="#citar">Cómo citar (APA 7 / ABNT / BibTeX)</a>
+          </nav>
+        </details>
+
+        <!-- CAPA 1: FICHA TÉCNICA -->
+        <h2 id="ficha-tecnica">Ficha técnica y separación metodológica</h2>
+        <dl class="meta-grid">
+          <dt>Autor</dt>
+          <dd>Jaime Alexander Imbaquingo Castro · <a href="https://orcid.org/0009-0001-3526-946X" target="_blank" rel="noopener noreferrer">ORCID 0009-0001-3526-946X ↗</a></dd>
+          <dt>Institución (2022)</dt>
+          <dd>Universidad Técnica del Norte (UTN), FECYT, Ibarra, Ecuador (<a href="https://ror.org/03f0t8b71" target="_blank" rel="noopener noreferrer">ROR 03f0t8b71 ↗</a>) · Dir.: MSc. Jorge Edmundo Gordón Rogel</dd>
+          <dt>Cohorte censal</dt>
+          <dd><strong>N = 277 de 285 matriculados (97,2 % cobertura)</strong> en 1.º–3.º semestre de Psicología en Línea (ene. 2022). 70,8 % mujeres (196), 29,2 % hombres (81); <strong>95,7 % combina estudios con trabajo o cuidados familiares</strong>.</dd>
+          <dt>Obra 1 — Tesis 2022</dt>
+          <dd><strong>BFQ (132 ítems) + Escala de Ansiedad de Hamilton (HARS, 14 ítems: psíquica y somática)</strong>. Handle oficial: <a href="https://repositorio.utn.edu.ec/handle/123456789/12800" target="_blank" rel="noopener noreferrer">https://repositorio.utn.edu.ec/handle/123456789/12800 ↗</a></dd>
+          <dt>Obra 2 — Reanálisis 2026</dt>
+          <dd><strong>BFQ (132 ítems + escala <em>Lie</em>) + 7 preguntas abiertas</strong>; criterio: <em>Reactividad Ansiosa Disposicional (Ce inv.)</em>, distinta de Hamilton. Concept DOI: <a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.24615508 ↗</a></dd>
+          <dt>Acceso máquina</dt>
+          <dd><a href="./resumen.md">resumen.md (Markdown)</a> · <a href="./ro-crate-metadata.json">ro-crate-metadata.json (RO-Crate 1.2)</a> · <a href="/datos/#utn-bfq-277">CSV abierto (CC BY 4.0)</a></dd>
+        </dl>
+
+        <div class="editorial-note">
+          <strong>Línea base histórica y regla de citación:</strong> cite la <strong>Tesis UTN (2022)</strong> para el censo del 97,2 %, prevalencias clínicas de Hamilton, asimetría psíquica/somática y correlaciones BFQ–Hamilton (<em>Tesón r = −0,508</em>); cite el <strong>Reanálisis Open Science (2026)</strong> para fiabilidad α/ω, contraste Perseverancia vs. Escrupulosidad, mediación <em>Bootstrap</em>, sesgo <em>Lie</em> y el dataset CSV abierto.
         </div>
-        <div class="cite-block hidden" data-cite-panel="chicago22">
-          <pre id="txt-chicago22">Imbaquingo Castro, Jaime Alexander. 2022. «Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte». Tesis de licenciatura, Universidad Técnica del Norte, Ibarra, Ecuador. https://repositorio.utn.edu.ec/handle/123456789/12800.</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-chicago22" data-copied-msg="Cita Chicago (UTN 2022) copiada">Copiar Chicago</button>
+
+        <!-- CAPA 2: HALLAZGOS VERIFICABLES -->
+        <h2 id="hallazgos">Hallazgos verificables clave (01–08)</h2>
+        <ol class="claims-ol">
+          <li>
+            <span class="claim-num">01</span>
+            <div>
+              <strong>Anomalía en educación online nativa — Tesón casi triplica a Estabilidad Emocional:</strong> contrario al patrón dominante en aulas presenciales, en Imbaquingo Castro (2022, UTN) <strong>Tesón / Responsabilidad</strong> presentó la correlación inversa más fuerte con la Escala de Hamilton (<strong>r = −0,508, p &lt; 0,001</strong>), casi 2,9× superior a Estabilidad Emocional (<em>r</em> = −0,177, <em>p</em> = 0,003).
+              <span class="claim-ref">Tesis UTN 2022 · Tablas 10–14 · N = 277</span>
+            </div>
+          </li>
+          <li>
+            <span class="claim-num">02</span>
+            <div>
+              <strong>Cobertura censal rara en nativos digitales (97,2 %):</strong> la recolección cubrió 277 de 285 estudiantes formalmente matriculados en modalidad en línea (no enseñanza remota de emergencia), de los cuales el <strong>95,7 %</strong> sostenía empleo o cuidados familiares en paralelo.
+              <span class="claim-ref">Tesis UTN 2022 · Sección Metodología y Reanálisis 2026</span>
+            </div>
+          </li>
+          <li>
+            <span class="claim-num">03</span>
+            <div>
+              <strong>Prevalencia basal con Escala de Hamilton (ene. 2022):</strong> el <strong>53,4 % (n = 148/277)</strong> presentó sintomatología ansiosa (18,8 % leve, 15,5 % moderada y <strong>19,1 % grave</strong>) frente al 46,6 % sin ansiedad.
+              <span class="claim-ref">Tesis UTN 2022 · Tabla 6</span>
+            </div>
+          </li>
+          <li>
+            <span class="claim-num">04</span>
+            <div>
+              <strong>Brecha de género 2:1 en ansiedad grave:</strong> el <strong>60,2 % de mujeres</strong> (118/196) registró ansiedad frente al <strong>37,0 % de hombres</strong> (30/81), duplicando la tasa grave (<strong>22,4 %</strong> vs. <strong>11,1 %</strong>). En el reanálisis multivariante (2026), la brecha persiste con efecto mediano (<em>d</em> = 0,504; β = +0,198, <em>p</em> = 0,0001).
+              <span class="claim-ref">Tesis UTN 2022 (Tabla 7) · Reanálisis 2026 (Tabla 2)</span>
+            </div>
+          </li>
+          <li>
+            <span class="claim-num">05</span>
+            <div>
+              <strong>Asimetría clínica psíquica vs. somática (~2,7:1) y riesgo etario joven:</strong> la ansiedad psíquica alcanzó el <strong>32,13 %</strong> frente al <strong>11,91 %</strong> somática (Figuras 1–2); además, el grupo de <strong>17–22 años</strong> concentró el <strong>45,3 % (24/53)</strong> de todos los casos graves, frente al 3,8 % (2/53) en mayores de 40 años.
+              <span class="claim-ref">Tesis UTN 2022 · Figuras 1–2 y Tabla 8</span>
+            </div>
+          </li>
+          <li>
+            <span class="claim-num">06</span>
+            <div>
+              <strong>Perseverancia protege; el perfeccionismo/orden no protege:</strong> al desagregar las 8 facetas del BFQ (<em>R²</em> = 44,7 %, <em>R²</em> adj. = 42,4 %), solo <strong>Perseverancia</strong> (β = −0,416, <em>p</em> &lt; 0,0001) y <strong>Dinamismo</strong> (β = −0,158, <em>p</em> = 0,0154) amortiguan la reactividad ansiosa, mientras <strong>Escrupulosidad/Orden</strong> no muestra protección independiente (β = +0,081, <em>p</em> = 0,1603).
+              <span class="claim-ref">Reanálisis Open Science 2026 · Tabla 3 · DOI 10.5281/zenodo.24615508</span>
+            </div>
+          </li>
+          <li>
+            <span class="claim-num">07</span>
+            <div>
+              <strong>Mediación total del principio de madurez (Bootstrap 5.000):</strong> el <strong>59,9 %</strong> del efecto protector de la edad sobre la reactividad ansiosa es mediado totalmente por Tesón (<em>ab</em> = −0,0398) y Energía (<em>ab</em> = −0,0307), anulando el efecto directo de la edad cronológica (<em>c'</em> = −0,0472, IC 95 % [−0,1088, +0,0154]).
+              <span class="claim-ref">Reanálisis Open Science 2026 · Sección 3.4</span>
+            </div>
+          </li>
+          <li>
+            <span class="claim-num">08</span>
+            <div>
+              <strong>Sesgo de deseabilidad social (escala Lie):</strong> la distorsión por imagen positiva atenúa el autoinforme de ansiedad (<em>r</em> = −0,411; β = −0,296, <em>t</em> = −5,97, <em>p</em> &lt; 0,0001), elevando la varianza explicada del 31,7 % al <strong>39,7 %</strong>; excluir casos con <em>Lie</em> ≥ 3,5 (<em>n</em> = 263) mantiene intacto el efecto de Tesón (<em>r</em> = −0,412).
+              <span class="claim-ref">Reanálisis Open Science 2026 · Tabla 2 y Figura 4</span>
+            </div>
+          </li>
+        </ol>
+
+        <!-- CAPA 3: DESARROLLO Y TABLAS EN <details> NATIVOS -->
+        <div class="section-bar" id="tesis-2022">
+          <h2>Tablas estadísticas completas y metodología</h2>
+          <button type="button" class="btn-sober" data-expand-all="#sec-tablas" data-lbl-expand="Expandir todo" data-lbl-collapse="Contraer todo">Expandir todo</button>
         </div>
-        <div class="cite-block hidden" data-cite-panel="bibtex22">
-          <pre id="txt-bibtex22">@mastersthesis{imbaquingo2022utn,
+
+        <div id="sec-tablas">
+          <details class="doc-details" open>
+            <summary>Parte I — Tablas verificadas de la Tesis UTN (2022): Hamilton y BFQ (Tablas 1–3)</summary>
+            <div class="details-body">
+              <p class="table-hint">← Desliza las tablas horizontalmente →</p>
+              <div class="table-wrap" role="region" aria-label="Tabla 1 Prevalencia Hamilton" tabindex="0">
+                <table class="booktabs">
+                  <caption>Tabla 1. Prevalencia de sintomatología ansiosa (Escala de Hamilton) total y por sexo — Imbaquingo Castro (2022, UTN, Tablas 6–7, N = 277)</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Nivel (Hamilton)</th>
+                      <th scope="col" class="num">Total (n)</th>
+                      <th scope="col" class="num">% Total</th>
+                      <th scope="col" class="num">Mujeres (196)</th>
+                      <th scope="col" class="num">% Muj.</th>
+                      <th scope="col" class="num">Hombres (81)</th>
+                      <th scope="col" class="num">% Hom.</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Sin ansiedad (0–13)</td><td class="num">129</td><td class="num">46,6 %</td><td class="num">78</td><td class="num">39,8 %</td><td class="num">51</td><td class="num">63,0 %</td></tr>
+                    <tr><td>Leve (14–17)</td><td class="num">52</td><td class="num">18,8 %</td><td class="num">42</td><td class="num">21,4 %</td><td class="num">10</td><td class="num">12,3 %</td></tr>
+                    <tr><td>Moderada (18–24)</td><td class="num">43</td><td class="num">15,5 %</td><td class="num">32</td><td class="num">16,3 %</td><td class="num">11</td><td class="num">13,6 %</td></tr>
+                    <tr class="emphasis"><td>Grave (≥ 25)</td><td class="num">53</td><td class="num">19,1 %</td><td class="num">44</td><td class="num">22,4 %</td><td class="num">9</td><td class="num">11,1 %</td></tr>
+                    <tr class="emphasis"><td>Total con síntomas</td><td class="num">148</td><td class="num">53,4 %</td><td class="num">118</td><td class="num">60,2 %</td><td class="num">30</td><td class="num">37,0 %</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="table-wrap" role="region" aria-label="Tabla 2 Distribución por edad" tabindex="0">
+                <table class="booktabs">
+                  <caption>Tabla 2. Distribución etaria y concentración de ansiedad grave — Imbaquingo Castro (2022, UTN, Tablas 5 y 8, N = 277)</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Rango de edad</th>
+                      <th scope="col" class="num">n</th>
+                      <th scope="col" class="num">% muestra</th>
+                      <th scope="col" class="num">Casos graves (n = 53)</th>
+                      <th scope="col" class="num">% del total grave</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="emphasis"><td>17 a 22 años</td><td class="num">97</td><td class="num">35,0 %</td><td class="num">24</td><td class="num">45,3 %</td></tr>
+                    <tr><td>23 a 28 años</td><td class="num">99</td><td class="num">35,7 %</td><td class="num">15</td><td class="num">28,3 %</td></tr>
+                    <tr><td>29 a 34 años</td><td class="num">39</td><td class="num">14,1 %</td><td class="num">8</td><td class="num">15,1 %</td></tr>
+                    <tr><td>35 a 40 años</td><td class="num">27</td><td class="num">9,7 %</td><td class="num">4</td><td class="num">7,5 %</td></tr>
+                    <tr><td>Más de 40 años</td><td class="num">15</td><td class="num">5,4 %</td><td class="num">2</td><td class="num">3,8 %</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="table-wrap" role="region" aria-label="Tabla 3 Correlaciones BFQ y Hamilton" tabindex="0">
+                <table class="booktabs">
+                  <caption>Tabla 3. Rasgos predominantes BFQ y correlaciones de Pearson con Ansiedad de Hamilton — Imbaquingo Castro (2022, UTN, Tablas 9–14)</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Dimensión Big Five (BFQ)</th>
+                      <th scope="col" class="num">Nivel alto</th>
+                      <th scope="col" class="num">Pearson r</th>
+                      <th scope="col" class="num">p (bilateral)</th>
+                      <th scope="col">Fuente</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="emphasis"><td>Tesón / Responsabilidad (T)</td><td class="num">41,5 % (115)</td><td class="num">−0,508</td><td class="num">&lt; 0,001</td><td>Tabla 12 (#1)</td></tr>
+                    <tr><td>Energía / Extraversión (E)</td><td class="num">51,3 % (142)</td><td class="num">−0,261</td><td class="num">&lt; 0,001</td><td>Tabla 10</td></tr>
+                    <tr><td>Afabilidad / Empatía (A)</td><td class="num">66,4 % (184)</td><td class="num">−0,215</td><td class="num">&lt; 0,001</td><td>Tabla 11</td></tr>
+                    <tr><td>Apertura Mental (AM)</td><td class="num">41,9 % (116)</td><td class="num">−0,193</td><td class="num">0,001</td><td>Tabla 14</td></tr>
+                    <tr><td>Estabilidad Emocional (EE)</td><td class="num">48,4 % (134)</td><td class="num">−0,177</td><td class="num">0,003</td><td>Tabla 13</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="doc-details" id="reanalisis-2026">
+            <summary>Parte II — Tablas del Reanálisis Open Science (2026): Fiabilidad α/ω y Facetas (Tablas 4–5)</summary>
+            <div class="details-body">
+              <p>
+                Reanálisis computacional en Python sobre los 132 ítems del BFQ + escala <em>Lie</em> + 7 preguntas abiertas (<em>N</em> = 277; 0 valores perdidos; KMO = 0,797; Shapiro-Wilk <em>W</em> = 0,9960, <em>p</em> = 0,7005; VIF = 1,02–1,93). Segmentación <em>K-Means</em>: 26,0 % alta vulnerabilidad (<em>n</em> = 72), 43,0 % moderado (<em>n</em> = 119) y 31,0 % resiliente (<em>n</em> = 86).
+              </p>
+
+              <p class="table-hint">← Desliza las tablas horizontalmente →</p>
+              <div class="table-wrap" role="region" aria-label="Tabla 4 Fiabilidad BFQ" tabindex="0">
+                <table class="booktabs">
+                  <caption>Tabla 4. Normas descriptivas y fiabilidad (α de Cronbach y ω de McDonald) del BFQ en educación en línea (N = 277) — Imbaquingo Castro (2026, Tabla 1)</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Escala / Dimensión BFQ</th>
+                      <th scope="col" class="num">Ítems</th>
+                      <th scope="col" class="num">α</th>
+                      <th scope="col" class="num">ω</th>
+                      <th scope="col" class="num">Media (1–5)</th>
+                      <th scope="col" class="num">DE</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Estabilidad Emocional (EE)</td><td class="num">24</td><td class="num">0,913</td><td class="num">0,925</td><td class="num">2,999</td><td class="num">0,689</td></tr>
+                    <tr class="emphasis"><td>— Reactividad Ansiosa (Ce inv.)</td><td class="num">12</td><td class="num">0,867</td><td class="num">0,893</td><td class="num">2,973</td><td class="num">0,767</td></tr>
+                    <tr><td>Tesón / Responsabilidad (T)</td><td class="num">24</td><td class="num">0,842</td><td class="num">0,868</td><td class="num">3,708</td><td class="num">0,473</td></tr>
+                    <tr><td>Apertura Mental (AM)</td><td class="num">24</td><td class="num">0,817</td><td class="num">0,848</td><td class="num">3,622</td><td class="num">0,454</td></tr>
+                    <tr><td>Energía / Extraversión (E)</td><td class="num">24</td><td class="num">0,768</td><td class="num">0,808</td><td class="num">3,239</td><td class="num">0,443</td></tr>
+                    <tr><td>Afabilidad / Empatía (A)</td><td class="num">24</td><td class="num">0,700</td><td class="num">0,773</td><td class="num">3,483</td><td class="num">0,387</td></tr>
+                    <tr><td>Distorsión / Deseabilidad Social (Lie)</td><td class="num">12</td><td class="num">0,713</td><td class="num">0,791</td><td class="num">2,567</td><td class="num">0,524</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="table-wrap" role="region" aria-label="Tabla 5 Regresión de facetas" tabindex="0">
+                <table class="booktabs">
+                  <caption>Tabla 5. Regresión múltiple a nivel de facetas BFQ sobre Reactividad Ansiosa (R² = 44,7 %, R² adj. = 42,4 %, N = 277) — Imbaquingo Castro (2026, Tabla 3)</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Predictor / Faceta BFQ</th>
+                      <th scope="col" class="num">r</th>
+                      <th scope="col" class="num">β</th>
+                      <th scope="col" class="num">t</th>
+                      <th scope="col" class="num">p</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="emphasis"><td>Perseverancia (Tesón)</td><td class="num">−0,523</td><td class="num">−0,416</td><td class="num">−5,69</td><td class="num">&lt; 0,0001</td></tr>
+                    <tr><td>Distorsión / Deseabilidad Social (Lie)</td><td class="num">−0,411</td><td class="num">−0,275</td><td class="num">−5,59</td><td class="num">&lt; 0,0001</td></tr>
+                    <tr><td>Sexo (Mujer = 1)</td><td class="num">+0,224</td><td class="num">+0,198</td><td class="num">+4,28</td><td class="num">&lt; 0,0001</td></tr>
+                    <tr class="emphasis"><td>Dinamismo (Energía)</td><td class="num">−0,431</td><td class="num">−0,158</td><td class="num">−2,44</td><td class="num">0,0154</td></tr>
+                    <tr><td>Escrupulosidad / Orden (Tesón)</td><td class="num">−0,242</td><td class="num">+0,081</td><td class="num">+1,41</td><td class="num">0,1603</td></tr>
+                    <tr><td>Cooperación / Empatía (Afabilidad)</td><td class="num">−0,248</td><td class="num">+0,090</td><td class="num">+1,54</td><td class="num">0,1252</td></tr>
+                    <tr><td>Apertura a la Cultura (AM)</td><td class="num">−0,377</td><td class="num">−0,082</td><td class="num">−1,25</td><td class="num">0,2115</td></tr>
+                    <tr><td>Cordialidad (Afabilidad)</td><td class="num">−0,316</td><td class="num">−0,057</td><td class="num">−0,96</td><td class="num">0,3358</td></tr>
+                    <tr><td>Dominancia (Energía)</td><td class="num">−0,261</td><td class="num">+0,025</td><td class="num">+0,44</td><td class="num">0,6595</td></tr>
+                    <tr><td>Apertura a la Experiencia (AM)</td><td class="num">−0,351</td><td class="num">+0,010</td><td class="num">+0,15</td><td class="num">0,8805</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="doc-details" id="limitaciones">
+            <summary>Limitaciones metodológicas, alcance y qué NO afirma este estudio</summary>
+            <div class="details-body">
+              <ul class="plain-list">
+                <li><strong>Aplicación digital de Hamilton (2022):</strong> la Escala de Ansiedad de Hamilton fue concebida originalmente como entrevista clínica heteroadministrada; en la tesis de 2022 se aplicó en formato digital autoadministrado, por lo que sus puntajes reflejan tamizaje sintomático y no diagnóstico psiquiátrico clínico.</li>
+                <li><strong>Diseño transversal (enero 2022):</strong> la mediación paralela <em>Bootstrap</em> demuestra consistencia estadística con la ruta <code>Edad → [Tesón, Energía] → Reactividad Ansiosa</code>, pero no establece causalidad temporal estricta.</li>
+                <li><strong>Varianza de método común (Reanálisis 2026):</strong> la variable <em>Reactividad Ansiosa Disposicional</em> deriva de la subescala invertida <em>Ce</em> del propio BFQ; futuros estudios deben replicar el contraste Perseverancia vs. Escrupulosidad con medidas clínicas independientes (GAD-7 o BAI).</li>
+                <li><strong>Validez externa:</strong> cohorte censal de una sola carrera y universidad pública andina (<em>N</em> = 277; 70,8 % mujeres); las prevalencias brutas de enero 2022 deben interpretarse como línea base histórica y no como prevalencia vigente sin réplica posterior.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="doc-details" id="figuras">
+            <summary>Figuras científicas descargables con atribución (5 gráficos · CC BY 4.0)</summary>
+            <div class="details-body">
+              <div class="fig-stack">
+                <figure class="academic-fig">
+                  <img src="./img/utn-2022-hamilton-bfq-prevalencia-correlaciones.png" loading="lazy" alt="Prevalencia de ansiedad de Hamilton por sexo (53,4 % total, 60,2 % mujeres, 37,0 % hombres) y ranking de correlaciones BFQ con Tesón r = -0,508 (Imbaquingo Castro, 2022, UTN Ecuador, N = 277)" />
+                  <figcaption><strong>Figura 0 (Tesis UTN 2022):</strong> Prevalencia de ansiedad de Hamilton por sexo (Tablas 6–7) y correlaciones de Pearson con BFQ (Tablas 10–14). Tesón lidera con <em>r</em> = −0,508 (<em>p</em> &lt; 0,001).</figcaption>
+                </figure>
+                <figure class="academic-fig">
+                  <img src="./img/utn-2026-matriz-correlaciones-bfq-ansiedad.png" loading="lazy" alt="Matriz de correlaciones psicométricas del BFQ, escala Lie y reactividad ansiosa disposicional (Imbaquingo Castro, 2026, N = 277)" />
+                  <figcaption><strong>Figura 1 (Reanálisis 2026):</strong> Matriz de correlaciones psicométricas del BFQ, escala <em>Lie</em> y reactividad ansiosa disposicional (<em>Ce</em> inv., <em>N</em> = 277).</figcaption>
+                </figure>
+                <figure class="academic-fig">
+                  <img src="./img/utn-2026-reactividad-ansiosa-sexo-edad.png" loading="lazy" alt="Brecha de género (d = 0,504) y gradiente protector por rango de edad con IC 95 % en Psicología en Línea UTN (N = 277)" />
+                  <figcaption><strong>Figura 2 (Reanálisis 2026):</strong> Diferencia por sexo (<em>d</em> = 0,504) y gradiente etario mediado en un 59,9 % por Tesón y Energía.</figcaption>
+                </figure>
+                <figure class="academic-fig">
+                  <img src="./img/utn-2026-perfiles-latentes-kmeans-bigfive.png" loading="lazy" alt="Perfiles psicológicos latentes K-Means del Big Five en universitarios en línea (26 % alta vulnerabilidad, 43 % moderado, 31 % resiliente)" />
+                  <figcaption><strong>Figura 3 (Reanálisis 2026):</strong> Segmentación no supervisada <em>K-Means</em> (k = 3) sobre los perfiles del Big Five.</figcaption>
+                </figure>
+                <figure class="academic-fig">
+                  <img src="./img/utn-2026-sesgo-deseabilidad-social-lie.png" loading="lazy" alt="Efecto de la deseabilidad social BFQ-Lie sobre el autoinforme de ansiedad (r = -0,411, p < 0,001, N = 277)" />
+                  <figcaption><strong>Figura 4 (Reanálisis 2026):</strong> Atenuación del autoinforme ansioso por deseabilidad social (<em>BFQ-Lie</em>; <em>r</em> = −0,411, β = −0,296).</figcaption>
+                </figure>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- CAPA 4: CITACIÓN -->
+        <h2 id="citar">Cómo citar (identificadores oficiales)</h2>
+
+        <h3>A. Tesis de Licenciatura UTN (2022) — Prevalencia Hamilton y correlaciones BFQ</h3>
+        <div data-cite-group="utn22">
+          <div class="cite-tabs" role="tablist">
+            <button type="button" class="cite-tab active" data-cite-target="apa22">APA 7</button>
+            <button type="button" class="cite-tab" data-cite-target="chicago22">Chicago</button>
+            <button type="button" class="cite-tab" data-cite-target="bib22">BibTeX</button>
+            <button type="button" class="cite-tab" data-cite-target="ris22">RIS</button>
+          </div>
+          <div data-cite-panel="apa22">
+            <div class="code-block"><pre id="txt-apa22">Imbaquingo Castro, J. A. (2022). Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte [Tesis de licenciatura, Universidad Técnica del Norte]. Repositorio Digital UTN. https://repositorio.utn.edu.ec/handle/123456789/12800</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="txt-apa22" data-copied-msg="Cita APA 7 (UTN 2022) copiada">Copiar APA 7</button>
+          </div>
+          <div class="hidden" data-cite-panel="chicago22">
+            <div class="code-block"><pre id="txt-chicago22">Imbaquingo Castro, Jaime Alexander. 2022. «Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte». Tesis de licenciatura, Universidad Técnica del Norte, Ibarra, Ecuador. https://repositorio.utn.edu.ec/handle/123456789/12800.</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="txt-chicago22" data-copied-msg="Cita Chicago copiada">Copiar Chicago</button>
+          </div>
+          <div class="hidden" data-cite-panel="bib22">
+            <div class="code-block"><pre id="txt-bib22">@mastersthesis{imbaquingo2022utn,
   author  = {Imbaquingo Castro, Jaime Alexander},
   title   = {Estudio de los rasgos de personalidad y su influencia en el desarrollo de s{\'i}ntomas ansiosos en estudiantes de la carrera de psicolog{\'i}a en l{\'i}nea, de la Universidad T{\'e}cnica del Norte},
   school  = {Universidad T{\'e}cnica del Norte},
@@ -813,105 +516,87 @@
   year    = {2022},
   type    = {Tesis de licenciatura},
   url     = {https://repositorio.utn.edu.ec/handle/123456789/12800}
-}</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-bibtex22" data-copied-msg="BibTeX (UTN 2022) copiado">Copiar BibTeX</button>
-        </div>
-        <div class="cite-block hidden" data-cite-panel="ris22">
-          <pre id="txt-ris22">TY  - THES
+}</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="txt-bib22" data-copied-msg="BibTeX (UTN 2022) copiado">Copiar BibTeX</button>
+          </div>
+          <div class="hidden" data-cite-panel="ris22">
+            <div class="code-block"><pre id="txt-ris22">TY  - THES
 AU  - Imbaquingo Castro, Jaime Alexander
 TI  - Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte
 PB  - Universidad Técnica del Norte
 CY  - Ibarra, Ecuador
 PY  - 2022
 UR  - https://repositorio.utn.edu.ec/handle/123456789/12800
-ER  -</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-ris22" data-copied-msg="RIS (UTN 2022) copiado">Copiar RIS</button>
-        </div>
-      </div>
-
-      <h3>B. Citar el Reanálisis Open Science y Dataset Abierto (2026) — Facetas, Mediación, Escala Lie y CSV</h3>
-      <div data-cite-group="zenodo2026">
-        <div class="cite-tabs" role="tablist">
-          <button type="button" class="cite-tab active" data-cite-target="apa26">APA 7</button>
-          <button type="button" class="cite-tab" data-cite-target="chicago26">Chicago</button>
-          <button type="button" class="cite-tab" data-cite-target="bibtex26">BibTeX</button>
-          <button type="button" class="cite-tab" data-cite-target="ris26">RIS (Zotero/Mendeley)</button>
+ER  -</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="txt-ris22" data-copied-msg="RIS (UTN 2022) copiado">Copiar RIS</button>
+          </div>
         </div>
 
-        <div class="cite-block" data-cite-panel="apa26">
-          <pre id="txt-apa26">Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Preprint y conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24615508</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-apa26" data-copied-msg="Cita APA 7 (Zenodo 2026) copiada">Copiar APA 7</button>
-        </div>
-        <div class="cite-block hidden" data-cite-panel="chicago26">
-          <pre id="txt-chicago26">Imbaquingo Castro, Jaime Alexander. 2026. «Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)». Zenodo. https://doi.org/10.5281/zenodo.24615508.</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-chicago26" data-copied-msg="Cita Chicago (Zenodo 2026) copiada">Copiar Chicago</button>
-        </div>
-        <div class="cite-block hidden" data-cite-panel="bibtex26">
-          <pre id="txt-bibtex26">@misc{imbaquingo2026zenodo,
+        <h3>B. Reanálisis Open Science y Dataset Abierto (2026) — Facetas, Mediación, Lie y CSV</h3>
+        <div data-cite-group="zen26">
+          <div class="cite-tabs" role="tablist">
+            <button type="button" class="cite-tab active" data-cite-target="apa26">APA 7</button>
+            <button type="button" class="cite-tab" data-cite-target="bib26">BibTeX</button>
+            <button type="button" class="cite-tab" data-cite-target="ris26">RIS</button>
+          </div>
+          <div data-cite-panel="apa26">
+            <div class="code-block"><pre id="txt-apa26">Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Preprint y conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24615508</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="txt-apa26" data-copied-msg="Cita APA 7 (Zenodo 2026) copiada">Copiar APA 7</button>
+          </div>
+          <div class="hidden" data-cite-panel="bib26">
+            <div class="code-block"><pre id="txt-bib26">@misc{imbaquingo2026zenodo,
   author    = {Imbaquingo Castro, Jaime Alexander},
   title     = {Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educaci{\'o}n superior en l{\'i}nea: un rean{\'a}lisis emp{\'i}rico mixto (N = 277)},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24615508},
-  url       = {https://doi.org/10.5281/zenodo.24615508}
-}</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-bibtex26" data-copied-msg="BibTeX (Zenodo 2026) copiado">Copiar BibTeX</button>
-        </div>
-        <div class="cite-block hidden" data-cite-panel="ris26">
-          <pre id="txt-ris26">TY  - DATA
+  doi       = {10.5281/zenodo.24615508}
+}</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="txt-bib26" data-copied-msg="BibTeX (Zenodo 2026) copiado">Copiar BibTeX</button>
+          </div>
+          <div class="hidden" data-cite-panel="ris26">
+            <div class="code-block"><pre id="txt-ris26">TY  - DATA
 AU  - Imbaquingo Castro, Jaime Alexander
 TI  - Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)
 PB  - Zenodo
 PY  - 2026
 DO  - 10.5281/zenodo.24615508
 UR  - https://doi.org/10.5281/zenodo.24615508
-ER  -</pre>
-          <button type="button" class="copy-btn" data-copy-target="txt-ris26" data-copied-msg="RIS (Zenodo 2026) copiado">Copiar RIS</button>
+ER  -</pre></div>
+            <button type="button" class="btn-sober" data-copy-target="txt-ris26" data-copied-msg="RIS (Zenodo 2026) copiado">Copiar RIS</button>
+          </div>
         </div>
-      </div>
+      </article>
 
-      <div class="template-box">
-        <strong>Ejemplo de redacción verificada para Antecedentes o Estado del Arte (APA 7):</strong>
-        <p id="txt-antecedente" style="margin:8px 0 10px;">
-          En el contexto ecuatoriano de educación superior en línea, Imbaquingo Castro (2022) evaluó a una cohorte censal de 277 estudiantes de Psicología en Línea de la Universidad Técnica del Norte mediante el cuestionario Big Five (BFQ) y la Escala de Ansiedad de Hamilton, reportando una prevalencia del 53,4 % de sintomatología ansiosa (19,1 % grave), una brecha de género marcada (22,4 % de ansiedad grave en mujeres frente al 11,1 % en hombres) y una correlación inversa predominante con Tesón (r = −0,508, p &lt; 0,001). Posteriormente, el reanálisis psicométrico reproducible de la misma cohorte (Imbaquingo Castro, 2026) demostró que el efecto protector recae específicamente en la faceta de Perseverancia (β = −0,416, p &lt; 0,0001) —y no en la Escrupulosidad/Orden (p = 0,160)—, además de evidenciar una mediación total de la edad vía Tesón y Energía (59,9 %) y un sesgo significativo de deseabilidad social (escala Lie, β = −0,296).
-        </p>
-        <button type="button" class="btn btn-outline" data-copy-target="txt-antecedente" data-copied-msg="Párrafo de ejemplo copiado">Copiar párrafo de ejemplo</button>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="panel" id="faq">
-      <h2>Preguntas frecuentes sobre la metodología y los datos</h2>
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary>¿Por qué Tesón (r = −0,508) correlacionó más fuerte con la ansiedad que Estabilidad Emocional (r = −0,177)?</summary>
-          <p>En la educación superior en línea, donde el 95,7 % del estudiantado combina clases asincrónicas con trabajo y responsabilidades familiares, la ansiedad académica se dispara ante la acumulación de entregas sin supervisión presencial. El reanálisis por facetas (Imbaquingo Castro, 2026) esclareció que la protección proviene de la <strong>Perseverancia</strong> (sostener el esfuerzo frente a obstáculos, β = −0,416), no del perfeccionismo rígido (<em>Escrupulosidad/Orden</em>, <em>p</em> = 0,160).</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿La reactividad ansiosa del reanálisis 2026 reemplaza a la Escala de Ansiedad de Hamilton de la tesis 2022?</summary>
-          <p>No. Son indicadores distintos y complementarios: la tesis de 2022 empleó la <strong>Escala Clínica de Ansiedad de Hamilton</strong> (14 ítems) para estimar prevalencias sintomáticas (53,4 % total; 19,1 % grave), mientras el reanálisis 2026 utiliza la subescala invertida <em>Control de Emociones (Ce)</em> del BFQ (α = 0,867; ω = 0,893) como medida de vulnerabilidad emocional disposicional en la matriz abierta de 132 ítems.</p>
-        </details>
-        <details class="faq-item">
-          <summary>¿Puedo usar los datos o gráficos en mi tesis, artículo o clase universitaria?</summary>
-          <p>Sí. Todos los materiales de esta página, las cinco figuras con atribución y el dataset anonimizado en GitHub (<code>utn_bfq_anxiety_anonymized_N277.csv</code>) se publican bajo licencia <strong>Creative Commons Attribution 4.0 International (CC BY 4.0)</strong>. Solo se requiere citar a Imbaquingo Castro (2022) y/o Imbaquingo Castro (2026) según el recurso empleado.</p>
-        </details>
-      </div>
-    </section>
+      <!-- Desktop Sticky TOC -->
+      <aside class="toc-desktop" aria-label="Índice de la ficha">
+        <p class="toc-title">En esta ficha</p>
+        <nav>
+          <a href="#ficha-tecnica">Ficha técnica</a>
+          <a href="#hallazgos">Hallazgos clave (01–08)</a>
+          <a href="#tesis-2022">Tablas Tesis 2022</a>
+          <a href="#reanalisis-2026">Tablas Reanálisis 2026</a>
+          <a href="#limitaciones">Limitaciones</a>
+          <a href="#figuras">Figuras (CC BY 4.0)</a>
+          <a href="#citar">Cómo citar</a>
+        </nav>
+      </aside>
+    </div>
   </main>
 
-  <footer class="wrap site-footer">
-    <div>© 2022–2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a> · UTN Ecuador</div>
-    <div class="footer-links">
-      <a href="/">Portafolio principal</a>
-      <a href="./resumen.md">Markdown (IA)</a>
-      <a href="./ro-crate-metadata.json">RO-Crate JSON</a>
-      <a href="https://orcid.org/0009-0001-3526-946X" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
-      <a href="https://scholar.google.com/citations?user=mNEt-mgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
-      <a href="https://www.researchgate.net/publication/418727615_Rasgos_y_Facetas_del_Big_Five_Deseabilidad_Social_y_Reactividad_Ansiosa_en_Estudiantes_Nativos_de_Educacion_Superior_en_Linea_Un_Reanalisis_Empirico_Mixto_N_277" target="_blank" rel="noopener noreferrer">ResearchGate ↗</a>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2022–2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a></span>
+      <div class="footer-links">
+        <a href="/">Biografía</a>
+        <a href="/publicaciones/">Publicaciones</a>
+        <a href="/datos/">Datos</a>
+        <a href="./resumen.md">Markdown (IA)</a>
+        <a href="./ro-crate-metadata.json">RO-Crate JSON</a>
+      </div>
     </div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
-  <script src="./cite-widget.js"></script>
+  <script src="/assets/js/site.js?v=20261206"></script>
 </body>
 </html>

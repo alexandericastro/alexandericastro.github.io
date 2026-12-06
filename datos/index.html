@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datos Abiertos y Código Reproducible — Jaime Alexander Imbaquingo Castro</title>
+  <meta name="description" content="Catálogo FAIR de conjuntos de datos anonimizados (0 PII) y código reproducible en Python: matriz BFQ de 132 ítems + escala Lie en universitarios en línea (N = 277, CC BY 4.0)." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Jaime Alexander Imbaquingo Castro" />
+  <meta name="tdm-reservation" content="0" />
+  <meta name="tdm-policy" content="https://creativecommons.org/licenses/by/4.0/" />
+  <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="canonical" href="https://alexandericastro.github.io/datos/" />
+  <link rel="license" href="https://creativecommons.org/licenses/by/4.0/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      var s = null;
+      try { s = localStorage.getItem('site-theme'); } catch (e) {}
+      var d = s === 'dark' || (!s && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var t = d ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+      var m = document.getElementById('meta-theme-color');
+      if (m) m.setAttribute('content', d ? '#121314' : '#FAF9F6');
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261206" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Biografía", "item": "https://alexandericastro.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Datos y Código", "item": "https://alexandericastro.github.io/datos/" }
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://alexandericastro.github.io/datos/#utn-bfq-277",
+        "name": "Dataset abierto anonimizado Big Five Questionnaire (BFQ, 132 ítems + Escala Lie) en estudiantes nativos de educación superior en línea (UTN Ecuador, N = 277)",
+        "description": "Matriz empírica anonimizada (EST_001 a EST_277, 0 valores perdidos, 0 PII) con los 132 ítems del BFQ, escala de deseabilidad social Lie, variables sociodemográficas y 7 narrativas cualitativas de estresores académicos y cotidianos.",
+        "creator": { "@id": "https://alexandericastro.github.io/#person" },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isAccessibleForFree": true,
+        "identifier": "https://doi.org/10.5281/zenodo.24615508",
+        "url": "https://github.com/alexandericastro/utn-bfq-anxiety-study",
+        "distribution": {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv"
+        },
+        "spatialCoverage": "Ibarra, Ecuador",
+        "temporalCoverage": "2022-01"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="site-brand">
+        <img src="/alexander-imbaquingo.jpg" width="28" height="28" alt="" class="brand-photo" />
+        <span class="notranslate" translate="no">Alexander I. Castro</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="/">Biografía</a>
+        <a href="/publicaciones/">Publicaciones</a>
+        <a href="/datos/" aria-current="page">Datos y Código</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="/portafolio/">Portafolio UX</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-lbl">Oscuro</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menú móvil">
+    <div class="drawer-head">
+      <span class="drawer-title">Navegación</span>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Cerrar menú">×</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="/">Biografía</a>
+      <a href="/publicaciones/">Publicaciones</a>
+      <a href="/datos/" aria-current="page">Datos y Código</a>
+      <a href="/portafolio/">Portafolio UX</a>
+    </nav>
+  </aside>
+
+  <main class="container">
+    <div style="max-width:740px;">
+      <nav class="breadcrumb" aria-label="Ruta">
+        <a href="/">Biografía</a>
+        <span>/</span>
+        <span>Datos y Código</span>
+      </nav>
+      <p class="kicker">Ciencia Abierta · Principios FAIR · 0 PII</p>
+      <h1>Datos abiertos y código reproducible</h1>
+      <p>
+        Catálogo de conjuntos de datos anonimizados y paquetes analíticos abiertos para replicación, metaanálisis de datos individuales (IPD) y docencia universitaria en psicometría, estadística, R y Python.
+      </p>
+    </div>
+
+    <p class="table-hint">← Desliza la tabla horizontalmente →</p>
+    <div class="table-wrap" role="region" aria-label="Catálogo de datasets y código" tabindex="0">
+      <table class="booktabs">
+        <caption>Tabla 1. Catálogo activo de datos abiertos y scripts de replicación</caption>
+        <thead>
+          <tr>
+            <th scope="col">Recurso</th>
+            <th scope="col">Muestra / Contenido</th>
+            <th scope="col">Formato</th>
+            <th scope="col">Licencia</th>
+            <th scope="col">Publicación asociada</th>
+            <th scope="col">Acceso</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="utn-bfq-277">
+            <td><strong>utn-bfq-anxiety-study</strong></td>
+            <td>N = 277 (132 ítems BFQ + escala <em>Lie</em> + 7 narrativas abiertas; 0 PII, 0 perdidos)</td>
+            <td class="mono">CSV · Python</td>
+            <td class="mono">CC BY 4.0</td>
+            <td><a href="/tesis-utn-personalidad-ansiedad/">Tesis UTN (2022) &amp; Preprint (2026)</a></td>
+            <td>
+              <a href="https://github.com/alexandericastro/utn-bfq-anxiety-study" target="_blank" rel="noopener noreferrer">GitHub ↗</a> ·
+              <a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">DOI ↗</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section style="max-width:740px;" aria-labelledby="h-ficha-ds">
+      <h2 id="h-ficha-ds">Ficha técnica: utn-bfq-anxiety-study (N = 277)</h2>
+      <dl class="meta-grid">
+        <dt>Identificador</dt>
+        <dd><a href="https://doi.org/10.5281/zenodo.24615508" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.24615508 ↗</a></dd>
+        <dt>Archivo CSV</dt>
+        <dd><code>data/utn_bfq_anxiety_anonymized_N277.csv</code> (<a href="https://raw.githubusercontent.com/alexandericastro/utn-bfq-anxiety-study/main/data/utn_bfq_anxiety_anonymized_N277.csv" target="_blank" rel="noopener noreferrer">descarga directa ↗</a>)</dd>
+        <dt>Scripts Python</dt>
+        <dd><code>scripts/advanced_criteria_utn.py</code> (α de Cronbach, ω de McDonald, KMO, diagnósticos OLS, regresión de facetas, mediación <em>Bootstrap</em> 5.000, <em>K-Means</em>) y <code>scripts/generate_figures_utn.py</code>.</dd>
+        <dt>Metadatos FAIR</dt>
+        <dd><a href="/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json">ro-crate-metadata.json</a> · <a href="/tesis-utn-personalidad-ansiedad/resumen.md">resumen.md</a></dd>
+        <dt>Ética y privacidad</dt>
+        <dd>Anonimización irreversible (<code>EST_001</code>–<code>EST_277</code>), remoción permanente de correos y marcas temporales, 0 casos de respuesta plana (<em>straight-lining</em>).</dd>
+        <dt>Uso docente sugerido</dt>
+        <dd>Prácticas de psicometría (fiabilidad α/ω, análisis factorial confirmatorio, sesgo de deseabilidad social <em>Lie</em>), regresión jerárquica y mediación paralela en R, SPSS o Python.</dd>
+      </dl>
+
+      <details class="doc-details">
+        <summary>Cómo citar este conjunto de datos (APA 7 / BibTeX)</summary>
+        <div class="details-body">
+          <div class="code-block"><pre id="ds-apa">Imbaquingo Castro, J. A. (2026). Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277) [Conjunto de datos y código]. Zenodo. https://doi.org/10.5281/zenodo.24615508</pre></div>
+          <button type="button" class="btn-sober" data-copy-target="ds-apa" data-copied-msg="Cita del dataset copiada">Copiar cita APA 7</button>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2022–2026 Jaime Alexander Imbaquingo Castro · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a></span>
+      <div class="footer-links">
+        <a href="/">Biografía</a>
+        <a href="/publicaciones/">Publicaciones</a>
+        <a href="/portafolio/">Portafolio UX</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copiado</div>
+  <script src="/assets/js/site.js?v=20261206"></script>
+</body>
+</html>

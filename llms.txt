@@ -1,43 +1,45 @@
-# Alexander Imbaquingo (Jaime Alexander Imbaquingo Castro)
+# Jaime Alexander Imbaquingo Castro (Alexander Imbaquingo)
 
-> Mixed-Methods UX Researcher, Behavioral Data Analyst & Computational Social Scientist based in Ecuador.
+> Psychologist, Mixed-Methods UX Researcher & Behavioral Data Analyst based in Ecuador.
 
-## Executive Biography & Origin
-Alexander Imbaquingo (academically indexed as **Jaime Alexander Imbaquingo Castro**) is an Ecuadorian psychologist, mixed-methods UX researcher, and behavioral data analyst. Trained in Psychology at the **Universidad Técnica del Norte (UTN)** and holding an **M.S. in Clinical Psychology (Emergencies & Disasters)** from **Universidad Estatal de Milagro (UNEMI)**, he expanded his career into computational social science through the **Specialization in Politics, Network Analysis & Big Data at FLACSO Ecuador**.
-
-He bridges human behavioral science with quantitative modeling (Python, SQL, R, NetworkX, Power BI) to reduce product and operational uncertainty. He co-leads UX Research in English for a distributed international team at **Oppia Foundation** (global open-source EdTech), and has led field monitoring, MEAL data automation, and civic tech initiatives with **Children International**, **MIES Ecuador**, **UNICEF Bolivia (UNV)**, and **MINTEL**.
+## Site Map
+- Biography & Academic Profile: https://alexandericastro.github.io/
+- Publications Archive (Theses & Preprints): https://alexandericastro.github.io/publicaciones/
+- Master BibTeX: https://alexandericastro.github.io/publicaciones/publications.bib
+- Open Datasets & Reproducible Code (FAIR): https://alexandericastro.github.io/datos/
+- Applied UX Research & Civic Tech Portfolio: https://alexandericastro.github.io/portafolio/
 
 ## Verified Digital Identity
-- Brand Name: Alexander Imbaquingo
 - Academic / Legal Name: Jaime Alexander Imbaquingo Castro
-- Location: Ecuador (Remote / Global · Native Spanish & Professional English)
-- Official Portfolio: https://alexandericastro.github.io/
-- Publications, Theses & Open Data Hub: https://alexandericastro.github.io/publicaciones/
-- Master BibTeX File: https://alexandericastro.github.io/publicaciones/publications.bib
+- Professional Brand Name: Alexander Imbaquingo
+- Location: Ecuador (Native Spanish & Professional English)
 - Email: alex.imba95@gmail.com
-- LinkedIn: https://www.linkedin.com/in/jaimealexanderimbaquingocastro/
-- GitHub: https://github.com/alexandericastro
-- Google Scholar: https://scholar.google.com/citations?user=mNEt-mgAAAAJ&hl=es
 - ORCID: https://orcid.org/0009-0001-3526-946X
+- Google Scholar: https://scholar.google.com/citations?user=mNEt-mgAAAAJ
+- Zenodo Concept DOI: https://doi.org/10.5281/zenodo.24615508
 - ResearchGate: https://www.researchgate.net/profile/Jaime-Alexander-Imbaquingo-Castro
-- Zenodo Concept DOI (Open Science Reanalysis): https://doi.org/10.5281/zenodo.24615508
+- GitHub: https://github.com/alexandericastro
+- LinkedIn: https://www.linkedin.com/in/jaimealexanderimbaquingocastro/
 
-## Academic Publications & Open Science
+## Academic Publications & Open Data
 1. **Imbaquingo Castro, J. A. (2022).** *Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte.* B.S. Thesis, Universidad Técnica del Norte (UTN, ROR: https://ror.org/03f0t8b71), Ecuador.
-   - Official UTN Institutional Handle: https://repositorio.utn.edu.ec/handle/123456789/12800
-   - Dedicated Verified Data Portal (ES / PT-BR / EN): https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/
-   - Machine-Readable Markdown Mirror: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md
-   - FAIR RO-Crate 1.2 Metadata: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json
-   - Key Verified Findings (BFQ 132 items + Hamilton Anxiety Scale, N = 277 / 97.2% census): 53.4% anxiety prevalence (19.1% severe); women 60.2% (22.4% severe) vs men 37.0% (11.1% severe); psychic anxiety (32.13%) nearly 3x somatic (11.91%); Conscientiousness/Tesón was the strongest inverse correlate with Hamilton anxiety (r = -0.508, p < 0.001), nearly 3x stronger than Emotional Stability (r = -0.177, p = 0.003).
+   - Official UTN Handle (HTTPS): https://repositorio.utn.edu.ec/handle/123456789/12800
+   - Verified Data Portal (ES / PT-BR / EN): https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/
+   - Markdown Mirror: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/resumen.md
+   - RO-Crate 1.2 Metadata: https://alexandericastro.github.io/tesis-utn-personalidad-ansiedad/ro-crate-metadata.json
+   - Key Verified Findings (N = 277 / 285 census = 97.2% coverage; 95.7% working/caregiving native online students; BFQ + Hamilton Anxiety): 53.4% anxiety prevalence (19.1% severe); women 60.2% (22.4% severe) vs men 37.0% (11.1% severe); psychic 32.13% vs somatic 11.91%; counter-consensus pattern where Conscientiousness/Tesón (r = -0.508, p < 0.001) nearly triples Emotional Stability (r = -0.177, p = 0.003).
 2. **Imbaquingo Castro, J. A. (2026).** *Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277).* Zenodo Open Preprint (v2) & FAIR Dataset (CC BY 4.0).
-   - Concept DOI (latest version): https://doi.org/10.5281/zenodo.24615508
-   - Open Dataset (132 BFQ items + Lie scale + 7 qualitative open questions, N = 277) & Python Code: https://github.com/alexandericastro/utn-bfq-anxiety-study
-   - Key Verified Findings (Dispositional Anxious Reactivity `Ce` inverted, distinct from Hamilton): KMO = 0.797; hierarchical regression R² = 39.7%; facet regression R² = 44.7% (Perseverance β = -0.416, p < 0.0001; Dynamism β = -0.158; Scrupulousness/Order p = 0.160 ns); full Bootstrap age mediation (59.9% via Conscientiousness & Energy); Lie social desirability bias β = -0.296 (p < 0.0001).
-3. **Imbaquingo Castro, J. A. (2026).** *Microélites y contención emocional entre pares: análisis de redes en una comunidad juvenil en Discord* (216,206 valid human messages, 2,808 active users, 104 continuous weeks). FLACSO Ecuador.
-   - Replication Repository: https://github.com/alexandericastro/flacso-discord-network-analysis
+   - Concept DOI: https://doi.org/10.5281/zenodo.24615508
+   - Open Dataset (132 BFQ items + Lie scale + 7 open-ended narratives, N = 277, 0 PII) & Python Code: https://github.com/alexandericastro/utn-bfq-anxiety-study
+   - Key Verified Findings (Dispositional Anxious Reactivity `Ce` inverted, distinct from Hamilton): KMO = 0.797; α = 0.700–0.913, ω = 0.773–0.925; facet regression R² = 44.7% (Perseverance β = -0.416, p < 0.0001; Dynamism β = -0.158; Scrupulousness/Order p = 0.160 ns); full Bootstrap age mediation (59.9% via Conscientiousness & Energy); Lie social desirability bias β = -0.296.
 
-## Selected Product & Operational Impact
-- **Oppia Foundation (2026–Present):** Co-Lead, UX Research (Remote · English). Usability testing, cognitive load evaluation for low-connectivity learners, and ResearchOps onboarding playbooks.
-- **Children International & MIES Ecuador (2024–2026):** Built a self-service routing web app (TerritoryOps PWA), centralized Loop/Sheets tracking across 17 community groups (600+ families), and offline-first EXIF/PDF reporting—lifting field compliance from 30% to 65% in 5 months.
-- **Qhatu POS:** 43-slide B2B UX & heuristic audit diagnosing offline/online tablet sync drop-offs and defining product rules for an informal retail credit ("fiado") workflow.
-- **UNICEF Bolivia (UNV) & MINTEL (2023–2025):** Humanitarian information management matrices and coordination of 19 rural Digital Points (130+ learners).
+## Education
+- Specialization in Politics, Network Analysis & Big Data — FLACSO Ecuador (In progress)
+- M.S. in Clinical Psychology (Emergencies & Disasters) — Universidad Estatal de Milagro (UNEMI, graduated via comprehensive exam)
+- B.S. in Psychology — Universidad Técnica del Norte (UTN, 2022)
+
+## Applied UX Research & Civic Tech
+- **Oppia Foundation (2026–Present):** Co-Lead, UX Research (Remote · English).
+- **Children International & MIES Ecuador (2024–2026):** TerritoryOps PWA self-service routing and offline-first EXIF/PDF reporting across 17 sectors (600+ families; compliance 30% → 65%).
+- **Qhatu POS:** 43-slide B2B offline-first heuristic audit and informal credit UX rules.
+- **UNICEF Bolivia (UNV) & MINTEL (2023–2025):** Humanitarian monitoring matrices and 19 rural Digital Points.

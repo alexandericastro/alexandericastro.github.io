@@ -1,0 +1,38 @@
+{
+  "author": {
+    "name": "Jaime Alexander Imbaquingo Castro",
+    "brand": "Alexander Imbaquingo",
+    "orcid": "https://orcid.org/0009-0001-3526-946X",
+    "scholar": "https://scholar.google.com/citations?user=mNEt-mgAAAAJ"
+  },
+  "publications": [
+    {
+      "id": "zenodo-2026-bfq-reanalysis",
+      "year": 2026,
+      "type": "preprint",
+      "status": "Preprint vivo · v2",
+      "title": "Rasgos y facetas del Big Five, deseabilidad social y reactividad ansiosa en estudiantes nativos de educación superior en línea: un reanálisis empírico mixto (N = 277)",
+      "venue": "Zenodo",
+      "canonical_url": "https://doi.org/10.5281/zenodo.24615508",
+      "portal_path": "/tesis-utn-personalidad-ansiedad/#reanalisis-2026",
+      "dataset_path": "/datos/#utn-bfq-277",
+      "topics": ["psicometria", "educacion-en-linea", "ciencia-abierta"],
+      "license": "CC BY 4.0",
+      "featured": true
+    },
+    {
+      "id": "utn-2022-personalidad-ansiedad",
+      "year": 2022,
+      "type": "tesis",
+      "status": "Tesis institucional · Texto congelado",
+      "title": "Estudio de los rasgos de personalidad y su influencia en el desarrollo de síntomas ansiosos en estudiantes de la carrera de psicología en línea, de la Universidad Técnica del Norte",
+      "venue": "Universidad Técnica del Norte (UTN)",
+      "canonical_url": "https://repositorio.utn.edu.ec/handle/123456789/12800",
+      "portal_path": "/tesis-utn-personalidad-ansiedad/",
+      "dataset_path": "/datos/#utn-bfq-277",
+      "topics": ["psicometria", "educacion-en-linea"],
+      "license": "CC BY 4.0",
+      "featured": true
+    }
+  ]
+}
