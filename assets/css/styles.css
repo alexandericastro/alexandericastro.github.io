@@ -2532,3 +2532,95 @@ html[data-theme="dark"] figure.academic-fig img { filter: brightness(0.90) contr
     transition-duration: 0.01ms !important;
   }
 }
+/* === Search Bar Upgrade (/publicaciones/) & Lightbox Click-to-Zoom Polish === */
+.filter-strip {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.9rem;
+  padding: 1.1rem 1.25rem;
+}
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+}
+.search-field {
+  flex: none;
+  width: 100%;
+  max-width: 100%;
+}
+.search-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.search-field input {
+  height: 46px;
+  padding: 0 2.5rem 0 2.55rem;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  background: var(--bg-page);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.search-field input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+  outline: none;
+}
+.search-field .search-kbd {
+  right: 0.75rem;
+  font-size: 0.74rem;
+  padding: 0.24rem 0.48rem;
+}
+@media (max-width: 767px) {
+  .search-field input {
+    height: 46px;
+    padding-right: 0.85rem;
+  }
+}
+
+/* Lightbox: Magnifying Glass Click-to-Zoom & Clean Loading Transition */
+.lightbox-trigger img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: border-color 150ms ease;
+}
+.lightbox-trigger:hover img {
+  border-color: var(--accent);
+}
+.lb-stage {
+  position: relative;
+}
+.lb-stage img {
+  cursor: zoom-in;
+  transition: opacity 140ms ease;
+}
+.lb-stage img.is-zoomed {
+  cursor: grab;
+}
+.lb-stage img.is-loading {
+  opacity: 0.14;
+}
+.lb-stage.is-loading::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  border: 2.5px solid rgba(255, 255, 255, 0.22);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: lbSpin 0.65s linear infinite;
+  pointer-events: none;
+}
+@keyframes lbSpin {
+  to { transform: rotate(360deg); }
+}

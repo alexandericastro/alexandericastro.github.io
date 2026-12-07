@@ -646,7 +646,34 @@
     if (dx > 64 && dy < 44) setDrawer(false);
   }, { passive: true });
 
-  /* Sober Image Lightbox with real Pointer Pan (#245) & Gallery Counter (#405) */
+  /* Sober Image Lightbox — Instant WebP + Preload + Click-to-Zoom at Cursor + Drag Pan */
+  var lbLoadSeq = 0;
+  var lbPreloaded = {};
+
+  function getTriggerDisplaySrc(trigger) {
+    if (!trigger) return '';
+    var imgEl = trigger.querySelector('img');
+    if (imgEl && imgEl.complete && imgEl.naturalWidth > 0 && imgEl.currentSrc) {
+      return imgEl.currentSrc;
+    }
+    var srcEl = trigger.querySelector('picture source[type="image/webp"]');
+    if (srcEl) {
+      var webp = (srcEl.getAttribute('srcset') || '').split(',')[0].trim().split(/\s+/)[0];
+      if (webp) return webp;
+    }
+    return trigger.getAttribute('href') || '';
+  }
+
+  function preloadGalleryImages(triggers) {
+    triggers.forEach(function (tr) {
+      var u = getTriggerDisplaySrc(tr);
+      if (!u || lbPreloaded[u]) return;
+      var pre = new Image();
+      pre.onload = function () { lbPreloaded[u] = true; };
+      pre.src = u;
+    });
+  }
+
   function ensureLightbox() {
     var el = document.getElementById('site-lightbox');
     if (el) return el;
@@ -679,13 +706,9 @@
 
     var stage = el.querySelector('#lb-stage');
     var img = el.querySelector('#lb-img');
+    var baseW = 0;
 
-    function setZoom(z) {
-      lbScale = Math.max(0.5, Math.min(3, Math.round(z * 100) / 100));
-      if (img) {
-        img.style.transform = 'scale(' + lbScale + ')';
-        img.classList.toggle('is-zoomed', lbScale > 1.01);
-      }
+    function updateZoomLabel() {
       var lbl = el.querySelector('#lb-zoom-lbl');
       if (lbl) {
         var cnt = lbTriggers.length > 1 ? ((lbIndex + 1) + ' / ' + lbTriggers.length + ' · ') : '';
@@ -693,9 +716,71 @@
       }
     }
 
-    /* Real pointer drag pan when zoomed (#245) + thumb horizontal swipe when 100% */
-    var dragging = false, startX = 0, startY = 0, sLeft = 0, sTop = 0;
+    function setZoom(z, focusX, focusY) {
+      var prevScale = lbScale;
+      var nextScale = Math.max(0.5, Math.min(3, Math.round(z * 100) / 100));
+      var rectBefore = img.getBoundingClientRect();
+      var sRect = stage.getBoundingClientRect();
+
+      if (prevScale <= 1.01 && rectBefore.width > 40) {
+        baseW = rectBefore.width;
+      }
+
+      var hasFocus = typeof focusX === 'number' && typeof focusY === 'number' && rectBefore.width > 0 && rectBefore.height > 0;
+      var rx = hasFocus ? Math.max(0, Math.min(1, (focusX - rectBefore.left) / rectBefore.width)) : 0.5;
+      var ry = hasFocus ? Math.max(0, Math.min(1, (focusY - rectBefore.top) / rectBefore.height)) : 0.5;
+      var vx = hasFocus ? (focusX - sRect.left) : (sRect.width / 2);
+      var vy = hasFocus ? (focusY - sRect.top) : (sRect.height / 2);
+
+      lbScale = nextScale;
+      img.style.transform = '';
+
+      if (Math.abs(lbScale - 1) <= 0.02) {
+        lbScale = 1;
+        img.style.width = '';
+        img.style.height = '';
+        img.style.maxWidth = '';
+        img.style.maxHeight = '';
+        img.classList.remove('is-zoomed');
+        stage.scrollLeft = 0;
+        stage.scrollTop = 0;
+      } else {
+        if (!baseW) {
+          baseW = img.clientWidth || Math.min(sRect.width * 0.92, img.naturalWidth || 900);
+        }
+        img.style.maxWidth = 'none';
+        img.style.maxHeight = 'none';
+        img.style.width = Math.max(120, Math.round(baseW * lbScale)) + 'px';
+        img.style.height = 'auto';
+        img.classList.toggle('is-zoomed', lbScale > 1.01);
+
+        var rectAfter = img.getBoundingClientRect();
+        var imgLeftInStage = rectAfter.left - sRect.left + stage.scrollLeft;
+        var imgTopInStage = rectAfter.top - sRect.top + stage.scrollTop;
+        stage.scrollLeft = Math.max(0, imgLeftInStage + rx * rectAfter.width - vx);
+        stage.scrollTop = Math.max(0, imgTopInStage + ry * rectAfter.height - vy);
+      }
+      updateZoomLabel();
+    }
+
+    function resetBase() {
+      baseW = 0;
+      lbScale = 1;
+      img.style.transform = '';
+      img.style.width = '';
+      img.style.height = '';
+      img.style.maxWidth = '';
+      img.style.maxHeight = '';
+      img.classList.remove('is-zoomed');
+      stage.scrollLeft = 0;
+      stage.scrollTop = 0;
+      updateZoomLabel();
+    }
+
+    /* Click-to-zoom at exact cursor point (PC magnifying glass) + mouse drag pan + mobile swipe */
+    var dragging = false, moved = false, downX = 0, downY = 0, sLeft = 0, sTop = 0, activePtr = null;
     var swipeX = 0, swipeY = 0, swiping = false;
+
     stage.addEventListener('touchstart', function (ev) {
       if (lbScale > 1.01 || lbTriggers.length <= 1 || ev.touches.length !== 1) { swiping = false; return; }
       swiping = true;
@@ -709,31 +794,51 @@
       var dy = Math.abs(ev.changedTouches[0].clientY - swipeY);
       if (Math.abs(dx) > 54 && dy < 54) stepLightbox(dx < 0 ? 1 : -1);
     }, { passive: true });
+
     img.addEventListener('pointerdown', function (ev) {
-      if (lbScale <= 1.01) return;
-      dragging = true;
-      startX = ev.clientX; startY = ev.clientY;
-      sLeft = stage.scrollLeft; sTop = stage.scrollTop;
-      img.classList.add('is-dragging');
-      if (img.setPointerCapture) img.setPointerCapture(ev.pointerId);
+      if (ev.button && ev.button !== 0) return;
+      activePtr = ev.pointerId;
+      downX = ev.clientX;
+      downY = ev.clientY;
+      moved = false;
+      if (lbScale > 1.01 && ev.pointerType !== 'touch') {
+        dragging = true;
+        sLeft = stage.scrollLeft;
+        sTop = stage.scrollTop;
+        img.classList.add('is-dragging');
+        if (img.setPointerCapture) img.setPointerCapture(ev.pointerId);
+      }
     });
     img.addEventListener('pointermove', function (ev) {
+      if (activePtr !== ev.pointerId) return;
+      if (Math.abs(ev.clientX - downX) > 6 || Math.abs(ev.clientY - downY) > 6) moved = true;
       if (!dragging) return;
-      stage.scrollLeft = sLeft - (ev.clientX - startX);
-      stage.scrollTop = sTop - (ev.clientY - startY);
+      stage.scrollLeft = sLeft - (ev.clientX - downX);
+      stage.scrollTop = sTop - (ev.clientY - downY);
     });
-    function endDrag() { dragging = false; img.classList.remove('is-dragging'); }
-    img.addEventListener('pointerup', endDrag);
-    img.addEventListener('pointercancel', endDrag);
+    function finishPointer(ev, allowClickZoom) {
+      if (activePtr !== ev.pointerId) return;
+      var wasMoved = moved;
+      dragging = false;
+      activePtr = null;
+      img.classList.remove('is-dragging');
+      if (allowClickZoom && !wasMoved && !img.classList.contains('is-loading')) {
+        if (lbScale <= 1.01) setZoom(2, ev.clientX, ev.clientY);
+        else setZoom(1);
+      }
+    }
+    img.addEventListener('pointerup', function (ev) { finishPointer(ev, true); });
+    img.addEventListener('pointercancel', function (ev) { finishPointer(ev, false); });
 
-    el.querySelector('#lb-in').addEventListener('click', function () { setZoom(lbScale + 0.35); });
-    el.querySelector('#lb-out').addEventListener('click', function () { setZoom(lbScale - 0.35); });
+    el.querySelector('#lb-in').addEventListener('click', function () { setZoom(lbScale + 0.4); });
+    el.querySelector('#lb-out').addEventListener('click', function () { setZoom(lbScale - 0.4); });
     el.querySelector('#lb-reset').addEventListener('click', function () { setZoom(1); });
     el.querySelector('#lb-prev').addEventListener('click', function () { stepLightbox(-1); });
     el.querySelector('#lb-next').addEventListener('click', function () { stepLightbox(1); });
     el.querySelector('#lb-close').addEventListener('click', closeLightbox);
-    img.addEventListener('dblclick', function () { setZoom(lbScale > 1.05 ? 1 : 1.85); });
     img.addEventListener('error', function () {
+      img.classList.remove('is-loading');
+      stage.classList.remove('is-loading');
       var cap = el.querySelector('#lb-cap');
       if (cap) cap.textContent = t('lbErr');
     });
@@ -741,9 +846,12 @@
     stage.addEventListener('wheel', function (ev) {
       if (!el.classList.contains('open')) return;
       ev.preventDefault();
-      setZoom(lbScale + (ev.deltaY < 0 ? 0.2 : -0.2));
+      setZoom(lbScale + (ev.deltaY < 0 ? 0.25 : -0.25), ev.clientX, ev.clientY);
     }, { passive: false });
+
     el._setZoom = setZoom;
+    el._resetBase = resetBase;
+    el._updateZoomLabel = updateZoomLabel;
     return el;
   }
 
@@ -763,16 +871,17 @@
 
   function loadLightboxTrigger(trigger) {
     var lb = ensureLightbox();
-    var imgEl = trigger.querySelector('img');
-    var href = trigger.getAttribute('href');
-    var alt = imgEl ? imgEl.getAttribute('alt') : '';
-    var caption = extractLiveCaption(trigger, alt);
-
+    var stage = lb.querySelector('#lb-stage');
     var img = lb.querySelector('#lb-img');
     var dl = lb.querySelector('#lb-dl');
     var cap = lb.querySelector('#lb-cap');
-    img.src = href;
-    img.alt = alt || '';
+
+    var imgEl = trigger.querySelector('img');
+    var href = trigger.getAttribute('href') || '';
+    var displaySrc = getTriggerDisplaySrc(trigger) || href;
+    var alt = imgEl ? imgEl.getAttribute('alt') : '';
+    var caption = extractLiveCaption(trigger, alt);
+
     dl.href = href;
     dl.setAttribute('download', href.split('/').pop() || 'figura.png');
 
@@ -791,7 +900,40 @@
     var multi = lbTriggers.length > 1;
     lb.querySelector('#lb-prev').classList.toggle('hidden', !multi);
     lb.querySelector('#lb-next').classList.toggle('hidden', !multi);
-    lb._setZoom(1);
+
+    var seq = ++lbLoadSeq;
+    var alreadyReady = (imgEl && imgEl.complete && imgEl.naturalWidth > 0 && imgEl.currentSrc === displaySrc) || !!lbPreloaded[displaySrc];
+
+    if (alreadyReady) {
+      img.classList.remove('is-loading');
+      stage.classList.remove('is-loading');
+      img.alt = alt || '';
+      img.src = displaySrc;
+      lb._resetBase();
+    } else {
+      lb._resetBase();
+      img.classList.add('is-loading');
+      stage.classList.add('is-loading');
+      img.alt = alt || '';
+      var loader = new Image();
+      loader.onload = function () {
+        lbPreloaded[displaySrc] = true;
+        if (seq !== lbLoadSeq) return;
+        img.src = displaySrc;
+        img.classList.remove('is-loading');
+        stage.classList.remove('is-loading');
+        lb._resetBase();
+      };
+      loader.onerror = function () {
+        if (seq !== lbLoadSeq) return;
+        if (displaySrc !== href && href) {
+          img.src = href;
+        }
+        img.classList.remove('is-loading');
+        stage.classList.remove('is-loading');
+      };
+      loader.src = displaySrc;
+    }
   }
 
   function stepLightbox(delta) {
@@ -806,6 +948,7 @@
     var lb = ensureLightbox();
     if (!lb.classList.contains('open')) lastFocusedEl = document.activeElement;
     loadLightboxTrigger(trigger);
+    preloadGalleryImages(lbTriggers);
     lb.classList.add('open');
     document.body.style.overflow = 'hidden';
     setBackgroundInert(true);
@@ -816,6 +959,7 @@
   function closeLightbox() {
     var lb = document.getElementById('site-lightbox');
     if (lb && lb.classList.contains('open')) {
+      lbLoadSeq++;
       lb.classList.remove('open');
       document.body.style.overflow = '';
       setBackgroundInert(false);
